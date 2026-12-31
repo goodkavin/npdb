@@ -60,8 +60,8 @@
     "rule": null,
     "status": [
       {
-        "state": "open",
-        "from": "2026-10-02",
+        "state": "unknown",
+        "from": "2027-02-15",
         "to": "2027-04-25",
         "source": "m"
       }

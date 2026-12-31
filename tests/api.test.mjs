@@ -71,7 +71,7 @@ test('Khun Nam Pua separates the form rounds from the walking notice', async () 
   const { booking, season } = await (await get('trails/khun-nam-pua.json')).json();
   const input = JSON.parse(readFileSync('data/trails/khun-nam-pua.json'));
   assert.equal(booking.rounds[0].walk_to, '2027-02-14');
-  assert.deepEqual(input.booking.status, [{ state: 'open', from: '2026-10-02', to: '2027-04-25', source: 'm' }]);
+  assert.deepEqual(input.booking.status, [{ state: 'unknown', from: '2027-02-15', to: '2027-04-25', source: 'm' }]);
   assert.deepEqual(booking.status[0].source, booking.rounds[0].source);
   assert.deepEqual([season.from, season.to], ['10-01', '04-30']);
 });

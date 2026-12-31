@@ -88,7 +88,8 @@ function conditionalWalk(trail) {
 function trailDay(trail, info, day, now, closures) {
   const status = statusFor(info, day);
   const round = roundFor(info, day);
-  const datedStatus = ['open', 'over'].includes(status?.state);
+  // Unknown means the notice names the walking days, but booking is not announced.
+  const datedStatus = ['open', 'over', 'unknown'].includes(status?.state);
   const missingNotice = !info.free && !round && !datedStatus;
   const notices = noticesOn(trail, day);
   const unannounced = notices.some(n => n.text.th.includes(NOT_ANNOUNCED));

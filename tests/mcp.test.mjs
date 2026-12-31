@@ -336,6 +336,14 @@ test('booking-required trails need a dated walking notice', async () => {
   }
 });
 
+test('Khun Nam Pua walks after 14 February have no booking announcement', async () => {
+  for (const [date, state] of [['2027-02-14', 'open'], ['2027-04-25', 'unknown']]) {
+    const result = await call('check_date', { place: 'khun-nam-pua', date });
+    assert.equal(result.answer, 'open', date);
+    assert.equal(result.booking.state, state, date);
+  }
+});
+
 test('a Thai and English date disagreement affects only the dates and places in dispute', async () => {
   for (const [place, date, answer] of [
     ['namtok-sai-khao', '2027-10-01', 'unknown'],
