@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "park_id": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+      },
+      "scope": {
+        "enum": [
+          "park",
+          "spot"
+        ]
+      },
+      "from": {
+        "anyOf": [
+          {
+            "type": "string",
+            "minLength": 1,
+            "format": "date"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "source": {
+        "enum": [
+          "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+        ]
+      },
+      "checked": {
+        "type": "string",
+        "minLength": 1,
+        "format": "date"
+      }
+    },
+    "required": [
+      "park_id",
+      "scope",
+      "from",
+      "source",
+      "checked"
+    ],
+    "additionalProperties": false
+  }
+}

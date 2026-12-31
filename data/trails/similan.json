@@ -1,0 +1,206 @@
+{
+  "id": "similan",
+  "name": {
+    "th": "สิมิลัน",
+    "en": "Mu Ko Similan"
+  },
+  "park_id": "mu-ko-similan",
+  "province": {
+    "th": "พังงา",
+    "en": "Phangnga"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "ticket": {
+      "label": {
+        "th": "เอกสารกรมอุทยานฯ ปี 2566",
+        "en": "DNP document, 2023"
+      },
+      "url": "https://portal.dnp.go.th/DNP/FileSystem/download?uuid=661e8c7b-15e4-44a9-9131-1c789b1df432.pdf",
+      "kind": "official",
+      "published": null,
+      "checked": "2026-12-31"
+    },
+    "p": {
+      "label": {
+        "th": "กรมประชาสัมพันธ์",
+        "en": "Public Relations Department"
+      },
+      "url": "https://prd.go.th/main/article/0000a994-18ba-4c93-ba0f-eff02dc7ab47",
+      "kind": "dnp",
+      "published": null,
+      "checked": "2026-12-30"
+    },
+    "app": {
+      "label": {
+        "th": "QueQ",
+        "en": "QueQ"
+      },
+      "url": "https://www.queq.me/",
+      "kind": "official",
+      "published": null,
+      "checked": "2026-12-31"
+    },
+    "t": {
+      "label": {
+        "th": "Thai PBS ปี 68",
+        "en": "Thai PBS, 2025"
+      },
+      "url": "https://www.thaipbs.or.th/news/content/357611",
+      "kind": "news",
+      "published": null,
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "10-15",
+    "to": "05-15",
+    "source": "dnp:closures"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "E-ticket",
+      "en": "E-ticket"
+    },
+    "description": {
+      "th": "ซื้อตั๋วเอง หรือให้ทัวร์เรือจัดการ",
+      "en": "Buy a ticket or have the boat operator arrange it"
+    },
+    "source": "ticket",
+    "rounds": [],
+    "rule": null,
+    "status": [
+      {
+        "state": "open",
+        "from": "2026-10-15",
+        "to": "2027-05-15",
+        "source": "p"
+      }
+    ],
+    "url": "https://www.queq.me/",
+    "url_source": "app"
+  },
+  "steps": [
+    {
+      "at": "open",
+      "title": {
+        "th": "จองเรือ",
+        "en": "Book a boat"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ถามเรือว่ารวมตั๋วอุทยานไหม",
+            "en": "Ask if the boat fare includes park entry"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "ticket"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดินทาง",
+        "en": "Travel day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ไปเช้าเย็นกลับ ไม่มีค้างคืน",
+            "en": "Day trips only. No overnight stays."
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "3,850 คน/วัน",
+            "en": "3,850 people per day"
+          },
+          "note": {
+            "th": "ปี 2568",
+            "en": "2025"
+          },
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "ยังไม่พบเงื่อนไขคืนเงินถ้าเกาะปิด",
+        "en": "Refund terms for island closures not found yet"
+      },
+      "source": "t"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": null
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": null
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "mu-ko-similan",
+    "match": "การท่องเที่ยวและพักแรมทั้งหมด"
+  },
+  "contacts": [
+    {
+      "number": "076-453-272",
+      "label": null,
+      "source": "dnp:phones"
+    },
+    {
+      "number": "076-453-273",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/MuKoSimilanNationalPark",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=865",
+  "requirements_year": 2026,
+  "route": null
+}

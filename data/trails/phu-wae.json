@@ -1,0 +1,220 @@
+{
+  "id": "phu-wae",
+  "name": {
+    "th": "ภูแว",
+    "en": "Phu Wae"
+  },
+  "park_id": "doi-phu-kha",
+  "province": {
+    "th": "น่าน",
+    "en": "Nan"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "m": {
+      "label": {
+        "th": "สำเนาโพสต์อุทยาน 6 พ.ย. 69",
+        "en": "Copy of park post, 6 Nov 2026"
+      },
+      "url": "https://www.govserv.org/TH/Amphoe-Pua/290338387492387/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%80%E0%B9%80%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%A0%E0%B8%B9%E0%B8%84%E0%B8%B2-Doi-Phu-Kha-National-Park",
+      "kind": "mirror",
+      "published": "2026-11-06",
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "10-01",
+    "to": "02-28",
+    "source": "dnp:closures"
+  },
+  "days": {
+    "allowed": [
+      6,
+      0
+    ],
+    "source": "m"
+  },
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "ฟอร์ม",
+      "en": "Form"
+    },
+    "description": {
+      "th": "Google Form แล้วเข้ากลุ่ม LINE",
+      "en": "Submit a Google Form, then join the LINE group"
+    },
+    "source": "m",
+    "rounds": [
+      {
+        "walk_from": "2026-12-06",
+        "walk_to": "2027-02-07",
+        "opens": "2026-11-15",
+        "time": "10:00",
+        "closes": null,
+        "moved_from": null,
+        "source": "m"
+      }
+    ],
+    "rule": null,
+    "status": []
+  },
+  "steps": [
+    {
+      "at": "open",
+      "title": {
+        "th": "เปิดฟอร์ม",
+        "en": "Form opens"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ลิงก์ขึ้นที่ Facebook อุทยาน",
+            "en": "The park posts the link on Facebook"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "20 คน/รอบ มี 10 รอบ",
+            "en": "20 people per round, 10 rounds"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": "after",
+      "title": {
+        "th": "ยืนยันและจ่าย",
+        "en": "Confirm and pay"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "เข้ากลุ่ม LINE",
+            "en": "Join the LINE group"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ยืนยันใน 48 ชั่วโมง",
+            "en": "Confirm within 48 hours"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "จ่ายใน 48 ชั่วโมง",
+            "en": "Pay within 48 hours"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "2 วัน 1 คืน",
+            "en": "2 days, 1 night"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": null
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": {
+        "th": "20 คน/รอบ มี 10 รอบ",
+        "en": "20 people per round, 10 rounds"
+      },
+      "source": "m"
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "doi-phu-kha",
+    "match": "ดอยภูแว"
+  },
+  "contacts": [
+    {
+      "number": "082-194-1349",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/290338387492387",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=937",
+  "requirements_year": 2026,
+  "route": null
+}

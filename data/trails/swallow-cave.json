@@ -1,0 +1,169 @@
+{
+  "id": "swallow-cave",
+  "name": {
+    "th": "ถ้ำนกนางแอ่น",
+    "en": "Swallow Cave, Lam Khlong Ngu"
+  },
+  "park_id": "lam-khlong-ngu",
+  "province": {
+    "th": "กาญจนบุรี",
+    "en": "Kanchanaburi"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "m": {
+      "label": {
+        "th": "MGR Online 17 ธ.ค. 69",
+        "en": "MGR Online, 17 Dec 2026"
+      },
+      "url": "https://mgronline.com/local/detail/9690000118894",
+      "kind": "news",
+      "published": "2026-12-17",
+      "checked": "2026-12-31"
+    },
+    "p": {
+      "label": {
+        "th": "โพสต์อุทยาน 18 ม.ค. 69",
+        "en": "Park post, 18 Jan 2026"
+      },
+      "url": "https://www.facebook.com/Lamkhlongngu.np/posts/pfbid02tjGSPUhnK8Hv6knLhEaYXjrDhtSVUVcHC58ut7PFn2iUyKgpQanJkbwD7TjaQyZFl",
+      "kind": "park",
+      "published": "2026-01-18",
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "03-01",
+    "to": "04-30",
+    "source": "m"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "ฟอร์ม",
+      "en": "Form"
+    },
+    "description": {
+      "th": "Google Form",
+      "en": "Google Form"
+    },
+    "source": "p",
+    "rounds": [],
+    "rule": null,
+    "status": []
+  },
+  "steps": [
+    {
+      "at": "open",
+      "title": {
+        "th": "เปิดฟอร์ม",
+        "en": "Form opens"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ลิงก์ขึ้นที่ Facebook อุทยาน",
+            "en": "The park posts the link on Facebook"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "p"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "เปิด มี.ค.–เม.ย. ตามระดับน้ำ",
+            "en": "Open Mar–Apr depending on water levels"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "เดินป่า ลอยคอ กระโดดน้ำ กว่า 5 กม.",
+            "en": "Over 5 km of hiking, floating and jumping into the water"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "ยังไม่พบจำนวนที่รับและเวลาเช็กอิน",
+        "en": "Capacity and check-in time not found yet"
+      },
+      "source": "m"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": null
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": null
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "lam-khlong-ngu",
+    "match": "การท่องเที่ยวและพักแรมทั้งหมด"
+  },
+  "contacts": [
+    {
+      "number": "084-913-2381",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/Lamkhlongngu.np",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1013",
+  "requirements_year": 2025,
+  "route": null
+}

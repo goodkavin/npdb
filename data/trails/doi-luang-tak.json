@@ -1,0 +1,171 @@
+{
+  "id": "doi-luang-tak",
+  "name": {
+    "th": "ดอยหลวงตาก",
+    "en": "Doi Luang Tak"
+  },
+  "park_id": "doi-soi-malai-mai-klai-pen-hin",
+  "province": {
+    "th": "ตาก",
+    "en": "Tak"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "p": {
+      "label": {
+        "th": "โพสต์อุทยาน",
+        "en": "Park post"
+      },
+      "url": "https://www.facebook.com/permalink.php?id=61557645725353&story_fbid=pfbid02RgRizFnNHMr1Uxk3GG13nwztynkDyAJ8F8BiM7hHFcb9HkJBbb6bumit7UXmTL5wl",
+      "kind": "park",
+      "published": null,
+      "checked": "2026-12-30"
+    },
+    "app": {
+      "label": {
+        "th": "QueQ",
+        "en": "QueQ"
+      },
+      "url": "https://www.queq.me/",
+      "kind": "official",
+      "published": null,
+      "checked": "2026-12-31"
+    }
+  },
+  "season": {
+    "from": "06-01",
+    "to": "01-31",
+    "source": "dnp:closures"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "QueQ",
+      "en": "QueQ"
+    },
+    "description": {
+      "th": "จองคิวทุกสัปดาห์",
+      "en": "Weekly bookings"
+    },
+    "source": "p",
+    "rounds": [],
+    "rule": null,
+    "status": [
+      {
+        "state": "open",
+        "from": "2026-06-01",
+        "to": "2027-01-31",
+        "source": "p"
+      }
+    ],
+    "url": "https://www.queq.me/",
+    "url_source": "app"
+  },
+  "steps": [
+    {
+      "at": "open",
+      "title": {
+        "th": "จองคิว",
+        "en": "Reserve a place"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "แอป QueQ",
+            "en": "QueQ app"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "50 คน/สัปดาห์",
+            "en": "50 people per week"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "p"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "ยังไม่พบเวลาเช็กอิน",
+        "en": "Check-in time not found yet"
+      },
+      "source": "p"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": null
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": {
+        "th": "50 คน/สัปดาห์",
+        "en": "50 people per week"
+      },
+      "source": "p"
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "doi-soi-malai-mai-klai-pen-hin",
+    "match": "ดอยหลวงตาก"
+  },
+  "contacts": [
+    {
+      "number": "091-837-2930",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/profile.php?id=61557645725353",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=2521",
+  "requirements_year": 2026,
+  "route": null
+}

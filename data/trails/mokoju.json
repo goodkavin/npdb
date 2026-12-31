@@ -1,0 +1,314 @@
+{
+  "id": "mokoju",
+  "name": {
+    "th": "โมโกจู",
+    "en": "Mokoju"
+  },
+  "park_id": "mae-wong",
+  "province": {
+    "th": "กำแพงเพชร",
+    "en": "Kamphaeng Phet"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "m": {
+      "label": {
+        "th": "สำเนาโพสต์อุทยาน",
+        "en": "Copy of park post"
+      },
+      "url": "https://www.govern1.com/TH/Kamphaeng-Phet/580940671961541/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%81%E0%B8%A1%E0%B9%88%E0%B8%A7%E0%B8%87%E0%B8%81%E0%B9%8C-Mae-Wong-National-Park",
+      "kind": "mirror",
+      "published": "2026-10-08",
+      "checked": "2026-12-30"
+    },
+    "mgr": {
+      "label": {
+        "th": "MGR Online ปี 68",
+        "en": "MGR Online, 2025"
+      },
+      "url": "https://mgronline.com/travel/detail/9680000092009",
+      "kind": "news",
+      "published": "2025-09-25",
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "11-01",
+    "to": "01-31",
+    "source": "m"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "สมัคร",
+      "en": "Application"
+    },
+    "description": {
+      "th": "สมัคร แล้วเจ้าหน้าที่คัดเลือก",
+      "en": "Park staff select applicants"
+    },
+    "source": "m",
+    "rounds": [],
+    "rule": null,
+    "status": [
+      {
+        "state": "over",
+        "from": "2026-11-01",
+        "to": "2027-01-31",
+        "source": "m"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "at": {
+        "label": {
+          "th": "28 ก.ย.–7 ต.ค. 69",
+          "en": "28 Sep–7 Oct 2026"
+        },
+        "from": "2026-09-28",
+        "to": "2026-10-07"
+      },
+      "title": {
+        "th": "รับสมัคร",
+        "en": "Applications open"
+      },
+      "rows": [],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": {
+        "label": {
+          "th": "13 ต.ค. 69",
+          "en": "13 Oct 2026"
+        },
+        "from": "2026-10-13",
+        "to": "2026-10-13"
+      },
+      "title": {
+        "th": "ประกาศรายชื่อที่ Facebook",
+        "en": "Results on Facebook"
+      },
+      "rows": [],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": {
+        "label": {
+          "th": "พ.ย. 69–ม.ค. 70",
+          "en": "Nov 2026–Jan 2027"
+        },
+        "from": "2026-11-01",
+        "to": "2027-01-31"
+      },
+      "title": {
+        "th": "ช่วงเดิน",
+        "en": "Hiking season"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ยังไม่พบประกาศว่าเปิดเดินไหม",
+            "en": "Trail opening notice not found yet"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "13 ทริป",
+            "en": "13 trips"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "อุทยานปิดเพราะน้ำท่วม 2 ต.ค. ตอนนี้กางเต็นท์ได้แล้ว",
+            "en": "The park closed after flooding on 2 Oct. Camping has resumed."
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": "prepare",
+      "title": {
+        "th": "เตรียมตัวรอบหน้า",
+        "en": "For the next round"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ใบรับรองแพทย์",
+            "en": "Medical certificate"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "หลักฐานเดินป่าระยะไกล",
+            "en": "Proof of long-distance hiking experience"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "อายุ 18–60 ปี",
+            "en": "Ages 18–60"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "คนละ 1 ฟอร์ม",
+            "en": "1 form per person"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ต้องจ่ายค่าตรวจก่อนรู้ผล",
+            "en": "Pay for the medical exam before the results"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "25 คน/ทริป",
+            "en": "25 people per trip"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ราว 3,200 บาท",
+            "en": "About 3,200 baht"
+          },
+          "note": {
+            "th": "ปี 2568",
+            "en": "2025"
+          },
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "mgr"
+    },
+    {
+      "at": "next",
+      "title": {
+        "th": "เปิดรับสมัครรอบหน้า",
+        "en": "Next application period"
+      },
+      "rows": [],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": {
+        "th": "ใบรับรองแพทย์. หลักฐานเดินป่าระยะไกล",
+        "en": "Medical certificate. Proof of long-distance hiking experience"
+      },
+      "source": "mgr"
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": {
+        "th": "13 ทริป",
+        "en": "13 trips"
+      },
+      "source": "m"
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "mae-wong",
+    "match": "โมโกจู"
+  },
+  "contacts": [
+    {
+      "number": "090-457-9291",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/maewong.np",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=894",
+  "requirements_year": 2025,
+  "route": null
+}

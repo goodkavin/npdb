@@ -1,0 +1,253 @@
+{
+  "id": "phu-soi-dao-2102",
+  "name": {
+    "th": "ยอด 2,102",
+    "en": "Phu Soi Dao peak, 2,102 m"
+  },
+  "park_id": "phu-soi-dao",
+  "province": {
+    "th": "อุตรดิตถ์",
+    "en": "Uttaradit"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "n": {
+      "label": {
+        "th": "nps.dnp.go.th",
+        "en": "nps.dnp.go.th"
+      },
+      "url": "https://nps.dnp.go.th/newsdetail.php?id=67",
+      "kind": "dnp",
+      "published": null,
+      "checked": "2026-12-30"
+    },
+    "m": {
+      "label": {
+        "th": "สำเนาโพสต์อุทยาน",
+        "en": "Copy of park post"
+      },
+      "url": "https://www.govern1.com/TH/Amphoe-Nam-Pat/1591330911144922/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%A0%E0%B8%B9%E0%B8%AA%E0%B8%AD%E0%B8%A2%E0%B8%94%E0%B8%B2%E0%B8%A7---Phu-soi-dao-National-Park",
+      "kind": "mirror",
+      "published": "2026-11-12",
+      "checked": "2026-12-30"
+    },
+    "booking": {
+      "label": {
+        "th": "เว็บจองกรมอุทยานฯ",
+        "en": "DNP booking page"
+      },
+      "url": "https://npes.dnp.go.th/e-booking/parks",
+      "kind": "official",
+      "published": null,
+      "checked": "2026-12-31"
+    },
+    "t": {
+      "label": {
+        "th": "โพสต์อุทยาน",
+        "en": "Park post"
+      },
+      "url": "https://www.facebook.com/share/p/1H6N9S1u5H/",
+      "kind": "park",
+      "published": null,
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "11-14",
+    "to": null,
+    "source": "n"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "nps + เว็บอุทยาน",
+      "en": "DNP and park website"
+    },
+    "description": {
+      "th": "จองที่พัก แล้วรอเจ้าหน้าที่อนุมัติ",
+      "en": "Book a stay and wait for staff approval"
+    },
+    "source": "m",
+    "rounds": [],
+    "rule": null,
+    "status": [
+      {
+        "state": "open",
+        "from": "2026-11-14",
+        "to": "2027-01-31",
+        "source": "n"
+      }
+    ],
+    "url": "https://npes.dnp.go.th/e-booking/parks",
+    "url_source": "booking"
+  },
+  "steps": [
+    {
+      "at": "open",
+      "title": {
+        "th": "จองที่กางเต็นท์",
+        "en": "Book a camping spot"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "จองในเว็บกรมอุทยานฯ",
+            "en": "Book on the DNP website"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "80 คน/วัน",
+            "en": "80 people per day"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": "after",
+      "title": {
+        "th": "ส่งหลักฐานในเว็บอุทยาน",
+        "en": "Submit proof on the park’s website"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "เปิดลิงก์ใน Chrome ไม่ใช่ในแอป Facebook",
+            "en": "Open the link in Chrome, not in the Facebook app"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ลงทะเบียนแล้วต้องรออนุมัติ",
+            "en": "Wait for approval after registering"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "3 วัน 2 คืน",
+            "en": "3 days, 2 nights"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ลูกหาบอาจเต็ม",
+            "en": "Porters may be fully booked"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "อุทยานยังไม่บอกวันปิดฤดูกาล",
+        "en": "The park hasn’t announced when the season ends"
+      },
+      "source": "t"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": null
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": {
+        "th": "80 คน/วัน",
+        "en": "80 people per day"
+      },
+      "source": "m"
+    }
+  ],
+  "advice": [],
+  "closure": null,
+  "contacts": [
+    {
+      "number": "055-436-793",
+      "label": null,
+      "source": "dnp:phones"
+    },
+    {
+      "number": "095-629-9528",
+      "label": null,
+      "source": "dnp:phones"
+    },
+    {
+      "number": "091-024-7633",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/phusoidao07",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=991",
+  "requirements_year": 2026,
+  "route": null
+}

@@ -1,0 +1,205 @@
+{
+  "id": "khao-luang",
+  "name": {
+    "th": "เขาหลวง",
+    "en": "Khao Luang"
+  },
+  "park_id": "khao-luang",
+  "province": {
+    "th": "นครศรีธรรมราช",
+    "en": "Nakhon Si Thammarat"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "rule": {
+      "label": {
+        "th": "สำเนาโพสต์อุทยาน",
+        "en": "Copy of park post"
+      },
+      "url": "https://www.govserv.org/TH/Lan-Saka/2202575916696577/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87---Khao-Luang-National-Park",
+      "kind": "mirror",
+      "published": "2026-11-23",
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "01-01",
+    "to": "09-30",
+    "source": "dnp:closures"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "โทร",
+      "en": "Phone"
+    },
+    "description": {
+      "th": "โทรจอง แล้วส่งเอกสารในฟอร์ม",
+      "en": "Call to book, then submit documents using the form"
+    },
+    "source": "rule",
+    "rounds": [],
+    "rule": {
+      "open_day": 1,
+      "close_day": 5,
+      "time": "10:00–16:30",
+      "walk": "next_month",
+      "from": "2027-01-01",
+      "to": "2027-09-30",
+      "source": "rule"
+    },
+    "status": []
+  },
+  "steps": [
+    {
+      "at": "open",
+      "title": {
+        "th": "โทรจอง",
+        "en": "Call to book"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "081-074-6788 เบอร์เดียว",
+            "en": "081-074-6788 only"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ไม่รับจองทาง Inbox",
+            "en": "No bookings by direct message"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": true,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "at": "after",
+      "title": {
+        "th": "ส่งฟอร์ม",
+        "en": "Submit the form"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "สำเนาบัตรประชาชน",
+            "en": "Copy of ID card"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "สลิปจ่ายเต็มจำนวน",
+            "en": "Proof of full payment"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "มี 3 เส้นทาง ออกตามวันที่อุทยานกำหนด",
+            "en": "3 routes. The park sets the departure dates."
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "ยังไม่พบราคาและจำนวนที่รับ",
+        "en": "Price and capacity not found yet"
+      },
+      "source": "rule"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": {
+        "th": "สำเนาบัตรประชาชน. สลิปจ่ายเต็มจำนวน",
+        "en": "Copy of ID card. Proof of full payment"
+      },
+      "source": "rule"
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": null
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "khao-luang",
+    "match": "ยอดเขาหลวง"
+  },
+  "contacts": [
+    {
+      "number": "081-074-6788",
+      "label": null,
+      "source": "rule"
+    }
+  ],
+  "facebook": "https://www.facebook.com/KLNP009",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=938",
+  "requirements_year": 2027,
+  "route": null
+}

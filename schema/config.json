@@ -1,0 +1,189 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "source": {
+      "enum": [
+        null,
+        "openstreetmap"
+      ]
+    },
+    "osm": {
+      "type": "object",
+      "properties": {
+        "relation": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ways": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        },
+        "points": {
+          "type": "array",
+          "items": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "node": {
+                    "anyOf": [
+                      {
+                        "type": "integer"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "name": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "name_en": {
+                    "anyOf": [
+                      {
+                        "type": "string",
+                        "minLength": 1,
+                        "pattern": "^[^\\u0e00-\\u0e7f]*$"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                },
+                "required": [
+                  "node",
+                  "name",
+                  "name_en"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          }
+        },
+        "start": {
+          "anyOf": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "end": {
+          "type": "integer"
+        },
+        "park": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "relation",
+        "ways",
+        "points",
+        "start",
+        "park"
+      ],
+      "additionalProperties": false
+    },
+    "dem": {
+      "type": "object",
+      "properties": {
+        "tile": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bbox": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4,
+          "maxItems": 4
+        }
+      },
+      "required": [
+        "tile",
+        "bbox"
+      ],
+      "additionalProperties": false
+    },
+    "official": {
+      "type": "object",
+      "properties": {
+        "length_m": {
+          "type": "integer"
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "label": {
+              "type": "string",
+              "minLength": 1
+            },
+            "url": {
+              "type": "string",
+              "minLength": 1,
+              "format": "uri",
+              "pattern": "^https://"
+            }
+          },
+          "required": [
+            "label",
+            "url"
+          ],
+          "additionalProperties": false
+        },
+        "kind": {
+          "type": "string",
+          "minLength": 1
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "length_m",
+        "source",
+        "kind"
+      ],
+      "additionalProperties": false
+    },
+    "loop": {
+      "type": "boolean"
+    },
+    "outside_note": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "required": [
+    "id",
+    "source",
+    "osm",
+    "dem",
+    "official",
+    "loop"
+  ],
+  "additionalProperties": false
+}

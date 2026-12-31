@@ -1,0 +1,411 @@
+{
+  "id": "khao-chang-phueak",
+  "name": {
+    "th": "เขาช้างเผือก",
+    "en": "Khao Chang Phueak"
+  },
+  "park_id": "thong-pha-phum",
+  "province": {
+    "th": "กาญจนบุรี",
+    "en": "Kanchanaburi"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "rules": {
+      "label": {
+        "th": "โพสต์อุทยาน 11 ต.ค. 69",
+        "en": "Park post, 11 Oct 2026"
+      },
+      "url": "https://www.facebook.com/TPP114/posts/pfbid0ms3sJK7VLo94ZXyxTEkQ9CNjwmwBpXuqukEhKvbEkQjwAhNDMSAXPEn213MpjtTl",
+      "kind": "park",
+      "published": "2026-10-11",
+      "checked": "2026-12-30"
+    },
+    "last": {
+      "label": {
+        "th": "โพสต์อุทยาน 30 ธ.ค. 69",
+        "en": "Park post, 30 Dec 2026"
+      },
+      "url": "https://www.facebook.com/TPP114/posts/pfbid035Ksob6y4tLNepfUWvDBCuKFzqky1MvruRFh1RxUzzEKrc4cBN44WavjeukkdQE11l",
+      "kind": "park",
+      "published": "2026-12-30",
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "11-01",
+    "to": "01-31",
+    "source": "dnp:closures"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "ฟอร์ม",
+      "en": "Form"
+    },
+    "description": {
+      "th": "Google Form ใครเร็วได้ก่อน",
+      "en": "Google Form, first come, first served"
+    },
+    "source": "rules",
+    "rounds": [
+      {
+        "walk_from": "2026-11-01",
+        "walk_to": "2026-11-15",
+        "opens": "2026-10-16",
+        "time": "10:00",
+        "closes": null,
+        "moved_from": null,
+        "source": "rules"
+      },
+      {
+        "walk_from": "2026-11-16",
+        "walk_to": "2026-11-30",
+        "opens": "2026-11-01",
+        "time": "10:00",
+        "closes": null,
+        "moved_from": null,
+        "source": "rules"
+      },
+      {
+        "walk_from": "2026-12-01",
+        "walk_to": "2026-12-15",
+        "opens": "2026-11-16",
+        "time": "10:00",
+        "closes": null,
+        "moved_from": null,
+        "source": "rules"
+      },
+      {
+        "walk_from": "2026-12-16",
+        "walk_to": "2026-12-31",
+        "opens": "2026-12-01",
+        "time": "10:00",
+        "closes": null,
+        "moved_from": null,
+        "source": "rules"
+      },
+      {
+        "walk_from": "2027-01-01",
+        "walk_to": "2027-01-15",
+        "opens": "2026-12-16",
+        "time": "10:00",
+        "closes": null,
+        "moved_from": null,
+        "source": "rules"
+      },
+      {
+        "walk_from": "2027-01-16",
+        "walk_to": "2027-01-31",
+        "opens": "2027-01-02",
+        "time": "10:00",
+        "closes": null,
+        "moved_from": "2027-01-01",
+        "source": "last"
+      }
+    ],
+    "rule": null,
+    "status": []
+  },
+  "steps": [
+    {
+      "at": "prepare",
+      "title": {
+        "th": "เตรียมเอกสาร",
+        "en": "Documents"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "สำเนาบัตรประชาชน",
+            "en": "Copy of ID card"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "แบบคำขอขึ้นเขา เซ็นแล้ว",
+            "en": "Signed hiking permit application"
+          },
+          "note": null,
+          "time": null,
+          "href": "https://drive.google.com/drive/folders/1qJ2gwxJKJbBD9sNgf9Oj19i8qy2LdPfm",
+          "link": {
+            "th": "โหลด",
+            "en": "Download"
+          }
+        },
+        {
+          "text": {
+            "th": "แนบทั้งสองอย่างในฟอร์ม",
+            "en": "Attach both documents to the form"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "อายุ 13–70 ปี",
+            "en": "Ages 13–70"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "คนละ 1 ฟอร์ม คนละ 1 รอบ",
+            "en": "1 form and 1 round per person"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "rules"
+    },
+    {
+      "at": "open",
+      "title": {
+        "th": "เปิดฟอร์ม",
+        "en": "Form opens"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ลิงก์ขึ้นที่ Facebook อุทยาน",
+            "en": "The park posts the link on Facebook"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "วันที่เต็มจะหายจากฟอร์ม",
+            "en": "The form hides fully booked dates"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "60 คน/วัน",
+            "en": "60 people per day"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "rules"
+    },
+    {
+      "at": "after",
+      "title": {
+        "th": "ประกาศรายชื่อ",
+        "en": "Results"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ดูชื่อที่ Facebook อุทยาน",
+            "en": "Check the park’s Facebook page for your name"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "เจ้าหน้าที่โทรตามลำดับ หรือโทรไปเอง",
+            "en": "Staff call in order, or you can call the park"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": true,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "อุทยานไม่ได้บอกวันประกาศ",
+        "en": "Results date not stated by the park"
+      },
+      "source": "rules"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "เช็กอิน",
+            "en": "Check in"
+          },
+          "note": null,
+          "time": {
+            "th": "06:00–08:00",
+            "en": "06:00–08:00"
+          },
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ถึงบ้านอีต่องก่อน",
+            "en": "Reach Ban I Tong before"
+          },
+          "note": null,
+          "time": {
+            "th": "09:00",
+            "en": "09:00"
+          },
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "บัตรประชาชนตัวจริง และแบบคำขอ",
+            "en": "Original ID card and application form"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [
+        {
+          "name": {
+            "th": "ค่าเข้า",
+            "en": "Entry"
+          },
+          "price": {
+            "th": "40",
+            "en": "40"
+          },
+          "source": "rules"
+        },
+        {
+          "name": {
+            "th": "ประกัน",
+            "en": "Insurance"
+          },
+          "price": {
+            "th": "10",
+            "en": "10"
+          },
+          "source": "rules"
+        },
+        {
+          "name": {
+            "th": "กางเต็นท์",
+            "en": "Camping"
+          },
+          "price": {
+            "th": "30",
+            "en": "30"
+          },
+          "source": "rules"
+        }
+      ],
+      "fees_note": {
+        "th": "คนไทย ผู้ใหญ่ บาท",
+        "en": "Thai adults, in baht"
+      },
+      "note": null,
+      "source": "rules"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": {
+        "th": "สำเนาบัตรประชาชน. แบบคำขอขึ้นเขา เซ็นแล้ว. บัตรประชาชนตัวจริง และแบบคำขอ",
+        "en": "Copy of ID card. Signed hiking permit application. Original ID card and application form"
+      },
+      "source": "rules"
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": {
+        "th": "60 คน/วัน",
+        "en": "60 people per day"
+      },
+      "source": "rules"
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "thong-pha-phum",
+    "match": "เขาช้างเผือก"
+  },
+  "contacts": [
+    {
+      "number": "034-510-979",
+      "label": null,
+      "source": "dnp:phones"
+    },
+    {
+      "number": "098-252-0359",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/TPP114",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1008",
+  "requirements_year": 2026,
+  "route": null
+}

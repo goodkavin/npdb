@@ -1,0 +1,4527 @@
+{
+  "sources": {
+    "phones": "https://catalog.dnp.go.th/dataset/tel-park",
+    "names": "https://catalog.dnp.go.th/dataset/nationalparksname",
+    "closures": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767"
+  },
+  "checked": "2026-12-31",
+  "parks": [
+    {
+      "id": "ao-manao-khao-tanyong",
+      "name": {
+        "th": "อ่าวมะนาว - เขาตันหยง",
+        "en": "Ao Manao - Khao Tanyong"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "นราธิวาส",
+          "en": "Narathiwat"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "073-542-344",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=980",
+      "location": {
+        "lat": 6.4263,
+        "long": 101.8573,
+        "of": "office"
+      }
+    },
+    {
+      "id": "ao-phang-nga",
+      "name": {
+        "th": "อ่าวพังงา",
+        "en": "Ao Phang-nga"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "พังงา",
+          "en": "Phang Nga"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "076-481-188",
+          "label": null
+        },
+        {
+          "number": "076-481-163",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=997",
+      "location": {
+        "lat": 8.4052,
+        "long": 98.5081,
+        "of": "office"
+      }
+    },
+    {
+      "id": "ao-siam",
+      "name": {
+        "th": "อ่าวสยาม",
+        "en": "Ao Sayam"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ประจวบคีรีขันธ์",
+          "en": "Prachuap Khiri Khan"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "032-691-226",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=2603",
+      "location": {
+        "lat": 11.2104,
+        "long": 99.5236,
+        "of": "office"
+      }
+    },
+    {
+      "id": "bang-lang",
+      "name": {
+        "th": "บางลาง",
+        "en": "Bang Lang"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "ยะลา",
+          "en": "Yala"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "073-206-119",
+          "label": null
+        },
+        {
+          "number": "073-297-099",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=999",
+      "location": {
+        "lat": 6.1994,
+        "long": 101.172,
+        "of": "office"
+      }
+    },
+    {
+      "id": "budo-su-ngai-padi",
+      "name": {
+        "th": "บูโด - สุไหงปาดี",
+        "en": "Budo - Su-ngai Padi"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "นราธิวาส",
+          "en": "Narathiwat"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "073-536-076",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=978",
+      "location": {
+        "lat": 6.5,
+        "long": 101.6362,
+        "of": "office"
+      }
+    },
+    {
+      "id": "chae-son",
+      "name": {
+        "th": "แจ้ซ้อน",
+        "en": "Chae Son"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "ลำปาง",
+          "en": "Lampang"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "093-137-5533",
+          "label": null
+        },
+        {
+          "number": "089-851-3355",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=974",
+      "location": {
+        "lat": 18.8356,
+        "long": 99.4704,
+        "of": "office"
+      }
+    },
+    {
+      "id": "chaloem-phrakiat-thai-prachan",
+      "name": {
+        "th": "เฉลิมพระเกียรติไทยประจัน",
+        "en": "Chaloem Phra Kiat Thai Prachan"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ราชบุรี",
+          "en": "Ratchaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "087-165-2378",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1021",
+      "location": {
+        "lat": 13.2612,
+        "long": 99.4112,
+        "of": "office"
+      }
+    },
+    {
+      "id": "chaloem-rattanakosin",
+      "name": {
+        "th": "เฉลิมรัตนโกสินทร์",
+        "en": "Chaloem Rattanakosin"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "กาญจนบุรี",
+          "en": "Kanchanaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "034-547-020",
+          "label": null
+        },
+        {
+          "number": "095-619-8981",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1006",
+      "location": {
+        "lat": 14.6609,
+        "long": 99.3042,
+        "of": "office"
+      }
+    },
+    {
+      "id": "chet-kot-pong-kon-sao",
+      "name": {
+        "th": "เจ็ดคด - โป่งก้อนเส้า",
+        "en": "Jedkod - Pongkonsao"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "สระบุรี",
+          "en": "Saraburi"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "089-237-8659",
+          "label": null
+        },
+        {
+          "number": "080-019-2762",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=32645",
+      "location": {
+        "lat": 14.4939,
+        "long": 101.1616,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-chong",
+      "name": {
+        "th": "ดอยจง",
+        "en": "Doi Chong"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "ลำปาง",
+          "en": "Lampang"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "081-951-3624",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=976",
+      "location": {
+        "lat": 17.9174,
+        "long": 99.2499,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-inthanon",
+      "name": {
+        "th": "ดอยอินทนนท์",
+        "en": "Doi Inthanon"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "053-286-729",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=915",
+      "location": {
+        "lat": 18.5368,
+        "long": 98.5213,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-khun-tan",
+      "name": {
+        "th": "ดอยขุนตาล",
+        "en": "Doi Khun Tan"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "ลำพูน",
+          "en": "Lamphun"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "081-032-6341",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=981",
+      "location": {
+        "lat": 18.4954,
+        "long": 99.2698,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-luang",
+      "name": {
+        "th": "ดอยหลวง",
+        "en": "Doi Luang"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงราย",
+          "en": "Chiang Rai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "053-163-3363",
+          "label": null
+        },
+        {
+          "number": "081-960-2456",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=904",
+      "location": {
+        "lat": 19.4438,
+        "long": 99.7031,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-pha-hom-pok",
+      "name": {
+        "th": "ดอยผ้าห่มปก",
+        "en": "Doi Pha Hom Pok"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "052-080-801",
+          "label": null
+        },
+        {
+          "number": "084-483-4689",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=908",
+      "location": {
+        "lat": 19.9674,
+        "long": 99.1543,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-pha-klong",
+      "name": {
+        "th": "ดอยผากลอง",
+        "en": "Doi Pha Klong"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "แพร่",
+          "en": "Phrae"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "097-923-0491",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=964",
+      "location": {
+        "lat": 18.1528,
+        "long": 99.9873,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-phu-kha",
+      "name": {
+        "th": "ดอยภูคา",
+        "en": "Doi Phu Kha"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "น่าน",
+          "en": "Nan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "082-194-1349",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=937",
+      "location": {
+        "lat": 19.2002,
+        "long": 101.0808,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-phu-nang",
+      "name": {
+        "th": "ดอยภูนาง",
+        "en": "Doi Phu Nang"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "พะเยา",
+          "en": "Phayao"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "095-690-0605",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=947",
+      "location": {
+        "lat": 18.856,
+        "long": 100.1821,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-soi-malai-mai-klai-pen-hin",
+      "name": {
+        "th": "ดอยสอยมาลัย - ไม้กลายเป็นหิน",
+        "en": "Doi Soi Malai-Mai Klay Pen Hin"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ตาก",
+          "en": "Tak"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "091-837-2930",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=2521",
+      "location": {
+        "lat": 17.0679,
+        "long": 99.0857,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-suthep-pui",
+      "name": {
+        "th": "ดอยสุเทพ - ปุย",
+        "en": "Doi Suthep - Pui"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "053-210-246",
+          "label": null
+        },
+        {
+          "number": "053-210-244",
+          "label": null
+        },
+        {
+          "number": "053-212-065",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=914",
+      "location": {
+        "lat": 18.813,
+        "long": 98.9467,
+        "of": "office"
+      }
+    },
+    {
+      "id": "doi-wiang-pha",
+      "name": {
+        "th": "ดอยเวียงผา",
+        "en": "Doi Wiang Pha"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "087-186-2118",
+          "label": null
+        },
+        {
+          "number": "053-317-535",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=912",
+      "location": {
+        "lat": 19.6784,
+        "long": 99.1972,
+        "of": "office"
+      }
+    },
+    {
+      "id": "erawan",
+      "name": {
+        "th": "เอราวัณ",
+        "en": "Erawan"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "กาญจนบุรี",
+          "en": "Kanchanaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "034-574-222",
+          "label": null
+        },
+        {
+          "number": "034-574-234",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=643",
+      "location": {
+        "lat": 14.3714,
+        "long": 99.1486,
+        "of": "office"
+      }
+    },
+    {
+      "id": "hat-chao-mai",
+      "name": {
+        "th": "หาดเจ้าไหม",
+        "en": "Hat Chao Mai"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "ตรัง",
+          "en": "Trang"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "075-829-967",
+          "label": null
+        },
+        {
+          "number": "080-647-2292",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=678",
+      "location": {
+        "lat": 7.4128,
+        "long": 99.345,
+        "of": "office"
+      }
+    },
+    {
+      "id": "hat-khanom-mu-ko-thale-tai",
+      "name": {
+        "th": "หาดขนอม - หมู่เกาะทะเลใต้",
+        "en": "Hat Khanom - Mu Ko Thale Tai"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "นครศรีธรรมราช",
+          "en": "Nakhon Si Thammarat"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "086-475-8392",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=970",
+      "location": {
+        "lat": 9.1081,
+        "long": 99.9025,
+        "of": "office"
+      }
+    },
+    {
+      "id": "hat-noppharat-thara-mu-ko-phi-phi",
+      "name": {
+        "th": "หาดนพรัตน์ธารา - หมู่เกาะพีพี",
+        "en": "Hat Noppharat Thara - Mu Ko Phi Phi"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "กระบี่",
+          "en": "Krabi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "075-661-145",
+          "label": null
+        },
+        {
+          "number": "075-656-150",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=930",
+      "location": {
+        "lat": 8.0472,
+        "long": 98.7991,
+        "of": "office"
+      }
+    },
+    {
+      "id": "hat-wanakon",
+      "name": {
+        "th": "หาดวนกร",
+        "en": "Hat Wanakon"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ประจวบคีรีขันธ์",
+          "en": "Prachuap Khiri Khan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "063-142-1121",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1020",
+      "location": {
+        "lat": 11.6376,
+        "long": 99.703,
+        "of": "office"
+      }
+    },
+    {
+      "id": "huai-nam-dang",
+      "name": {
+        "th": "ห้วยน้ำดัง",
+        "en": "Huai Nam Dang"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "053-248-491",
+          "label": null
+        },
+        {
+          "number": "084-908-1531",
+          "label": null
+        },
+        {
+          "number": "082-187-7834",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=922",
+      "location": {
+        "lat": 19.304,
+        "long": 98.5989,
+        "of": "office"
+      }
+    },
+    {
+      "id": "kaeng-krachan",
+      "name": {
+        "th": "แก่งกระจาน",
+        "en": "Kaeng Krachan"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "เพชรบุรี",
+          "en": "Phetchaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "032-772-311",
+          "label": null
+        },
+        {
+          "number": "032-772-312",
+          "label": null
+        },
+        {
+          "number": "091-050-4461",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=642",
+      "location": {
+        "lat": 12.8848,
+        "long": 99.6329,
+        "of": "office"
+      }
+    },
+    {
+      "id": "kaeng-krung",
+      "name": {
+        "th": "แก่งกรุง",
+        "en": "Kaeng Krung"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สุราษฎร์ธานี",
+          "en": "Surat Thani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "090-878-0774",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1017",
+      "location": {
+        "lat": 9.3087,
+        "long": 98.8652,
+        "of": "office"
+      }
+    },
+    {
+      "id": "kaeng-tana",
+      "name": {
+        "th": "แก่งตะนะ",
+        "en": "Kaeng Tana"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "อุบลราชธานี",
+          "en": "Ubon Ratchathani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "045-252-722",
+          "label": null
+        },
+        {
+          "number": "045-252-723",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=956",
+      "location": {
+        "lat": 15.2996,
+        "long": 105.4768,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-chamao-khao-wong",
+      "name": {
+        "th": "เขาชะเมา - เขาวง",
+        "en": "Khao Chamao - Khao Wong"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "ระยอง",
+          "en": "Rayong"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "038-996-202",
+          "label": null
+        },
+        {
+          "number": "091-586-2009",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=988",
+      "location": {
+        "lat": 12.9129,
+        "long": 101.7245,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-khitchakut",
+      "name": {
+        "th": "เขาคิชฌกูฏ",
+        "en": "Khao Khitchakut"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "จันทบุรี",
+          "en": "Chanthaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "039-609-666",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=961",
+      "location": {
+        "lat": 12.8386,
+        "long": 102.1216,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-kho",
+      "name": {
+        "th": "เขาค้อ",
+        "en": "Khao Kho"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "เพชรบูรณ์",
+          "en": "Phetchabun"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "081-284-5223",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=794",
+      "location": {
+        "lat": 16.5726,
+        "long": 100.9782,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-laem",
+      "name": {
+        "th": "เขาแหลม",
+        "en": "Khao Laem"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "กาญจนบุรี",
+          "en": "Kanchanaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "034-510-431",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1002",
+      "location": {
+        "lat": 15.0248,
+        "long": 98.5975,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-laem-ya-mu-ko-samet",
+      "name": {
+        "th": "เขาแหลมหญ้า - หมู่เกาะเสม็ด",
+        "en": "Khao Laem Ya - Mu Ko Samet"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "ระยอง",
+          "en": "Rayong"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "038-653-034",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=990",
+      "location": {
+        "lat": 12.5911,
+        "long": 101.4183,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-lak-lam-ru",
+      "name": {
+        "th": "เขาหลัก - ลำรู่",
+        "en": "Khao Lak - Lam Ru"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "พังงา",
+          "en": "Phang Nga"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "076-485-243",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=992",
+      "location": {
+        "lat": 8.6267,
+        "long": 98.2392,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-lampi-hat-thai-mueang",
+      "name": {
+        "th": "เขาลำปี - หาดท้ายเหมือง",
+        "en": "Khao Lampi - Hat Thai Mueang"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "พังงา",
+          "en": "Phang Nga"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "076-679-134",
+          "label": null
+        },
+        {
+          "number": "076-679-135",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=989",
+      "location": {
+        "lat": 8.4393,
+        "long": 98.2361,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-luang",
+      "name": {
+        "th": "เขาหลวง",
+        "en": "Khao Luang"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "นครศรีธรรมราช",
+          "en": "Nakhon Si Thammarat"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "075-300-494",
+          "label": null
+        },
+        {
+          "number": "075-300-495",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=938",
+      "location": {
+        "lat": 8.3688,
+        "long": 99.7354,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-nam-khang",
+      "name": {
+        "th": "เขาน้ำค้าง",
+        "en": "Khao Nam Khang"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สงขลา",
+          "en": "Songkhla"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "074-805-342",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1007",
+      "location": {
+        "lat": 6.5992,
+        "long": 100.5877,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-nan",
+      "name": {
+        "th": "เขานัน",
+        "en": "Khao Nan"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "นครศรีธรรมราช",
+          "en": "Nakhon Si Thammarat"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "075-809-176",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=936",
+      "location": {
+        "lat": 8.7703,
+        "long": 99.8043,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-phanom-bencha",
+      "name": {
+        "th": "เขาพนมเบญจา",
+        "en": "Khao Phanom Bencha"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "กระบี่",
+          "en": "Krabi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "075-855-216",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=924",
+      "location": {
+        "lat": 8.2405,
+        "long": 98.9149,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-phra-wihan",
+      "name": {
+        "th": "เขาพระวิหาร",
+        "en": "Khao Phra Wihan"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "ศรีสะเกษ",
+          "en": "Si Sa Ket"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "045-826-045",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=950",
+      "location": {
+        "lat": 14.442,
+        "long": 104.7324,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-pu-khao-ya",
+      "name": {
+        "th": "เขาปู่ - เขาย่า",
+        "en": "Khao Pu - Khao Ya"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "พัทลุง",
+          "en": "Phatthalung"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "093-578-9749",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=998",
+      "location": {
+        "lat": 7.679,
+        "long": 99.8726,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-sam-roi-yot",
+      "name": {
+        "th": "เขาสามร้อยยอด",
+        "en": "Khao Sam Roi Yot"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ประจวบคีรีขันธ์",
+          "en": "Prachuap Khiri Khan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "032-821-568",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1016",
+      "location": {
+        "lat": 12.1284,
+        "long": 99.9544,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-sip-ha-chan",
+      "name": {
+        "th": "เขาสิบห้าชั้น",
+        "en": "Khao Sip Ha Chan"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "จันทบุรี",
+          "en": "Chanthaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "098-927-1499",
+          "label": null
+        },
+        {
+          "number": "089-516-1755",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=962",
+      "location": {
+        "lat": 13.1779,
+        "long": 102.0037,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-sok",
+      "name": {
+        "th": "เขาสก",
+        "en": "Khao Sok"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สุราษฎร์ธานี",
+          "en": "Surat Thani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "077-395-155",
+          "label": null
+        },
+        {
+          "number": "077-395-139",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1019",
+      "location": {
+        "lat": 8.9156,
+        "long": 98.5284,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khao-yai",
+      "name": {
+        "th": "เขาใหญ่",
+        "en": "Khao Yai"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "นครราชสีมา",
+          "en": "Nakhon Ratchasima"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "086-092-6527",
+          "label": null
+        },
+        {
+          "number": "086-092-6529",
+          "label": {
+            "th": "(บ้านพัก)",
+            "en": "Lodging"
+          }
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=640",
+      "location": {
+        "lat": 14.439,
+        "long": 101.373,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khelang-banphot",
+      "name": {
+        "th": "เขลางค์บรรพต",
+        "en": "Khelang Banphot"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "ลำปาง",
+          "en": "Lampang"
+        }
+      ],
+      "preparing": true,
+      "phones": [],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=7347",
+      "location": {
+        "lat": 18.2552,
+        "long": 99.5618,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khlong-lan",
+      "name": {
+        "th": "คลองลาน",
+        "en": "Khlong Lan"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "กำแพงเพชร",
+          "en": "Kamphaeng Phet"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "088-407-9915",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=900",
+      "location": {
+        "lat": 16.1293,
+        "long": 99.2809,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khlong-phanom",
+      "name": {
+        "th": "คลองพนม",
+        "en": "Khlong Phanom"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สุราษฎร์ธานี",
+          "en": "Surat Thani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "077-270-905",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1022",
+      "location": {
+        "lat": 8.8801,
+        "long": 98.6741,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khlong-wang-chao",
+      "name": {
+        "th": "คลองวังเจ้า",
+        "en": "Khlong Wang Chao"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "กำแพงเพชร",
+          "en": "Kamphaeng Phet"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "093-790-0935",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=902",
+      "location": {
+        "lat": 16.5061,
+        "long": 99.1703,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khuean-srinagarindra",
+      "name": {
+        "th": "เขื่อนศรีนครินทร์",
+        "en": "Khuean Srinagarindra"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "กาญจนบุรี",
+          "en": "Kanchanaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "062-325-5498",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1004",
+      "location": {
+        "lat": 14.6391,
+        "long": 98.9854,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khun-chae",
+      "name": {
+        "th": "ขุนแจ",
+        "en": "Khun Chae"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงราย",
+          "en": "Chiang Rai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "053-727-569",
+          "label": null
+        },
+        {
+          "number": "084-366-5213",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=903",
+      "location": {
+        "lat": 19.0752,
+        "long": 99.3992,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khun-khan",
+      "name": {
+        "th": "ขุนขาน",
+        "en": "Khun Khan"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "052-000-410",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=907",
+      "location": {
+        "lat": 18.8542,
+        "long": 98.622,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khun-nan",
+      "name": {
+        "th": "ขุนน่าน",
+        "en": "Khun Nan"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "น่าน",
+          "en": "Nan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "054-731-790",
+          "label": null
+        },
+        {
+          "number": "096-697-6954",
+          "label": null
+        },
+        {
+          "number": "084-483-7240",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=934",
+      "location": {
+        "lat": 19.1807,
+        "long": 101.1795,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khun-phra-wo",
+      "name": {
+        "th": "ขุนพะวอ",
+        "en": "Khun Phawo"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ตาก",
+          "en": "Tak"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "055-577-447",
+          "label": null
+        },
+        {
+          "number": "069-754-2841",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=928",
+      "location": {
+        "lat": 17.0376,
+        "long": 98.6297,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khun-sathan",
+      "name": {
+        "th": "ขุนสถาน",
+        "en": "Khun Sathan"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "น่าน",
+          "en": "Nan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "095-148-1645",
+          "label": null
+        },
+        {
+          "number": "087-173-9549",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=935",
+      "location": {
+        "lat": 18.2772,
+        "long": 100.5213,
+        "of": "office"
+      }
+    },
+    {
+      "id": "khwae-noi",
+      "name": {
+        "th": "แควน้อย",
+        "en": "Khwae Noi"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "พิษณุโลก",
+          "en": "Phitsanulok"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "055-906-615",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=792",
+      "location": {
+        "lat": 17.1766,
+        "long": 100.396,
+        "of": "office"
+      }
+    },
+    {
+      "id": "kui-buri",
+      "name": {
+        "th": "กุยบุรี",
+        "en": "Kui Buri"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ประจวบคีรีขันธ์",
+          "en": "Prachuap Khiri Khan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "032-510-453",
+          "label": null
+        },
+        {
+          "number": "032-646-292",
+          "label": null
+        },
+        {
+          "number": "081-776-2410",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1015",
+      "location": {
+        "lat": 12.0518,
+        "long": 99.6238,
+        "of": "office"
+      }
+    },
+    {
+      "id": "laem-son",
+      "name": {
+        "th": "แหลมสน",
+        "en": "Laem Son"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "ระนอง",
+          "en": "Ranong"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "077-861-431",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1005",
+      "location": {
+        "lat": 9.6043,
+        "long": 98.4674,
+        "of": "office"
+      }
+    },
+    {
+      "id": "lam-khlong-ngu",
+      "name": {
+        "th": "ลำคลองงู",
+        "en": "Lam Khlong Ngu"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "กาญจนบุรี",
+          "en": "Kanchanaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "084-913-2381",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1013",
+      "location": {
+        "lat": 14.8893,
+        "long": 98.7861,
+        "of": "office"
+      }
+    },
+    {
+      "id": "lam-nam-kok",
+      "name": {
+        "th": "ลำน้ำกก",
+        "en": "Lam Nam Kok"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงราย",
+          "en": "Chiang Rai"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "083-764-6475",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=905",
+      "location": {
+        "lat": 19.9617,
+        "long": 99.6792,
+        "of": "office"
+      }
+    },
+    {
+      "id": "lam-nam-kraburi",
+      "name": {
+        "th": "ลำน้ำกระบุรี",
+        "en": "Lam nam Kraburi"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "ระนอง",
+          "en": "Ranong"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "077-989-817",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1001",
+      "location": {
+        "lat": 10.0844,
+        "long": 98.6623,
+        "of": "office"
+      }
+    },
+    {
+      "id": "lam-nam-nan",
+      "name": {
+        "th": "ลำน้ำน่าน",
+        "en": "Lam Nam Nan"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "อุตรดิตถ์",
+          "en": "Uttaradit"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "090-604-7793",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=994",
+      "location": {
+        "lat": 17.7676,
+        "long": 100.4895,
+        "of": "office"
+      }
+    },
+    {
+      "id": "lan-sang",
+      "name": {
+        "th": "ลานสาง",
+        "en": "Lan Sang"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ตาก",
+          "en": "Tak"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "055-894-640",
+          "label": null
+        },
+        {
+          "number": "086-443-3010",
+          "label": null
+        },
+        {
+          "number": "082-890-1778",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=933",
+      "location": {
+        "lat": 16.7827,
+        "long": 99.016,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-charim",
+      "name": {
+        "th": "แม่จริม",
+        "en": "Mae Charim"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "น่าน",
+          "en": "Nan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "080-679-9070",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=943",
+      "location": {
+        "lat": 18.6015,
+        "long": 100.9802,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-moei",
+      "name": {
+        "th": "แม่เมย",
+        "en": "Mae Moei"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ตาก",
+          "en": "Tak"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "061-352-3703",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=932",
+      "location": {
+        "lat": 17.4821,
+        "long": 98.0738,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-ngao",
+      "name": {
+        "th": "แม่เงา",
+        "en": "Mae Ngao"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "แม่ฮ่องสอน",
+          "en": "Mae Hong Son"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "084-372-4036",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=972",
+      "location": {
+        "lat": 17.8462,
+        "long": 97.9766,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-ping",
+      "name": {
+        "th": "แม่ปิง",
+        "en": "Mae Ping"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "ลำพูน",
+          "en": "Lamphun"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "061-375-3500",
+          "label": null
+        },
+        {
+          "number": "052-030-480",
+          "label": null
+        },
+        {
+          "number": "052-030-380",
+          "label": null
+        },
+        {
+          "number": "098-808-2827",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=982",
+      "location": {
+        "lat": 17.6703,
+        "long": 98.8702,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-puem",
+      "name": {
+        "th": "แม่ปืม",
+        "en": "Mae Puem"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "พะเยา",
+          "en": "Phayao"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "093-265-3035",
+          "label": null
+        },
+        {
+          "number": "088-290-9433",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=952",
+      "location": {
+        "lat": 19.3512,
+        "long": 99.8691,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-sariang",
+      "name": {
+        "th": "แม่สะเรียง",
+        "en": "Mae Sariang"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "แม่ฮ่องสอน",
+          "en": "Mae Hong Son"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "080-771-3993",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=7349",
+      "location": {
+        "lat": 18.1654,
+        "long": 97.9481,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-takhrai",
+      "name": {
+        "th": "แม่ตะไคร้",
+        "en": "Mae Takhrai"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "052-000-832",
+          "label": null
+        },
+        {
+          "number": "096-680-2727",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=917",
+      "location": {
+        "lat": 18.9664,
+        "long": 99.2419,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-tho",
+      "name": {
+        "th": "แม่โถ",
+        "en": "Mae Tho"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "063-378-6599",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=918",
+      "location": {
+        "lat": 18.2514,
+        "long": 98.2095,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-wa",
+      "name": {
+        "th": "แม่วะ",
+        "en": "Mae Wa"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "ลำปาง",
+          "en": "Lampang"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "081-112-2855",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=979",
+      "location": {
+        "lat": 17.4482,
+        "long": 99.2248,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-wang",
+      "name": {
+        "th": "แม่วาง",
+        "en": "Mae Wang"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "081-881-4729",
+          "label": null
+        },
+        {
+          "number": "063-523-9518",
+          "label": null
+        },
+        {
+          "number": "053-106-759",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=920",
+      "location": {
+        "lat": 18.5268,
+        "long": 98.7542,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-wong",
+      "name": {
+        "th": "แม่วงก์",
+        "en": "Mae Wong"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "กำแพงเพชร",
+          "en": "Kamphaeng Phet"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "090-457-9291",
+          "label": null
+        },
+        {
+          "number": "098-797-3197",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=894",
+      "location": {
+        "lat": 16.0392,
+        "long": 99.2334,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mae-yom",
+      "name": {
+        "th": "แม่ยม",
+        "en": "Mae Yom"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "แพร่",
+          "en": "Phrae"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "054-520-735",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=965",
+      "location": {
+        "lat": 18.6273,
+        "long": 100.1616,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mu-ko-ang-thong",
+      "name": {
+        "th": "หมู่เกาะอ่างทอง",
+        "en": "Mu Ko Ang Thong"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สุราษฎร์ธานี",
+          "en": "Surat Thani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "077-286-025",
+          "label": null
+        },
+        {
+          "number": "077-280-222",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1025",
+      "location": {
+        "lat": 9.1503,
+        "long": 99.3266,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mu-ko-chang",
+      "name": {
+        "th": "หมู่เกาะช้าง",
+        "en": "Mu Ko Chang"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "ตราด",
+          "en": "Trat"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "039-510-928",
+          "label": null
+        },
+        {
+          "number": "082-625-0300",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=971",
+      "location": {
+        "lat": 12.1246,
+        "long": 102.2691,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mu-ko-chumphon",
+      "name": {
+        "th": "หมู่เกาะชุมพร",
+        "en": "Mu Ko Chumphon"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "ชุมพร",
+          "en": "Chumphon"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "077-558-144",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=677",
+      "location": {
+        "lat": 10.3565,
+        "long": 99.2311,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mu-ko-lanta",
+      "name": {
+        "th": "หมู่เกาะลันตา",
+        "en": "Mu Ko Lanta"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "กระบี่",
+          "en": "Krabi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "075-656-576",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=927",
+      "location": {
+        "lat": 7.4705,
+        "long": 99.0978,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mu-ko-phetra",
+      "name": {
+        "th": "หมู่เกาะเภตรา",
+        "en": "Mu Ko Phetra"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สตูล",
+          "en": "Satun"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "074-740-272",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1014",
+      "location": {
+        "lat": 6.8354,
+        "long": 99.755,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mu-ko-ranong",
+      "name": {
+        "th": "หมู่เกาะระนอง",
+        "en": "Mu Ko Ranong"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "ระนอง",
+          "en": "Ranong"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "077-880-438",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1003",
+      "location": {
+        "lat": 9.8749,
+        "long": 98.5873,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mu-ko-similan",
+      "name": {
+        "th": "หมู่เกาะสิมิลัน",
+        "en": "Mu Ko Similan"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "พังงา",
+          "en": "Phang Nga"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "076-453-272",
+          "label": null
+        },
+        {
+          "number": "076-453-273",
+          "label": null
+        },
+        {
+          "number": "076-453-275",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=865",
+      "location": {
+        "lat": 8.5716,
+        "long": 98.2297,
+        "of": "office"
+      }
+    },
+    {
+      "id": "mu-ko-surin",
+      "name": {
+        "th": "หมู่เกาะสุรินทร์",
+        "en": "Mu Ko Surin"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "พังงา",
+          "en": "Phang Nga"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "076-472-145",
+          "label": null
+        },
+        {
+          "number": "076-472-146",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=996",
+      "location": {
+        "lat": 9.2263,
+        "long": 98.3745,
+        "of": "office"
+      }
+    },
+    {
+      "id": "na-yung-nam-som",
+      "name": {
+        "th": "นายูง - น้ำโสม",
+        "en": "Na Yung - Nam Som"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "อุดรธานี",
+          "en": "Udon Thani"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "085-646-1352",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=955",
+      "location": {
+        "lat": 17.9248,
+        "long": 102.2509,
+        "of": "office"
+      }
+    },
+    {
+      "id": "nam-nao",
+      "name": {
+        "th": "น้ำหนาว",
+        "en": "Nam Nao"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "เพชรบูรณ์",
+          "en": "Phetchabun"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "061-042-8234",
+          "label": null
+        },
+        {
+          "number": "081-888-4107",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=960",
+      "location": {
+        "lat": 16.7384,
+        "long": 101.57,
+        "of": "office"
+      }
+    },
+    {
+      "id": "nam-phong",
+      "name": {
+        "th": "น้ำพอง",
+        "en": "Nam Phong"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "ขอนแก่น",
+          "en": "Khon Kaen"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "096-739-7920",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=890",
+      "location": {
+        "lat": 16.6245,
+        "long": 102.5701,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-buatong-namphu-chet-si",
+      "name": {
+        "th": "น้ำตกบัวตอง - น้ำพุเจ็ดสี",
+        "en": "Namtok Buatong - Namphu Chet Si"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "087-173-5860",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=7346",
+      "location": {
+        "lat": 19.0694,
+        "long": 99.0792,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-chat-trakan",
+      "name": {
+        "th": "น้ำตกชาติตระการ",
+        "en": "Namtok Chat Trakan"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "พิษณุโลก",
+          "en": "Phitsanulok"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "055-906-522",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=791",
+      "location": {
+        "lat": 17.2994,
+        "long": 100.6799,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-chet-sao-noi",
+      "name": {
+        "th": "น้ำตกเจ็ดสาวน้อย",
+        "en": "Namtok Chet Sao Noi"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "สระบุรี",
+          "en": "Saraburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "036-346-586",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=891",
+      "location": {
+        "lat": 14.7255,
+        "long": 101.1889,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-huai-yang",
+      "name": {
+        "th": "น้ำตกห้วยยาง",
+        "en": "Namtok Huai Yang"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ประจวบคีรีขันธ์",
+          "en": "Prachuap Khiri Khan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "084-701-2795",
+          "label": null
+        },
+        {
+          "number": "098-312-6808",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1018",
+      "location": {
+        "lat": 11.6258,
+        "long": 99.6143,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-khlong-kaeo",
+      "name": {
+        "th": "น้ำตกคลองแก้ว",
+        "en": "Namtok Khlong Kaeo"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "ตราด",
+          "en": "Trat"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "063-958-5404",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=966",
+      "location": {
+        "lat": 12.6184,
+        "long": 102.5777,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-mae-surin",
+      "name": {
+        "th": "น้ำตกแม่สุรินทร์",
+        "en": "Namtok Mae Surin"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "แม่ฮ่องสอน",
+          "en": "Mae Hong Son"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "053-061-073",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=969",
+      "location": {
+        "lat": 19.3536,
+        "long": 97.981,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-ngao",
+      "name": {
+        "th": "น้ำตกหงาว",
+        "en": "Namtok Ngao"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "ระนอง",
+          "en": "Ranong"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "077-810-651",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1000",
+      "location": {
+        "lat": 9.8563,
+        "long": 98.6276,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-pha-charoen",
+      "name": {
+        "th": "น้ำตกพาเจริญ",
+        "en": "Namtok Pha Charoen"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ตาก",
+          "en": "Tak"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "055-508-922",
+          "label": null
+        },
+        {
+          "number": "055-030-178",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=931",
+      "location": {
+        "lat": 16.5022,
+        "long": 98.7525,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-phlio",
+      "name": {
+        "th": "น้ำตกพลิ้ว",
+        "en": "Namtok Phlio"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "จันทบุรี",
+          "en": "Chanthaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "039-434-528",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=963",
+      "location": {
+        "lat": 12.5287,
+        "long": 102.1803,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-sai-khao",
+      "name": {
+        "th": "น้ำตกทรายขาว",
+        "en": "Namtok Sai Khao"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "ปัตตานี",
+          "en": "Pattani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "073-420-295",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=984",
+      "location": {
+        "lat": 6.6573,
+        "long": 101.0955,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-sam-lan",
+      "name": {
+        "th": "น้ำตกสามหลั่น",
+        "en": "Namtok Sam Lan"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "สระบุรี",
+          "en": "Saraburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "036-713-829",
+          "label": null
+        },
+        {
+          "number": "036-713-830",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=893",
+      "location": {
+        "lat": 14.4379,
+        "long": 100.9619,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-si-khit",
+      "name": {
+        "th": "น้ำตกสี่ขีด",
+        "en": "Namtok Si Khit"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "นครศรีธรรมราช",
+          "en": "Nakhon Si Thammarat"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "095-257-9806",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=941",
+      "location": {
+        "lat": 9.0146,
+        "long": 99.7712,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-sipo",
+      "name": {
+        "th": "น้ำตกซีโป",
+        "en": "Namtok Sipo"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "นราธิวาส",
+          "en": "Narathiwat"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "081-957-2109",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=975",
+      "location": {
+        "lat": 6.2717,
+        "long": 101.6409,
+        "of": "office"
+      }
+    },
+    {
+      "id": "namtok-yong",
+      "name": {
+        "th": "น้ำตกโยง",
+        "en": "Namtok Yong"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "นครศรีธรรมราช",
+          "en": "Nakhon Si Thammarat"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "075-809-277",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=939",
+      "location": {
+        "lat": 8.1722,
+        "long": 99.7417,
+        "of": "office"
+      }
+    },
+    {
+      "id": "nunthaburi",
+      "name": {
+        "th": "นันทบุรี",
+        "en": "Nanthaburi"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "น่าน",
+          "en": "Nan"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "065-416-8853",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=942",
+      "location": {
+        "lat": 19.129,
+        "long": 100.6422,
+        "of": "office"
+      }
+    },
+    {
+      "id": "op-khan",
+      "name": {
+        "th": "ออบขาน",
+        "en": "Op Khan"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "086-181-1068",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=923",
+      "location": {
+        "lat": 18.7229,
+        "long": 98.8216,
+        "of": "office"
+      }
+    },
+    {
+      "id": "op-luang",
+      "name": {
+        "th": "ออบหลวง",
+        "en": "Op Luang"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "081-602-1290",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=925",
+      "location": {
+        "lat": 18.2223,
+        "long": 98.4828,
+        "of": "office"
+      }
+    },
+    {
+      "id": "pa-hin-ngam",
+      "name": {
+        "th": "ป่าหินงาม",
+        "en": "Pa Hin Ngam"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "ชัยภูมิ",
+          "en": "Chaiyaphum"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "044-056-141",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=899",
+      "location": {
+        "lat": 15.6318,
+        "long": 101.3939,
+        "of": "office"
+      }
+    },
+    {
+      "id": "pang-sida",
+      "name": {
+        "th": "ปางสีดา",
+        "en": "Pang Sida"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "สระแก้ว",
+          "en": "Sa Kaeo"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "037-247-948",
+          "label": null
+        },
+        {
+          "number": "081-862-1511",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=993",
+      "location": {
+        "lat": 13.984,
+        "long": 102.2039,
+        "of": "office"
+      }
+    },
+    {
+      "id": "pha-daeng",
+      "name": {
+        "th": "ผาแดง",
+        "en": "Pha Daeng"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "053-046-370",
+          "label": null
+        },
+        {
+          "number": "084-806-6021",
+          "label": null
+        },
+        {
+          "number": "093-170-5231",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=916",
+      "location": {
+        "lat": 19.6287,
+        "long": 98.9562,
+        "of": "office"
+      }
+    },
+    {
+      "id": "pha-taem",
+      "name": {
+        "th": "ผาแต้ม",
+        "en": "Pha Taem"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "อุบลราชธานี",
+          "en": "Ubon Ratchathani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "045-252-581",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=957",
+      "location": {
+        "lat": 15.4022,
+        "long": 105.4999,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-chi-fa-forest",
+      "name": {
+        "th": "ภูชี้ฟ้า",
+        "en": "Phu Chi Fa"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงราย",
+          "en": "Chiang Rai"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "084-807-9848",
+          "label": {
+            "th": "(จนท.)",
+            "en": "Staff"
+          }
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=7348",
+      "location": {
+        "lat": 19.8497,
+        "long": 100.4461,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-chong-na-yoi",
+      "name": {
+        "th": "ภูจองนายอย",
+        "en": "Phu Chong Na Yoi"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "อุบลราชธานี",
+          "en": "Ubon Ratchathani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "045-210-706",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=958",
+      "location": {
+        "lat": 14.4339,
+        "long": 105.2526,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-hin-chom-that-phu-phra-bat",
+      "name": {
+        "th": "ภูหินจอมธาตุ - ภูพระบาท",
+        "en": "Phu Hin Chom That - Phu Phra Bat"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "อุดรธานี",
+          "en": "Udon Thani"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "061-460-6624",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=2608",
+      "location": {
+        "lat": 17.3474,
+        "long": 102.4742,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-hin-rong-kla",
+      "name": {
+        "th": "ภูหินร่องกล้า",
+        "en": "Phu Hin Rong Kla"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "พิษณุโลก",
+          "en": "Phitsanulok"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "081-596-5977",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=790",
+      "location": {
+        "lat": 17.0036,
+        "long": 100.9939,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-kao-phu-phan-kham",
+      "name": {
+        "th": "ภูเก้า - ภูพานคำ",
+        "en": "Phu Kao - Phu Phan Kham"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "หนองบัวลำภู",
+          "en": "Nong Bua Lam Phu"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "063-648-4821",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=892",
+      "location": {
+        "lat": 16.8116,
+        "long": 102.6112,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-kradueng",
+      "name": {
+        "th": "ภูกระดึง",
+        "en": "Phu Kradueng"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "เลย",
+          "en": "Loei"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "042-810-833",
+          "label": null
+        },
+        {
+          "number": "042-810-834",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=945",
+      "location": {
+        "lat": 16.871,
+        "long": 101.8472,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-laen-kha",
+      "name": {
+        "th": "ภูแลนคา",
+        "en": "Phu Laenkha"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "ชัยภูมิ",
+          "en": "Chaiyaphum"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "044-109-786",
+          "label": null
+        },
+        {
+          "number": "093-093-9193",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=901",
+      "location": {
+        "lat": 15.9997,
+        "long": 101.8941,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-langka",
+      "name": {
+        "th": "ภูลังกา",
+        "en": "Phu Langka"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "นครพนม",
+          "en": "Nakhon Phanom"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "042-530766",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=906",
+      "location": {
+        "lat": 17.9846,
+        "long": 104.1401,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-pha-lek",
+      "name": {
+        "th": "ภูผาเหล็ก",
+        "en": "Phu Pha Lek"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "สกลนคร",
+          "en": "Sakon Nakhon"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "042-707-513",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=953",
+      "location": {
+        "lat": 17.2673,
+        "long": 103.4589,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-pha-man",
+      "name": {
+        "th": "ภูผาม่าน",
+        "en": "Phu Pha Man"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "ขอนแก่น",
+          "en": "Khon Kaen"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "043-001-753",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=895",
+      "location": {
+        "lat": 16.757,
+        "long": 101.9679,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-pha-thoep",
+      "name": {
+        "th": "ภูผาเทิบ",
+        "en": "Phu Pha Thoep"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "มุกดาหาร",
+          "en": "Mukdahan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "042-676-474",
+          "label": null
+        },
+        {
+          "number": "042-601-753",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=911",
+      "location": {
+        "lat": 16.4352,
+        "long": 104.8055,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-pha-yon",
+      "name": {
+        "th": "ภูผายล",
+        "en": "Phu Pha Yon"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "สกลนคร",
+          "en": "Sakon Nakhon"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "042-707-214",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=951",
+      "location": {
+        "lat": 16.929,
+        "long": 104.1775,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-phan",
+      "name": {
+        "th": "ภูพาน",
+        "en": "Phu Phan"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "สกลนคร",
+          "en": "Sakon Nakhon"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "086-459-5600",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=954",
+      "location": {
+        "lat": 17.0613,
+        "long": 103.9718,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-ruea",
+      "name": {
+        "th": "ภูเรือ",
+        "en": "Phu Ruea"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "เลย",
+          "en": "Loei"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "042-810-965",
+          "label": null
+        },
+        {
+          "number": "088-509-5299",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=946",
+      "location": {
+        "lat": 17.4816,
+        "long": 101.3517,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-sa-dok-bua",
+      "name": {
+        "th": "ภูสระดอกบัว",
+        "en": "Phu Sa Dok Bua"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "มุกดาหาร",
+          "en": "Mukdahan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "042-620-615",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=913",
+      "location": {
+        "lat": 16.2334,
+        "long": 104.7806,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-sang",
+      "name": {
+        "th": "ภูซาง",
+        "en": "Phu Sang"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "พะเยา",
+          "en": "Phayao"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "093-293-5099",
+          "label": null
+        },
+        {
+          "number": "054-070-205",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=949",
+      "location": {
+        "lat": 19.6602,
+        "long": 100.375,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-soi-dao",
+      "name": {
+        "th": "ภูสอยดาว",
+        "en": "Phu Soi Dao"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "พิษณุโลก",
+          "en": "Phitsanulok"
+        },
+        {
+          "th": "อุตรดิตถ์",
+          "en": "Uttaradit"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "055-436-793",
+          "label": null
+        },
+        {
+          "number": "095-629-9528",
+          "label": null
+        },
+        {
+          "number": "091-024-7633",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=991",
+      "location": {
+        "lat": 17.6966,
+        "long": 100.9471,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-suan-sai",
+      "name": {
+        "th": "ภูสวนทราย",
+        "en": "Phu Suan Sai"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "เลย",
+          "en": "Loei"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "094-239-2498",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=948",
+      "location": {
+        "lat": 17.5035,
+        "long": 100.9389,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-toei",
+      "name": {
+        "th": "พุเตย",
+        "en": "Phu Toei"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "สุพรรณบุรี",
+          "en": "Suphan Buri"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "035-960-240",
+          "label": null
+        },
+        {
+          "number": "081-934-2240",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=919",
+      "location": {
+        "lat": 14.9468,
+        "long": 99.4157,
+        "of": "office"
+      }
+    },
+    {
+      "id": "phu-wiang",
+      "name": {
+        "th": "ภูเวียง",
+        "en": "Phu Wiang"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "ขอนแก่น",
+          "en": "Khon Kaen"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "043-358-073",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=896",
+      "location": {
+        "lat": 16.6809,
+        "long": 102.237,
+        "of": "office"
+      }
+    },
+    {
+      "id": "ramkhamhaeng",
+      "name": {
+        "th": "รามคำแหง",
+        "en": "Ramkhamhaeng"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "สุโขทัย",
+          "en": "Sukhothai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "055-910-0001",
+          "label": null
+        },
+        {
+          "number": "098-883-9297",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=983",
+      "location": {
+        "lat": 16.8775,
+        "long": 99.693,
+        "of": "office"
+      }
+    },
+    {
+      "id": "sai-thong",
+      "name": {
+        "th": "ไทรทอง",
+        "en": "Sai Thong"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "ชัยภูมิ",
+          "en": "Chaiyaphum"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "089-282-3437",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=898",
+      "location": {
+        "lat": 15.8714,
+        "long": 101.5155,
+        "of": "office"
+      }
+    },
+    {
+      "id": "sai-yok",
+      "name": {
+        "th": "ไทรโยค",
+        "en": "Sai Yok"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "กาญจนบุรี",
+          "en": "Kanchanaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "034-686-024",
+          "label": null
+        },
+        {
+          "number": "089-028-1958",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1011",
+      "location": {
+        "lat": 14.437,
+        "long": 98.8507,
+        "of": "office"
+      }
+    },
+    {
+      "id": "salawin",
+      "name": {
+        "th": "สาละวิน",
+        "en": "Salawin"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "แม่ฮ่องสอน",
+          "en": "Mae Hong Son"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "053-071-429",
+          "label": null
+        },
+        {
+          "number": "081-366-7356",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=973",
+      "location": {
+        "lat": 18.1643,
+        "long": 97.8849,
+        "of": "office"
+      }
+    },
+    {
+      "id": "san-kala-khiri",
+      "name": {
+        "th": "สันกาลาคีรี",
+        "en": "San Kala Khiri"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สงขลา",
+          "en": "Songkhla"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "074-801-347",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1009",
+      "location": {
+        "lat": 6.3266,
+        "long": 100.9231,
+        "of": "office"
+      }
+    },
+    {
+      "id": "si-lanna",
+      "name": {
+        "th": "ศรีลานนา",
+        "en": "Si Lanna"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงใหม่",
+          "en": "Chiang Mai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "053-317-495",
+          "label": null
+        },
+        {
+          "number": "053-479-079",
+          "label": null
+        },
+        {
+          "number": "053-479-090",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=921",
+      "location": {
+        "lat": 19.178,
+        "long": 99.0305,
+        "of": "office"
+      }
+    },
+    {
+      "id": "si-nan",
+      "name": {
+        "th": "ศรีน่าน",
+        "en": "Si Nan"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "น่าน",
+          "en": "Nan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "098-803-2872",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=944",
+      "location": {
+        "lat": 18.3675,
+        "long": 100.8399,
+        "of": "office"
+      }
+    },
+    {
+      "id": "si-phang-nga",
+      "name": {
+        "th": "ศรีพังงา",
+        "en": "Si Phang-nga"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "พังงา",
+          "en": "Phang Nga"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "086-952-5246",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=995",
+      "location": {
+        "lat": 8.9983,
+        "long": 98.4579,
+        "of": "office"
+      }
+    },
+    {
+      "id": "si-satchanalai",
+      "name": {
+        "th": "ศรีสัชนาลัย",
+        "en": "Si Satchanalai"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "สุโขทัย",
+          "en": "Sukhothai"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "055-910-022",
+          "label": null
+        },
+        {
+          "number": "055-910-023",
+          "label": null
+        },
+        {
+          "number": "095-306-4837",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=985",
+      "location": {
+        "lat": 17.5536,
+        "long": 99.4851,
+        "of": "office"
+      }
+    },
+    {
+      "id": "sirinat",
+      "name": {
+        "th": "สิรินาถ",
+        "en": "Sirinat"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "ภูเก็ต",
+          "en": "Phuket"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "076-328-226",
+          "label": null
+        },
+        {
+          "number": "076-327-152",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=889",
+      "location": {
+        "lat": 8.0956,
+        "long": 98.3003,
+        "of": "office"
+      }
+    },
+    {
+      "id": "ta-phraya",
+      "name": {
+        "th": "ตาพระยา",
+        "en": "Ta Phraya"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "สระแก้ว",
+          "en": "Sa Kaeo"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "037-247-933",
+          "label": null
+        },
+        {
+          "number": "081-178-8119",
+          "label": null
+        },
+        {
+          "number": "063-890-5230",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=910",
+      "location": {
+        "lat": 14.132,
+        "long": 102.6692,
+        "of": "office"
+      }
+    },
+    {
+      "id": "tai-rom-yen",
+      "name": {
+        "th": "ใต้ร่มเย็น",
+        "en": "Tai Rom Yen"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สุราษฎร์ธานี",
+          "en": "Surat Thani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "093-574-8422",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1023",
+      "location": {
+        "lat": 8.8632,
+        "long": 99.4784,
+        "of": "office"
+      }
+    },
+    {
+      "id": "taksin-maharat",
+      "name": {
+        "th": "ตากสินมหาราช",
+        "en": "Taksin Maharat"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "ตาก",
+          "en": "Tak"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "055-511-429",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=929",
+      "location": {
+        "lat": 16.7808,
+        "long": 98.9288,
+        "of": "office"
+      }
+    },
+    {
+      "id": "tarutao",
+      "name": {
+        "th": "ตะรุเตา",
+        "en": "Tarutao"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สตูล",
+          "en": "Satun"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "074-783-597",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1010",
+      "location": {
+        "lat": 6.8606,
+        "long": 99.7222,
+        "of": "office"
+      }
+    },
+    {
+      "id": "tat-mok",
+      "name": {
+        "th": "ตาดหมอก",
+        "en": "Tat Mok"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "เพชรบูรณ์",
+          "en": "Phetchabun"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "088-278-7108",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=959",
+      "location": {
+        "lat": 16.3857,
+        "long": 101.2679,
+        "of": "office"
+      }
+    },
+    {
+      "id": "tat-ton",
+      "name": {
+        "th": "ตาดโตน",
+        "en": "Tat Ton"
+      },
+      "region": "northeast",
+      "provinces": [
+        {
+          "th": "ชัยภูมิ",
+          "en": "Chaiyaphum"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "044-104-002",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=897",
+      "location": {
+        "lat": 15.9817,
+        "long": 102.0339,
+        "of": "office"
+      }
+    },
+    {
+      "id": "thale-ban",
+      "name": {
+        "th": "ทะเลบัน",
+        "en": "Thale Ban"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สตูล",
+          "en": "Satun"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "074-750-758",
+          "label": null
+        },
+        {
+          "number": "083-533-1710",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1012",
+      "location": {
+        "lat": 6.709,
+        "long": 100.1691,
+        "of": "office"
+      }
+    },
+    {
+      "id": "tham-luang-khun-nam-nang-non",
+      "name": {
+        "th": "ถ้ำหลวง - ขุนน้ำนางนอน",
+        "en": "Tham Luang - Khun Nam Nang Non"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "เชียงราย",
+          "en": "Chiang Rai"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "080-792-5095",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=11653",
+      "location": {
+        "lat": 20.3813,
+        "long": 99.8672,
+        "of": "office"
+      }
+    },
+    {
+      "id": "tham-pha-thai",
+      "name": {
+        "th": "ถ้ำผาไท",
+        "en": "Tham Pha Tai"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "ลำปาง",
+          "en": "Lampang"
+        }
+      ],
+      "preparing": true,
+      "phones": [
+        {
+          "number": "082-936-7076",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=977",
+      "location": {
+        "lat": 18.6036,
+        "long": 99.8979,
+        "of": "office"
+      }
+    },
+    {
+      "id": "tham-pla-namtok-pha-suea",
+      "name": {
+        "th": "ถ้ำปลา - น้ำตกผาเสื่อ",
+        "en": "Tham Pla - Namtok Pha Suea"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "แม่ฮ่องสอน",
+          "en": "Mae Hong Son"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "085-706-6663",
+          "label": null
+        },
+        {
+          "number": "082-191-1746",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=968",
+      "location": {
+        "lat": 19.4256,
+        "long": 97.9871,
+        "of": "office"
+      }
+    },
+    {
+      "id": "tham-sakoen",
+      "name": {
+        "th": "ถ้ำสะเกิน",
+        "en": "Tham Sakoen"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "น่าน",
+          "en": "Nan"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "089-045-9831",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=940",
+      "location": {
+        "lat": 19.3837,
+        "long": 100.5389,
+        "of": "office"
+      }
+    },
+    {
+      "id": "than-bok-khorani",
+      "name": {
+        "th": "ธารโบกขรณี",
+        "en": "Than Bok Khorani"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "กระบี่",
+          "en": "Krabi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "075-681-096",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=926",
+      "location": {
+        "lat": 8.3887,
+        "long": 98.7346,
+        "of": "office"
+      }
+    },
+    {
+      "id": "than-sadet-ko-pha-ngan",
+      "name": {
+        "th": "ธารเสด็จ - เกาะพะงัน",
+        "en": "Than Sadet - Ko Pha-ngan"
+      },
+      "region": "south",
+      "provinces": [
+        {
+          "th": "สุราษฎร์ธานี",
+          "en": "Surat Thani"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "094-787-4498",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1024",
+      "location": {
+        "lat": 9.7356,
+        "long": 100.0129,
+        "of": "office"
+      }
+    },
+    {
+      "id": "thap-lan",
+      "name": {
+        "th": "ทับลาน",
+        "en": "Thap Lan"
+      },
+      "region": "east",
+      "provinces": [
+        {
+          "th": "ปราจีนบุรี",
+          "en": "Prachin Buri"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "092-550-0172",
+          "label": null
+        },
+        {
+          "number": "037-210-043",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=986",
+      "location": {
+        "lat": 14.2183,
+        "long": 101.9009,
+        "of": "office"
+      }
+    },
+    {
+      "id": "thong-pha-phum",
+      "name": {
+        "th": "ทองผาภูมิ",
+        "en": "Thong Pha Phum"
+      },
+      "region": "west",
+      "provinces": [
+        {
+          "th": "กาญจนบุรี",
+          "en": "Kanchanaburi"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "034-510-979",
+          "label": null
+        },
+        {
+          "number": "098-252-0359",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=1008",
+      "location": {
+        "lat": 14.6933,
+        "long": 98.4045,
+        "of": "office"
+      }
+    },
+    {
+      "id": "thung-salaeng-luang",
+      "name": {
+        "th": "ทุ่งแสลงหลวง",
+        "en": "Thung Salaeng Luang"
+      },
+      "region": "central",
+      "provinces": [
+        {
+          "th": "พิษณุโลก",
+          "en": "Phitsanulok"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "088-756-4940",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=737",
+      "location": {
+        "lat": 16.8425,
+        "long": 100.8796,
+        "of": "office"
+      }
+    },
+    {
+      "id": "ton-sak-yai",
+      "name": {
+        "th": "ต้นสักใหญ่",
+        "en": "Ton Sak Yai"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "อุตรดิตถ์",
+          "en": "Uttaradit"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "064-083-0886",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=987",
+      "location": {
+        "lat": 17.5974,
+        "long": 100.5491,
+        "of": "office"
+      }
+    },
+    {
+      "id": "wiang-kosai",
+      "name": {
+        "th": "เวียงโกศัย",
+        "en": "Wiang Kosai"
+      },
+      "region": "north",
+      "provinces": [
+        {
+          "th": "แพร่",
+          "en": "Phrae"
+        }
+      ],
+      "preparing": false,
+      "phones": [
+        {
+          "number": "081-030-8663",
+          "label": null
+        }
+      ],
+      "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=967",
+      "location": {
+        "lat": 17.9677,
+        "long": 99.5939,
+        "of": "office"
+      }
+    }
+  ]
+}

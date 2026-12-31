@@ -1,0 +1,4627 @@
+{
+  "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+  "dataset": "https://data.go.th/dataset/gdpublish-dataset-03-11-01",
+  "as_of": "2026-01-07",
+  "checked": "2026-12-31",
+  "closures": [
+    {
+      "park_id": "ao-manao-khao-tanyong",
+      "name": {
+        "th": "ชายหาดอ่าวมะนาว น้ำตกธาราสวรรค์ จุดชมทิวทัศน์",
+        "en": "Ao Manao Beach, Thara Sawan Waterfall and the viewpoint"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-15",
+          "to": "12-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "ao-phang-nga",
+      "name": {
+        "th": "เกาะละวะใหญ่ อ่าวเคียน เกาะโบยใหญ่ บ้านโซน 2 (เกาะละวะใหญ่) ลานกางเต็นท์อ่าวพังงา",
+        "en": "Ko Lawa Yai Ao Khian Ko Boi Yai Accommodation zone 2 (Ko Lawa Yai) Ao Phang-nga Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "ao-siam",
+      "name": {
+        "th": "เกาะทะลุ เส้นทางศึกษาธรรมชาติป่ายางนา ลานกางเต็นท์",
+        "en": "Ko Thalu Pa Yang Na Nature Trail Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "12-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "bang-lang",
+      "name": {
+        "th": "น้ำตกธารโต น้ำตกละอองรุ้ง ลานกางเต็นท์บางลาง",
+        "en": "Namtok Than To Namtok La-ong Rung Bang Lang Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "12-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "budo-su-ngai-padi",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "12-25"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "chae-son",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติน้ำตกแม่เปียก เส้นทางศึกษาธรรมชาติดอยจิกจ้อง จุดชมทิวทัศน์ดอยล้าน จุดชมทิวทัศน์กิ่วฝิ่น ลานกางเต็นท์หน่วยพิทักษ์ฯที่ จซ.7 (ดอยล้าน)",
+        "en": "Mae Piak Waterfall Nature Trail, Doi Chik Chong Nature Trail, Doi Lan Viewpoint, Kio Fin Viewpoint and Doi Lan Campsite (ranger station 7)"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว เนื่องจากพบรอยสอยโคร่ง",
+        "en": "Temporarily closed after signs of a tiger were found"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "dated",
+          "from": "2026-12-21",
+          "to": "2027-01-31"
+        },
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "10-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "chaloem-phrakiat-thai-prachan",
+      "name": {
+        "th": "ลานกางเต็นท์อ่างเก็บน้ำไทยประจัน",
+        "en": "Thai Prachan Camsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "chaloem-phrakiat-thai-prachan",
+      "name": {
+        "th": "บางกะม่า",
+        "en": "Bang Ka Ma"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "chaloem-rattanakosin",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติเดินป่าระยะไกลยอดเขากำแพง ลานกางเต็นท์ยอดเขากำแพง",
+        "en": "Yot Khao Kum Paeng hiking trail Khao Kum Paeng Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "10-17"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "chet-kot-pong-kon-sao",
+      "name": {
+        "th": "อ่างเก็บน้ำซับป่าว่าน จุดชมวิวผานางอาย น้ำตกคลองผักหนาม น้ำตกหินดาด น้ำตกเจ็ดคดใหญ่ น้ำตกเจ็ดคดใต้ น้ำตกเจ็ดคดกลาง น้ำตกเจ็ดคดเหนือ ลานกางเต็นท์",
+        "en": "Sap Pa Wan Reservoir Pha Nang Ai Viewpoint Namtok Khlong Phak Nam Namtok Hin Dad Namtok Jedkod Yai Namtok Jedkod Tai Namtok Jedkod Klang Namtok Jedkod Nuea Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "03-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-chong",
+      "name": {
+        "th": "ยอดดอยจง",
+        "en": "Doi Chong peak"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "07-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-inthanon",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติกิ่วแม่ปาน น้ำตกลานเสด็จ",
+        "en": "Kio Mae Pan Nature trail Namtok Lan Sadet"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-inthanon",
+      "name": {
+        "th": "ลานกางเต็นท์ดงสน",
+        "en": "Dong Son Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-15",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-inthanon",
+      "name": {
+        "th": "ลานกางเต็นท์น้ำตกแม่ปาน",
+        "en": "Namtok Mae Pan campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "01-04",
+          "to": "12-28"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-khun-tan",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-luang",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-luang",
+      "name": {
+        "th": "น้ำตกธารทอง",
+        "en": "Namtok Than Thong"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-pha-hom-pok",
+      "name": {
+        "th": "ถ้ำห้วยบอน ดอยผ้าห่มปก ลานกางเต็นท์โครงการบ้านเล็กในป่าใหญ่ ลานกางเต็นท์ดอยกิ่วลม ลานกางเต็นท์ซุยถัง",
+        "en": "Huai Bon Cave, Doi Pha Hom Pok, Ban Lek Nai Pa Yai Campsite, Doi Kio Lom Campsite and Sui Thang Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "10-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-pha-hom-pok",
+      "name": {
+        "th": "ลานกางเต็นท์ดอยลาง",
+        "en": "Doi Lang Campsite"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-pha-klong",
+      "name": {
+        "th": "ภูเขาหินปะการัง ถ้ำเอราวัณ-แก่งหลวง บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์ภูเขาหินปะการัง ลานกางเต็นท์แก่งหลวง",
+        "en": "Phu Khao Hin Pakarang Tham Erawan-Kaeng Luang Accommodation zone 1 (Headquarters) Phu Khao Hin Pakarang and Kaeng Luang Campsites"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-phu-kha",
+      "name": {
+        "th": "ล่องแก่งน้ำว้าตอนกลาง",
+        "en": "Whitewater rafting on the middle stretch of the Nam Wa River"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "07-31"
+        }
+      ],
+      "mismatch": true,
+      "colour_mismatch": false,
+      "english_periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "07-14"
+        }
+      ]
+    },
+    {
+      "park_id": "doi-phu-kha",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติระยะไกลดอยภูแว",
+        "en": "Doi Phu Wae Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-phu-kha",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติระยะไกลเด่นช้างนอน",
+        "en": "Den Chang Non Hiking Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-17",
+          "to": "09-14"
+        }
+      ],
+      "mismatch": true,
+      "colour_mismatch": false,
+      "english_periods": [
+        {
+          "kind": "annual",
+          "from": "03-16",
+          "to": "09-14"
+        }
+      ]
+    },
+    {
+      "park_id": "doi-phu-kha",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติระยะไกลน้ำตกขุนน้ำปัว",
+        "en": "Namtok Khun Nam Pua Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": true,
+      "colour_mismatch": false,
+      "english_periods": [
+        {
+          "kind": "annual",
+          "from": "05-16",
+          "to": "09-30"
+        }
+      ]
+    },
+    {
+      "park_id": "doi-phu-kha",
+      "name": {
+        "th": "น้ำตกตาดหลวง เส้นทางศึกษาธรรมชาติภู 1700 เส้นทางศึกษาธรรมชาติดอกชมพูภูคา",
+        "en": "Tat Luang Waterfall, Phu 1700 Nature Trail and Dok Chomphu Phu Kha Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-phu-nang",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-soi-malai-mai-klai-pen-hin",
+      "name": {
+        "th": "ดอยหลวงตาก",
+        "en": "Doi Luang Tak"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-soi-malai-mai-klai-pen-hin",
+      "name": {
+        "th": "ดอยสอยมาลัย-ดอยสอยดาว",
+        "en": "Doi Soi Malai-Doi Soi Dao"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-suthep-pui",
+      "name": {
+        "th": "ยอดดอยปุย ลานกางเต็นท์ดอยปุย",
+        "en": "Doi Pui Peak Doi Pui Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "doi-wiang-pha",
+      "name": {
+        "th": "ยอดดอยเวียงผา",
+        "en": "Doi Wiang Pha"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-15",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-chao-mai",
+      "name": {
+        "th": "เกาะเชือก เกาะแหวน",
+        "en": "Ko Cheuk Ko Wan"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-chao-mai",
+      "name": {
+        "th": "เกาะมุก เกาะกระดาน",
+        "en": "Ko Muk Ko Kradan"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-chao-mai",
+      "name": {
+        "th": "ถ้ำมรกต",
+        "en": "Tham Morakot"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "09-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-chao-mai",
+      "name": {
+        "th": "ปิดกิจกรรมดำน้ำตื้น (",
+        "en": "Snorkeling and water activities at the coral reef off Ko Kradan"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว",
+        "en": "Temporarily closed"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "since",
+          "from": "05-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-khanom-mu-ko-thale-tai",
+      "name": {
+        "th": "เกาะวังนอก เกาะท่าไร่",
+        "en": "Ko Wang Nok Ko Ta Rai"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-15",
+          "to": "12-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-khanom-mu-ko-thale-tai",
+      "name": {
+        "th": "น้ำตกกลางทอง เขาดาดฟ้า เส้นทางศึกษาธรรมชาติท้องหยี",
+        "en": "Klang Thong Waterfall, Khao Dat Fa and Thong Yi Nature Trail"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": true,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-noppharat-thara-mu-ko-phi-phi",
+      "name": {
+        "th": "อ่าวมาหยา อ่าวโละซามะ อ่าวลอกอ",
+        "en": "Ao Maya Ao Losama Ao Loko"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-noppharat-thara-mu-ko-phi-phi",
+      "name": {
+        "th": "การดำน้ำบริเวณเกาะไก่ด้านทิศตะวันตก (อ่าวค้างคาว)",
+        "en": "Diving west of Ko Kai (Ao Khang Khao)"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว",
+        "en": "Temporarily closed"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "since",
+          "from": "05-16"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-noppharat-thara-mu-ko-phi-phi",
+      "name": {
+        "th": "เกาะยูง",
+        "en": "Ko Yung"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-wanakon",
+      "name": {
+        "th": "เกาะจาน เกาะท้ายทรีย์",
+        "en": "Ko Chan Ko Tai Si"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "01-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "hat-wanakon",
+      "name": {
+        "th": "ลานกางเต็นท์หาดวนกร",
+        "en": "Hat Wanakon Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "huai-nam-dang",
+      "name": {
+        "th": "น้ำตกแม่หาด ลานกางเต็นท์โป่งเดือด ลานกางเต็นท์โป่งน้ำร้อนท่าปาย ลานกางเต็นท์เอื้องเงิน บ้านโซน 3 หน่วยพิทักษ์ฯ (โป่งเดือด)",
+        "en": "Mae Hat Waterfall, Pong Duet Campsite, Pong Nam Ron Tha Pai Campsite, Ueang Ngoen Campsite and zone 3 lodging (Pong Duet ranger station)"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "kaeng-krachan",
+      "name": {
+        "th": "เขาพะเนินทุ่ง ห้วยแม่สะเลียง ลานกางเต็นท์พะเนินทุ่ง",
+        "en": "Khao Phaneon Thung Huai Mae Saliang Phaneon Thung Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "kaeng-krachan",
+      "name": {
+        "th": "ผาน้ำหยด",
+        "en": "Pha Nam Yod"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "kaeng-krung",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-01",
+          "to": "12-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "kaeng-tana",
+      "name": {
+        "th": "น้ำตกตาดโตน",
+        "en": "Namtok Tat Ton"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว เนื่องจากปริมาณน้ำน้อย",
+        "en": "Temporarily closed due to low water levels"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "12-01",
+          "to": "12-31"
+        },
+        {
+          "kind": "annual",
+          "from": "01-01",
+          "to": "07-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-chamao-khao-wong",
+      "name": {
+        "th": "บ้านโซน 3 หน่วยพิทักษ์ฯ (คลองปลาก้าง)",
+        "en": "Accommodation zone 3 (Klong Pla Kang)"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-khitchakut",
+      "name": {
+        "th": "เขาพระบาท (ประเพณีนมัสการรอยพระพุทธบาท)",
+        "en": "Khao Phra Bat (Worship Of The Buddha’s Footprint)"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "dated",
+          "from": "2026-03-20",
+          "to": "2027-02-01"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-kho",
+      "name": {
+        "th": "ลานกระซิบจันทร์",
+        "en": "Lan Grasibjan"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "07-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-laem",
+      "name": {
+        "th": "สันหนอกวัว",
+        "en": "Son Nok Wua"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-16",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-laem",
+      "name": {
+        "th": "น้ำตกผาแตก",
+        "en": "Namtok Pha Taek"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "01-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-laem-ya-mu-ko-samet",
+      "name": {
+        "th": "เกาะกุฎี",
+        "en": "Ko Kudi"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "08-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-laem-ya-mu-ko-samet",
+      "name": {
+        "th": "เกาะทะลุ",
+        "en": "Ko Thalu"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-16",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-lampi-hat-thai-mueang",
+      "name": {
+        "th": "บ้านพักและพื้นที่ลานกางเต็นท์หาดท้ายเหมือง",
+        "en": "Lodging and campsite at Hat Thai Mueang"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": true,
+      "colour_mismatch": true,
+      "english_periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "11-30"
+        }
+      ]
+    },
+    {
+      "park_id": "khao-luang",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติระยะไกลยอดเขาหลวง เส้นทางศึกษาธรรมชาติระยะไกลสันเครื่องบินตก เส้นทางศึกษาธรรมชาติระยะไกลเนินลมฝน – ผาเหยียบเมฆ – ยอดฝามี",
+        "en": "Yot Khao Luang hiking trail San Khrueang Bin Tok hiking trail Noen Lom Fon - Pha Yiap Mek - Yot Fa Mi hiking trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-01",
+          "to": "12-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-nam-khang",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-nam-khang",
+      "name": {
+        "th": "น้ำตกโตนดาดฟ้า น้ำตกโตนสูง น้ำตกโตนไม้ปัก",
+        "en": "Ton Dat Fa, Ton Sung and Ton Mai Pak waterfalls"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-nan",
+      "name": {
+        "th": "น้ำตกสุนันทา น้ำตกคลองยอดน้ำ ถ้ำหงส์ บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์เขานัน",
+        "en": "Namtok Sunanta Namtok Khlong Yot Nam Tham Hong Accommodation zone 1 (Headquarters) Khao Nan Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": true,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-phanom-bencha",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติยอดเขาพนมเบญจา",
+        "en": "Yot Khao Phanom Bencha Nature trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-16",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": true,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-phra-wihan",
+      "name": {
+        "th": "น้ำตกตาดไฮ",
+        "en": "Namtok Tat Hai"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "01-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-pu-khao-ya",
+      "name": {
+        "th": "น้ำตกเหรียงทอง น้ำตกเขาคราม ถ้ำมัจฉา น้ำตกปากแจ่ม น้ำตกควนประ น้ำตกธาราวารินทร์ น้ำตกหนานสวรรค์",
+        "en": "Namtok Pak jam Namtok Khuan Pra Namtok Tharawarin Namtok Nhan sawan Namtok Riang Thong Namtok Khao Kram Tham Matcha"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-15",
+          "to": "12-25"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-sam-roi-yot",
+      "name": {
+        "th": "ถ้ำไทร ถ้ำแก้ว จุดชมทิวทัศน์เขาแดง",
+        "en": "Tham Sai Tham Kaeo Khao Daeng Viewpoint"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-sam-roi-yot",
+      "name": {
+        "th": "ลานกางเต็นท์ทุ่งสามร้อยยอด",
+        "en": "Tung Sam Roi Yot Campsite"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-sok",
+      "name": {
+        "th": "แหล่งท่องเที่ยวชมบัวผุด กม.111",
+        "en": "Bua Phut (Rafflesia kerrii) km.111 tourist site"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "04-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-sok",
+      "name": {
+        "th": "ถ้ำน้ำทะลุ",
+        "en": "Tham Nam Thalu"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-sok",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติสันยางร้อย",
+        "en": "San Yang Roi Nature trail"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว เนื่องจาก ช้างป่า",
+        "en": "Temporarily closed due to wild elephants"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "since",
+          "from": "10-25"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-sok",
+      "name": {
+        "th": "น้ำตกสิบเอ็ดชั้น",
+        "en": "Namtok Sip Ed Chan"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-sok",
+      "name": {
+        "th": "บัวผุด หน่วยพิทักษ์ ฯ (บางหมาน) Bua Phut (ฺBang Man)",
+        "en": "Bua Phut at Bang Man ranger station"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-yai",
+      "name": {
+        "th": "น้ำตกแก่งหินเพิง น้ำตกตะคร้อ",
+        "en": "Namtok Kaeng Hin Phoeng Namtok Takhro"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-yai",
+      "name": {
+        "th": "น้ำตกสาริกา น้ำตกโกรกอีดก",
+        "en": "Sarika and Krok E-Dok waterfalls"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "04-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-yai",
+      "name": {
+        "th": "จุดชมทิวทัศน์ผาเดียวดาย",
+        "en": "Pha Diao Dai Viewpoint"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-yai",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติน้ำตกกองแก้ว- น้ำตกเหวสุวัต",
+        "en": "Namtok Kong Kaew Nature Trail-Namtok Heo Suwat"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "08-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khao-yai",
+      "name": {
+        "th": "น้ำตกธารทิพย์ ลานกางเต็นท์ผากล้วยไม้",
+        "en": "Namtok Than Thip Pha Kluai Mai Campsite"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khelang-banphot",
+      "name": {
+        "th": "ลานกางเต็นท์ม่อนพระยาแช่",
+        "en": "Mon Phraya Chae Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "04-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khelang-banphot",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติหน้าผากช้าง-กิ่วสน-ดอยฝรั่ง",
+        "en": "Na Phak Chang-Kio Son-Doi Farang Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khlong-phanom",
+      "name": {
+        "th": "เส้นทางชมบัวผุดบ้านสะพานนาค",
+        "en": "Bua Phut (Rafflesia kerrii) tourist site at Ban Saphan Nak"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khlong-phanom",
+      "name": {
+        "th": "ภาพเขียนสี (เพิงเขานกยาง) ถ้ำพระ เส้นทางชมบัวผุดบ้านถ้ำผึ้ง",
+        "en": "Rock paintings at Khao Nok Yang rock shelter, Phra Cave and the Bua Phut trail at Ban Tham Phueng"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khlong-wang-chao",
+      "name": {
+        "th": "เส้นทางเดินป่าระยะไกลยอดเขาเย็น เส้นทางเดินป่าระยะไกลยอดเขาขนุน",
+        "en": "Khao Yen Peak nature trail Khao Kanun Peak nature trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khlong-wang-chao",
+      "name": {
+        "th": "น้ำตกคลองวังเจ้า น้ำตกเต่าดำ ลานกางเต็นท์น้ำตกเต่าดำ",
+        "en": "Namtok Khlong Wang Chao Namtok Tao Dam Namtok Tao Dam Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "09-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khuean-srinagarindra",
+      "name": {
+        "th": "บ้านโซน 5 (หน่วยพิทักษ์ฯ (น้ำตกผาตาด))",
+        "en": "Accommodation zone 5 (Namtok Pha Tad)"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khun-chae",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khun-khan",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติป่าริมน้ำ",
+        "en": "Pa Rim Nam Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khun-nan",
+      "name": {
+        "th": "ล่องแก่งน้ำว้าตอนบน",
+        "en": "Whitewater rafting on the upper stretch of the Nam Wa River"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "07-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khun-phra-wo",
+      "name": {
+        "th": "น้ำตกห้วยกระทิง น้ำตกป่าหมาก ห้วยแม่ละเมา",
+        "en": "Namtok Huai Krating Namtok Pa Mak Namtok Huai Mae La Mao"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khun-sathan",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khwae-noi",
+      "name": {
+        "th": "น้ำตกสันตะเคียน อ่างเก็บน้ำเหนือเขื่อนแควน้อยฯ (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์ชมดาว",
+        "en": "San Takhian Waterfall, the reservoir above Khwae Noi Dam (park headquarters) and Chom Dao Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "khwae-noi",
+      "name": {
+        "th": "แก่งเสือ น้ำตกแก่งปู่เต้น",
+        "en": "Kaeng Sue Natok Kaeng Pu Ten"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "laem-son",
+      "name": {
+        "th": "เกาะกำตก เกาะญี่ปุ่น เกาะค้างคาว",
+        "en": "Ko Kam Tok, Ko Yipun and Ko Khang Khao"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-16",
+          "to": "10-14"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "lam-khlong-ngu",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "lam-nam-kok",
+      "name": {
+        "th": "บ่อน้ำร้อนห้วยหมากเลี่ยม น้ำตกขุนกรณ์ น้ำตกโป่งพระบาท น้ำตกห้วยก้างปลา ดอยกาดผี",
+        "en": "Huai Mak Liam Hot Spring Namtok Khun Korn Namtok Pong Phrabat Namtok Huai Kang Pla Doi Kad Phi"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "lam-nam-kraburi",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติน้ำตกปุญญบาล",
+        "en": "Namtok Punyaban Nature trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "lam-nam-kraburi",
+      "name": {
+        "th": "บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ)",
+        "en": "Zone 1 lodging (National Park headquarters)"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "lan-sang",
+      "name": {
+        "th": "น้ำตกผาผึ้ง น้ำตกผาน้อย น้ำตกผาเท",
+        "en": "Namtok Pha Pueng Namtok Pha Noi Namtok Pha Te"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "lan-sang",
+      "name": {
+        "th": "จุดกางเต็นท์ดอยผาแดง",
+        "en": "Doi Pha Daeng Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-charim",
+      "name": {
+        "th": "ผาหน่อ",
+        "en": "Pha No"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-charim",
+      "name": {
+        "th": "ล่องแก่งลำน้ำว้า",
+        "en": "Lam Nam Wa White Water Rafting"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-moei",
+      "name": {
+        "th": "บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ)",
+        "en": "Accommodation zone 1 (Headquarters)"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "05-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-moei",
+      "name": {
+        "th": "ถ้ำแม่อุสุ",
+        "en": "Tham Mae U-su"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-ngao",
+      "name": {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-ping",
+      "name": {
+        "th": "ทุ่งกิ๊ก บ้านโซน 3 (ทุ่งกิ๊ก) ลานกางเต็นท์ทุ่งกิ๊ก",
+        "en": "Thung Kik Accommodation zone 3 (Thung Kik) Thung Kik Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-ping",
+      "name": {
+        "th": "น้ำตกก้อหลวง บ้านโซน 4 (ก้อหลวง)",
+        "en": "Namtok Koh Luang Accommodation zone 4 (Koh Luang)"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-puem",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-15",
+          "to": "03-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-sariang",
+      "name": {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-takhrai",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติดอยลังกาหลวง-ดอยลังกาน้อย",
+        "en": "Doi Langka Luang–Doi Langka Noi Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว เนื่องจากพบเห็นร่องรอยเสือโคร่ง",
+        "en": "Temporarily closed after signs of a tiger were found"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "dated",
+          "from": "2025-12-10",
+          "to": "2027-01-09"
+        },
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-takhrai",
+      "name": {
+        "th": "อ่างเก็บน้ำแม่ตะไคร้ ดอยนางเมาะ ผาแดง-ผาม่าน ดอยงุ้ม บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) บ้านโซน 2 หน่วยพิทักษ์ฯ (แม่กวง) ลานกางเต็นท์จามจุรี",
+        "en": "Mae Takhrai Reservoir, Doi Nang Mo, Pha Daeng–Pha Man, Doi Ngum, zone 1 lodging (park headquarters), zone 2 lodging (Mae Kuang ranger station) and Chamchuri Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-tho",
+      "name": {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-tho",
+      "name": {
+        "th": "จุดชมทิวทัศน์แม่โถ ถ้ำหลวงแม่ตูม น้ำตกแม่แอบ ดอย 60 ม่อน",
+        "en": "Mae Tho Viewpoint Tham Luang Mae Tum Namtok Mae Ap Doi 60 Mon"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-wa",
+      "name": {
+        "th": "ดอยผาแดง แดนสองตะวัน เส้นทางศึกษาธรรมชาติความหลากหลายของระบบนิเวศป่าแม่วะ",
+        "en": "Doi Pha Daeng Daen Song Tawan Pa Mae Wa Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-wa",
+      "name": {
+        "th": "ถ้ำพระเจดีย์ ถ้ำช้าง ถ้ำน้ำผ่าผางาม ถ้ำน้ำบ่อแก้ว",
+        "en": "Phra Chedi, Chang, Nam Pha Pha Ngam and Nam Bo Kaeo caves"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-wang",
+      "name": {
+        "th": "ผาช่อ",
+        "en": "Pha Cho"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-wang",
+      "name": {
+        "th": "ลานกางเต็นท์แม่วาง",
+        "en": "Mae Wang Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-wong",
+      "name": {
+        "th": "เส้นทางเดินป่าระยะไกลพิชิตยอดเขาโมโกจู น้ำตกแม่กระสา น้ำตกแม่กี น้ำตกแม่รีวา",
+        "en": "Mo Ko Chu Hiking Trail Namtok Mae Krasa Namtok Mae Ki Namtok Mae Riwa"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-wong",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติริมธาร บ่อน้ำแร่ ลานกางเต็นท์แก่งผาคอยนาง",
+        "en": "Rim Tan Nature trail Hot Spring Kaeng Khoi Nang Campsite"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-yom",
+      "name": {
+        "th": "หล่มด้ง เส้นทางศึกษาธรรมชาติหล่มด้ง - ดงตะแบก",
+        "en": "Lom Dong and the Lom Dong–Dong Tabaek Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mae-yom",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติรอยตีนเสือ",
+        "en": "Roi teen sua natrue trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-ang-thong",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "12-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-chang",
+      "name": {
+        "th": "แหล่งดำน้ำชมปะการัง เฉพาะกิจกรรมดำน้ำลึก บริเวณแปลงฟื้นฟูปะการังเกาะยักษ์ใหญ่",
+        "en": "Dive site for viewing coral reefs Only for scuba diving activities Koh Yak Yai Area"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว",
+        "en": "Temporarily closed"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "since",
+          "from": "11-11"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-chang",
+      "name": {
+        "th": "เส้นทางเดินป่าระยะไกลตามรอยเสด็จเกาะช้าง",
+        "en": "Historical Royal Journey to Ko Chang hiking trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-chang",
+      "name": {
+        "th": "เกาะทองหลาง เกาะกระ เกาะเทียน",
+        "en": "Ko Thong Lang Ko Kra Ko Thian"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-chumphon",
+      "name": {
+        "th": "บริเวณแหล่งท่องเที่ยวทางทะเล เกาะทุกเกาะ",
+        "en": "Marine sites and all islands"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "12-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-lanta",
+      "name": {
+        "th": "เกาะรอก บ้านโซน 2 (เกาะรอก) ลานกางเต็นท์เกาะรอก",
+        "en": "Ko Rok Accommodation zone 2 (Ko Rok) Ko Rok Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-lanta",
+      "name": {
+        "th": "เกาะห้า กองหินม่วง-หินแดง",
+        "en": "Ko Ha Kong Hin Daeng - Hin Muang"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-phetra",
+      "name": {
+        "th": "เกาะบุโหลนไม้ไผ่ เกาะบุโหลนเล เกาะบุโหลนดอน เกาะเหลาเหลียงเหนือ เกาะเหลาเหลียงใต้ เกาะเบ็ง (เกาะตะเกียง) ลานกางเต็นท์เกาะบุโหลนไม้ไผ่ ลานกางเต็นท์เกาะเหลาเหลียงเหนือ",
+        "en": "Ko Bu Lon Maipai Ko Bu Lonle Ko Bu London Ko Lao Liang Nuea Ko Lao Liang Tai Ko Beng (Ko Ta Kiang) Ko Bu Lon Maipai Campsite Ko Lao Liang Nuea Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-phetra",
+      "name": {
+        "th": "บ้านโซน 2 หน่วยพิทักษ์ฯ (เกาะลิดี)",
+        "en": "Accommodation zone 2 (Ko Li di )"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-ranong",
+      "name": {
+        "th": "อ่าวไข่เต่า ต้นโกงกางยักษ์ ลานกางเต็นท์เกาะช้าง-ระนอง",
+        "en": "Ao Khai Tao Giant Mangrove (Rhizophara sp.) Ko Chang-Ranong Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-similan",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-16",
+          "to": "10-14"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "mu-ko-surin",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-16",
+          "to": "10-14"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "na-yung-nam-som",
+      "name": {
+        "th": "น้ำตกยูงทอง น้ำตกตาดน้อย จุดชมวิวผาแดง",
+        "en": "Namtok Yuang Thong Namtok Tad Noi Pha Daeng Viewpoint"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "04-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "nam-nao",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "nam-phong",
+      "name": {
+        "th": "น้ำตกห้วยเข",
+        "en": "Namtok Huai Khe"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "12-01",
+          "to": "07-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "namtok-mae-surin",
+      "name": {
+        "th": "ดอยปุย",
+        "en": "Doi Pui"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "namtok-mae-surin",
+      "name": {
+        "th": "น้ำตกแม่สุรินทร์ ลานกางเต็นท์แม่สุรินทร์",
+        "en": "Namtok Mae Surin Mae Surin Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "namtok-ngao",
+      "name": {
+        "th": "บ่อน้ำแร่ร้อนพรรั้ง น้ำตกหงาว น้ำตกคลองเพรา",
+        "en": "Phon Rang Hot Springs, Ngao Waterfall and Khlong Phrao Waterfall"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "03-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "namtok-ngao",
+      "name": {
+        "th": "บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์อุทยานแห่งชาติน้ำตกหงาว",
+        "en": "Zone 1 lodging (National Park headquarters) and the camping area at Namtok Ngao National Park"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "namtok-pha-charoen",
+      "name": {
+        "th": "น้ำตกพาเจริญ",
+        "en": "Namtok Pha Charoen"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "06-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "namtok-sai-khao",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-15",
+          "to": "12-15"
+        }
+      ],
+      "mismatch": true,
+      "colour_mismatch": false,
+      "english_periods": [
+        {
+          "kind": "annual",
+          "from": "10-01",
+          "to": "12-25"
+        }
+      ]
+    },
+    {
+      "park_id": "namtok-sam-lan",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "02-28"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "namtok-si-khit",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-25",
+          "to": "12-25"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "namtok-sipo",
+      "name": {
+        "th": "น้ำตกซีโป",
+        "en": "Namtok Sipo"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "12-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "namtok-yong",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติเดินป่าระยะไกลยอดเขาเหมน และเนิน 499",
+        "en": "Yot Khao Men hiking trail and 499 peak"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "nunthaburi",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติน้ำตกนันทบุรี 2",
+        "en": "Namtok Nantaburi 2 Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "07-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "op-khan",
+      "name": {
+        "th": "ถ้ำตั๊กแตน เส้นทางศึกษาธรรมชาติออบขาน ลานกางเต็นท์ริมขาน ลานกางเต็นท์แม่สาบ",
+        "en": "Tham Takkatan Ob Khan Nature Trial Rim Khan Campsite Mae Sab Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-15",
+          "to": "10-15"
+        }
+      ],
+      "mismatch": true,
+      "colour_mismatch": false,
+      "english_periods": [
+        {
+          "kind": "annual",
+          "from": "06-15",
+          "to": "10-30"
+        }
+      ]
+    },
+    {
+      "park_id": "op-luang",
+      "name": {
+        "th": "น้ำตกแม่เตี๊ยะ ลานกางเต็นท์น้ำตกแม่เตี๊ยะ ลานกางเต็นท์ออบหลวง",
+        "en": "Namtok Mae Tia Namtok Mae Tia Campsite Op Luang Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "09-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "pang-sida",
+      "name": {
+        "th": "น้ำตกผาตะเคียน น้ำตกแควมะค่า น้ำตกถ้ำค้างคาว น้ำตกทับเทวา น้ำตกทับซุง",
+        "en": "Pha Takhian, Khwae Makha, Tham Khang Khao, Thap Thewa and Thap Sung waterfalls"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "01-01",
+          "to": "08-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "pang-sida",
+      "name": {
+        "th": "ทุ่งหญ้าบุตาปอด ลานหินดาด จุดสกัดลานหิน",
+        "en": "Pu Ta Bod Grass Lan Hin Dad Lan Hin Check point"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "pha-daeng",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติดอยค้ำฟ้า ลานกางเต็นท์ดอยค้ำฟ้า",
+        "en": "Doi Kham Fa Campsite Doi Kham Fa Nature trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "pha-daeng",
+      "name": {
+        "th": "เส้นทางเดินป่าระยะไกลน้ำตกห้วยหก",
+        "en": "Namtok Huai Hok Nature trail"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "pha-daeng",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติน้ำตกศรีสังวาลย์ เส้นที่ 2 (ไปโป่งอาง)",
+        "en": "Si Sangwan Waterfall Nature Trail 2 (to Pong Ang)"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "pha-taem",
+      "name": {
+        "th": "ผาชะนะได น้ำตกห้วยพอก ป่าดงนาทาม น้ำตกชะปัน น้ำตกกีต น้ำตกกวางโตน น้ำตกสร้อยสวรรค์",
+        "en": "Pha Cha Na Dai, Huai Phok Waterfall, Dong Na Tham Forest, Chapan Waterfall, Kit Waterfall, Kwang Ton Waterfall and Soi Sawan Waterfall"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "pha-taem",
+      "name": {
+        "th": "ผาโสก",
+        "en": "Pha Sok"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-chi-fa-forest",
+      "name": {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "08-31"
+        }
+      ],
+      "mismatch": true,
+      "colour_mismatch": false,
+      "english_periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "08-30"
+        }
+      ]
+    },
+    {
+      "park_id": "phu-chong-na-yoi",
+      "name": {
+        "th": "เนิน 500 อ่างเก็บน้ำพลาญเสือตอนบน น้ำตกจรวด",
+        "en": "Nern 500 Phlan Suea Reservoir Namtok ja ruat"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-hin-chom-that-phu-phra-bat",
+      "name": {
+        "th": "น้ำตกตาดน้อย",
+        "en": "Namtok Tad Noi"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-hin-chom-that-phu-phra-bat",
+      "name": {
+        "th": "ถ้ำเอราวัณ ถ้ำผาเวียง รอยพระพุทธบาทผาแดง ภูแปลก จุดชมทิวทัศน์หินจอมธาตุ จุดชมทิวทัศน์ผาแดง จุดชมทิวทัศน์ผาจันได",
+        "en": "Erawan Cave, Pha Wiang Cave, Pha Daeng Buddha Footprint, Phu Plaek, Hin Chom That Viewpoint, Pha Daeng Viewpoint and Pha Chan Dai Viewpoint"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-hin-rong-kla",
+      "name": {
+        "th": "ภูลมโล",
+        "en": "Phu Lomlo"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว เนื่องจากเริ่มผลิใบและดอกร่วงโรย",
+        "en": "Temporarily closed as leaves emerge and flowers fade"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "since",
+          "from": "2026-01-19"
+        },
+        {
+          "kind": "annual",
+          "from": "04-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": true,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-hin-rong-kla",
+      "name": {
+        "th": "น้ำตกหมันแดง",
+        "en": "Namtok Man Daeng"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-hin-rong-kla",
+      "name": {
+        "th": "ที่หลบภัยทางอากาศ สะพานมรณะ ภูแผงม้า",
+        "en": "Air Raid Shelter The Bridge of death Phu Phaeng Ma"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-kao-phu-phan-kham",
+      "name": {
+        "th": "เส้นทางศึกษาธรรมชาติภูเก้า-ภูพานคำ ลานกางเต็นท์แหลมสำราญ",
+        "en": "Phu Kao-Phu Phan Kham Nature Trail Laem Samran Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "07-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-kradueng",
+      "name": {
+        "th": "แหล่งท่องเที่ยวบนยอดภูกระดึง (ปิดน้ำตกเพ็ญพบ น้ำตกเพ็ญพบใหม่ น้ำตกโผนพบ น้ำตกถ้ำใหญ่) บ้านพักโซน 1 (ยอดภูกระดึง) ลานกางเต็นท์วังกวาง",
+        "en": "Visitor sites on the Phu Kradueng summit (Phen Phop, Phen Phop Mai, Phon Phop and Tham Yai waterfalls closed), zone 1 summit lodging and Wang Kwang Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-laen-kha",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-laen-kha",
+      "name": {
+        "th": "บริเวณจุดชมวิวแลนคา",
+        "en": "Phu Laenkha Viewpoint"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว เนื่องจากมีการก่อสร้าง",
+        "en": "Temporarily closed for construction"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-06",
+          "to": "10-21"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-langka",
+      "name": {
+        "th": "น้ำตกตาดขาม ถ้ำนาคา น้ำตกกินรี",
+        "en": "Namtok Tat Kham Tham Naka Namtok Kinnaree"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-langka",
+      "name": {
+        "th": "น้ำตกตาดโพธิ์ ถ้ำนาคี บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์ภูลังกา-นครพนม",
+        "en": "Namtok Tat Pho Tham Nakee Accommodation zone 1 (Headquarters) Pha Langka-Nakhon Phanom campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-pha-lek",
+      "name": {
+        "th": "อ่างเก็บน้ำห้วยหาด",
+        "en": "Huai Hat Reservoir"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "03-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-pha-lek",
+      "name": {
+        "th": "น้ำตกแม่คำดี น้ำตกแก่งกุลา",
+        "en": "Namtok Mae Kham Di Namtok Kaeng Kulao"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": true,
+      "colour_mismatch": true,
+      "english_periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "04-30"
+        }
+      ]
+    },
+    {
+      "park_id": "phu-pha-lek",
+      "name": {
+        "th": "น้ำตกเก้าชั้น น้ำตกผาลี่",
+        "en": "Namtok Kao Chan Namtok Phali"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": true,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-pha-lek",
+      "name": {
+        "th": "ลานอุษาสรรค์ ถ้ำทอง ถ้ำนกกก บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์ภูผาเหล็ก",
+        "en": "Lan Ausa Sawan Tham Thong Tham Nokkok Accommodation zone 1 (Headquarters) Phu Pha Lek Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-pha-lek",
+      "name": {
+        "th": "ภาพเขียนก่อนประวัติศาสตร์ผาผักหวาน ดานหินลานมันปลา",
+        "en": "Pha Phak Wan prehistoric rock paintings and Dan Hin Lan Man Pla"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-pha-man",
+      "name": {
+        "th": "น้ำตกตาดฟ้า น้ำตกตาดใหญ่",
+        "en": "Namtok Tat Fa Namtok Tat Yai"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "01-01",
+          "to": "04-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-pha-man",
+      "name": {
+        "th": "ถ้ำพญานาคราช ถ้ำลายแทง ถ้ำเกล็ดแก้ว",
+        "en": "Tham Phaya Nakkarat Tham Lai Thaeng Tham Klet Kaeo"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-pha-yon",
+      "name": {
+        "th": "ผาเป้า ผาแดง ผาด่าง",
+        "en": "Pha Pao Pha Daeng Pha Dang"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-pha-yon",
+      "name": {
+        "th": "น้ำตกแก่งโพธิ์ อ่างเก็บน้ำห้วยหวด น้ำตกคำน้ำสร้าง น้ำตกรากไทรย้อย น้ำตกผาผึ้ง ภูผายล บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์ภูผายล",
+        "en": "Kaeng Pho Waterfall, Huai Huat Reservoir, Kham Nam Sang, Rak Sai Yoi and Pha Phueng waterfalls, Phu Pha Yon, zone 1 lodging (National Park headquarters) and the Phu Pha Yon camping area"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-phan",
+      "name": {
+        "th": "ถ้ำเสรีไทย สะพานผีผ่าน",
+        "en": "Seri Thai Cave and Phi Phan Bridge"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "01-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-phan",
+      "name": {
+        "th": "น้ำตกคำหอม น้ำตกปรีชาสุขสันต์",
+        "en": "Kham Hom and Preecha Suk San waterfalls"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-ruea",
+      "name": {
+        "th": "น้ำตกห้วยไผ่",
+        "en": "Namtok Huai pai"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "11-01",
+          "to": "05-01"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-sa-dok-bua",
+      "name": {
+        "th": "ภูหมู",
+        "en": "Phu Mu"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "05-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-sa-dok-bua",
+      "name": {
+        "th": "ภูสระดอกบัว ภูผาหอม ภูไม้ซาง ภูผาด่าง ภูจันทน์-ภูสูง",
+        "en": "Phu Sra dok Bua Phu Pha Hom Phu Mai Sang Phu Pha Dang Phu Chan-Phu Sung"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-sang",
+      "name": {
+        "th": "ถ้ำผาแดง ภูผาหม่น (ดอยชมดาว) ถ้ำน้ำลอด ถ้ำน้ำดั้น",
+        "en": "Tham Pha Daeng Phu Pha Mon (Doi Chom Dao) Tham Nam Lot Tham Nam Dan"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-sang",
+      "name": {
+        "th": "เส้นทางเดินป่าระยะไกลดอยสามเหลี่ยม เส้นทางศึกษาธรรมชาติน้ำตกภูซาง แหล่งเรียนรู้เต่าปูลู บ้านฮวก",
+        "en": "Doi Sam Liam long-distance hiking trail, Phu Sang Waterfall Nature Trail, the Ban Huak big-headed turtle learning site"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-soi-dao",
+      "name": {
+        "th": "ลานสนภูสอยดาว ลานกางเต็นท์ลานสน",
+        "en": "Lan Son at Phu Soi Dao and Lan Son Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "06-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-soi-dao",
+      "name": {
+        "th": "น้ำตกสายทิพย์",
+        "en": "Namtok Sai Thip"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-suan-sai",
+      "name": {
+        "th": "เนิน 1408 (ตก.2) เนิน 1255 (ตก.1) แย้งตากแดด หินก่วยหล่อ ตาดเสือ ถ้ำเกีย หินสี่ทิศ ก่องเบิก ตาดเลียงผา",
+        "en": "Neon 1408 Neon 1255 Yang Tak Dad, Hin Kuai Lor Tat Suea Tham Kia Hin Si Tit Kong Berk Tat Liang Pha"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "phu-toei",
+      "name": {
+        "th": "ถ้ำตะเพินเงิน ถ้ำตะเพินเพชร",
+        "en": "Taphoen Ngoen and Taphoen Phet caves"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "ramkhamhaeng",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "sai-thong",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "05-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "sai-yok",
+      "name": {
+        "th": "บ้านพักโซน 1 (ที่ทำการอุทยานแห่งชาติ)",
+        "en": "Accommodation zone 1 (Headquarters)"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "salawin",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "san-kala-khiri",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-15",
+          "to": "12-25"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "si-lanna",
+      "name": {
+        "th": "ดอยม่อนล้าน บ้านโซน 2 (ม่อนล้าน) ลานกางเต็นท์ดอยม่อนล้าน",
+        "en": "Doi Mon Lan Accommodations zone 2 (Mon Lan) Doi Mon Lan Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "04-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "si-lanna",
+      "name": {
+        "th": "น้ำตกม่อนหิน น้ำตกป่าพลู",
+        "en": "Namtok Mon Hin Namtok Pa Phlu"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "si-nan",
+      "name": {
+        "th": "ผาชู้ ดอยเสมอดาวและผาหัวสิงห์ บ้านโซน 1 (บริเวณลานผาชู้) บ้านโซน 2 (บริเวณด่านเก็บเงินค่าธรรมเนียม) บ้านโซน 3 (ข้างศูนย์บริการนักท่องเที่ยว) ลานกางเต็นท์ผาชู้ ลานกางเต็นท์ดอยเสมอดาว",
+        "en": "Pha Chu, Doi Samoe Dao, Pha Hua Sing, lodging in zones 1 (Pha Chu), 2 (fee station) and 3 (beside the visitor center), and camping areas at Pha Chu and Doi Samoe Dao"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "si-satchanalai",
+      "name": {
+        "th": "ถ้ำธาราวสันต์ จุดชมทิวทัศน์ผาแร่แลตะวัน เส้นทางศึกษาธรรมชาติวิหคเวหาธารารินรำพัน น้ำตกห้วยทรายขาว น้ำตกตาดฤาษี น้ำตกตาดดาว",
+        "en": "Thara Wasan Cave, Pha Rae Lae Tawan Viewpoint, Wihok Weha Thara Rin Ramphan Nature Trail, Huai Sai Khao, Tat Ruesi and Tat Dao waterfalls"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "sirinat",
+      "name": {
+        "th": "บริเวณเกาะปลิง และแนวปะการังโดยรอบ",
+        "en": "Koh Pling and Coral reef"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว",
+        "en": "Temporarily closed"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "since",
+          "from": "05-08"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "tai-rom-yen",
+      "name": {
+        "th": "น้ำตกตาดฟ้า น้ำตกเหมืองทวด น้ำตก 357 สันเย็น น้ำตกเพชรพนมวัฒน์ เขาหนอง ลานกางเต็นท์น้ำตกดาดฟ้า",
+        "en": "Tat Fa Waterfall, Mueang Thuat Waterfall, 357 Waterfall, San Yen Nature Trail, Phet Phanomwat Waterfall, Khao Nong and Dat Fa Waterfall Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-15",
+          "to": "12-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "tai-rom-yen",
+      "name": {
+        "th": "บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ)",
+        "en": "Accommodation zone 1 (Headquarters)"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "taksin-maharat",
+      "name": {
+        "th": "ต้นกระบากใหญ่ น้ำตกปางอ้าน้อย",
+        "en": "Ton Krabak Yai, Namtok Pang-ar Noi"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "08-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "taksin-maharat",
+      "name": {
+        "th": "ดอยมณฑา",
+        "en": "Doi Montha"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "tarutao",
+      "name": {
+        "th": "เกาะอาดัง (ทิศเหนือ) เกาะอาดัง (ทิศตะวันออก) เกาะตาลัง (สโตนเฮนท์) เกาะตาลัง (สเต็ป) เกาะตาลัง (วอล) เกาะหินรู (ตะวันออก) เกาะหินรู (ตะวันตก)",
+        "en": "Ko Adang (north and east), Ko Talang (Stonehenge, Step and Wall) and Ko Hin Ru (east and west)"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "10-01",
+          "to": "12-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "tarutao",
+      "name": {
+        "th": "เกาะอาดัง จาบัง เกาะยาง เกาะราวี (หาดทรายขาว) เกาะหินงาม (ทิศใต้)เกาะผึ้งน้อย เกาะดง (อ่าวลิง) เกาะดง (อ่าวปาหนัน) เกาะไผ่ เกาะอาดัง (อ่าวเรือใบ) เกาะผึ้งใหญ่ เกาะสาวัง เกาะปาลัย เกาะรอกลอย หินซ้อน ที่พักและลานกางเต็นท์แหลมสน-เกาะอาดัง",
+        "en": "Ko Adang, Jabang, Ko Yang, Ko Rawi (Hat Sai Khao), Ko Hin Ngam (south), Ko Phueng Noi, Ko Dong (Ao Ling and Ao Panan), Ko Phai, Ko Adang (Ao Ruea Bai), Ko Phueng Yai, Ko Sawang, Ko Palai, Ko Rok Loi, Hin Son, lodging and camping at Laem Son on Ko Adang"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "tham-luang-khun-nam-nang-non",
+      "name": {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "tham-pla-namtok-pha-suea",
+      "name": {
+        "th": "ปางอุ๋ง ลานกางเต็นท์ปางอุ๋ง",
+        "en": "Pang Ung Pang Ung Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "tham-pla-namtok-pha-suea",
+      "name": {
+        "th": "ถ้ำผาแดง ลานกางเต็นท์ถ้ำปลา",
+        "en": "Pha Daeng Cave and Tham Pla Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "tham-pla-namtok-pha-suea",
+      "name": {
+        "th": "ลานกางเต็นท์น้ำตกผาเสื่อ",
+        "en": "Namtok Pha Suea Campsite"
+      },
+      "reason": null,
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "indefinite"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "tham-sakoen",
+      "name": {
+        "th": "ถ้ำหลวงสะเกิน น้ำตกผาธาร ดอยภูลังกา น้ำตกคะแนง น้ำตกห้วยหาด ยอดภูอานม้า เส้นทางศึกษาธรรมชาติต้นพระเจ้าห้าพระองค์",
+        "en": "Tham Luang Sakoen, Pha Than Waterfall, Doi Phu Langka, Khanaeng and Huai Hat waterfalls, Phu An Ma summit and Ton Phra Chao Ha Phra Ong Nature Trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "08-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "than-bok-khorani",
+      "name": {
+        "th": "ปิดเส้นทางศึกษาธรรมชาติเฉลิมพระเกียรติ ป่าชายเลน เขาช้างหมอบ",
+        "en": "Chaloem Phra Kiat mangrove nature trail at Khao Chang Mop closed"
+      },
+      "reason": {
+        "th": "ปิดชั่วคราว",
+        "en": "Temporarily closed"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "since",
+          "from": "02-28"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "than-sadet-ko-pha-ngan",
+      "name": {
+        "th": "เส้นทางเดินป่าเขาหรา",
+        "en": "Khao Ra hiking trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-15",
+          "to": "11-15"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "thap-lan",
+      "name": {
+        "th": "ผาเก็บตะวัน น้ำตกสวนห้อม น้ำตกม่านฟ้า บ้านโซน 2 (สวนห้อม) ลานกางเต็นท์สวนห้อม ลานกางเต็นท์ผาเก็บตะวัน",
+        "en": "Pha Kep Tawan, Suan Hom Waterfall, Man Fa Waterfall, zone 2 lodging (Suan Hom), Suan Hom Campsite and Pha Kep Tawan Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "03-01",
+          "to": "05-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "thap-lan",
+      "name": {
+        "th": "หาดชมตะวัน (ลำปลายมาศ) ลานกางเต็นท์ลำปลายมาศ",
+        "en": "Hat Chom Tawan (Lam Plai Mat) and Lam Plai Mat camping area"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "07-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "thong-pha-phum",
+      "name": {
+        "th": "เขาช้างเผือก",
+        "en": "Khao Chag Phueak hiking trail"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "10-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "thung-salaeng-luang",
+      "name": {
+        "th": "ทุ่งโนนสน น้ำตกกุหลาบแดง",
+        "en": "Thung Non Son, Namtok Kulab Daeng"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "08-31"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "thung-salaeng-luang",
+      "name": {
+        "th": "ถ้ำเดือน - ถ้ำดาว เขาล่องเรือตาหมื่น ถ้ำพระวังแดง",
+        "en": "Duan–Dao Caves, Khao Long Ruea Ta Muen and Phra Wang Daeng Cave"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "06-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "ton-sak-yai",
+      "name": {
+        "th": "ยอดภูเมี่ยง",
+        "en": "Phu Miang Peak"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "02-01",
+          "to": "11-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "ton-sak-yai",
+      "name": {
+        "th": "น้ำตกคลองตรอน/ห้วยโป่ง ลานกางเต็นท์ต้นสักใหญ่",
+        "en": "Namtok Khlong Tron/Huai Pong Ton Sak Yai Campsite"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "spot",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "05-01",
+          "to": "09-01"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    },
+    {
+      "park_id": "wiang-kosai",
+      "name": {
+        "th": "การท่องเที่ยวและพักแรมทั้งหมด",
+        "en": "All Tourist sites and accommodations"
+      },
+      "reason": {
+        "th": "ปิดประจำปี",
+        "en": "Annual closure"
+      },
+      "scope": "park",
+      "periods": [
+        {
+          "kind": "annual",
+          "from": "08-01",
+          "to": "09-30"
+        }
+      ],
+      "mismatch": false,
+      "colour_mismatch": false,
+      "english_periods": null
+    }
+  ]
+}

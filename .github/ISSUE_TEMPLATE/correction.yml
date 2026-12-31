@@ -1,0 +1,29 @@
+name: Correct a fact
+description: Report a change to a park or trail.
+body:
+  - type: input
+    id: place
+    attributes:
+      label: Park or trail
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What changed?
+      description: Give the fact in your own words. Leave out personal data and photos.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+    validations:
+      required: true
+  - type: input
+    id: checked
+    attributes:
+      label: Date checked
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true

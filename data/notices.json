@@ -1,0 +1,198 @@
+[
+  {
+    "park_id": "doi-luang",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "doi-suthep-pui",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "hat-chao-mai",
+    "scope": "spot",
+    "from": "2026-05-15",
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "hat-khanom-mu-ko-thale-tai",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "hat-noppharat-thara-mu-ko-phi-phi",
+    "scope": "spot",
+    "from": "2026-05-16",
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "khao-chamao-khao-wong",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "khao-laem",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "khao-nam-khang",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "khao-phra-wihan",
+    "scope": "park",
+    "from": "2025-05-28",
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "khao-sam-roi-yot",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "khao-sok",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "khlong-phanom",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "khuean-srinagarindra",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "khun-phra-wo",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "lam-khlong-ngu",
+    "scope": "spot",
+    "from": "2026-03-01",
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "lam-nam-kraburi",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "mae-charim",
+    "scope": "park",
+    "from": "2025-07-11",
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "mae-wa",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "mu-ko-chang",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "mu-ko-lanta",
+    "scope": "spot",
+    "from": "2025-03-31",
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "mu-ko-phetra",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "mu-ko-similan",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "namtok-mae-surin",
+    "scope": "spot",
+    "from": "2025-10-13",
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "pha-daeng",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "phu-chong-na-yoi",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "sirinat",
+    "scope": "spot",
+    "from": "2026-05-08",
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "tai-rom-yen",
+    "scope": "spot",
+    "from": null,
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  },
+  {
+    "park_id": "than-bok-khorani",
+    "scope": "spot",
+    "from": "2026-02-28",
+    "checked": "2026-12-30",
+    "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=24757"
+  }
+]

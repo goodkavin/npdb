@@ -1,0 +1,234 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "dataset": {
+      "type": "string",
+      "minLength": 1,
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "as_of": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date"
+    },
+    "checked": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date"
+    },
+    "closures": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "park_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "$ref": "#/$defs/Text"
+          },
+          "scope": {
+            "enum": [
+              "park",
+              "spot"
+            ]
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "periods": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/Period"
+            },
+            "minItems": 1
+          },
+          "english_periods": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/Period"
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "mismatch": {
+            "type": "boolean"
+          },
+          "colour_mismatch": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "park_id",
+          "name",
+          "scope",
+          "reason",
+          "periods",
+          "english_periods",
+          "mismatch",
+          "colour_mismatch"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "source",
+    "dataset",
+    "as_of",
+    "checked",
+    "closures"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "Text": {
+      "type": "object",
+      "properties": {
+        "th": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[^\\u0e00-\\u0e7f]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "th",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "Period": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "annual"
+              ]
+            },
+            "from": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+            },
+            "to": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+            }
+          },
+          "required": [
+            "kind",
+            "from",
+            "to"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "dated"
+              ]
+            },
+            "from": {
+              "type": "string",
+              "minLength": 1,
+              "format": "date"
+            },
+            "to": {
+              "type": "string",
+              "minLength": 1,
+              "format": "date"
+            }
+          },
+          "required": [
+            "kind",
+            "from",
+            "to"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "since"
+              ]
+            },
+            "from": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "format": "date"
+                },
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+                }
+              ]
+            }
+          },
+          "required": [
+            "kind",
+            "from"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "kind": {
+              "enum": [
+                "indefinite",
+                "unreadable"
+              ]
+            }
+          },
+          "required": [
+            "kind"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "id": "kew-mae-pan",
+  "name": {
+    "th": "กิ่วแม่ปาน",
+    "en": "Kew Mae Pan"
+  },
+  "park_id": "doi-inthanon",
+  "province": {
+    "th": "เชียงใหม่",
+    "en": "Chiang Mai"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "k": {
+      "label": {
+        "th": "Kapook",
+        "en": "Kapook"
+      },
+      "url": "https://travel.kapook.com/view/304727",
+      "kind": "news",
+      "published": null,
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "11-01",
+    "to": "05-31",
+    "source": "dnp:closures"
+  },
+  "days": null,
+  "booking": {
+    "needed": false,
+    "method": {
+      "th": "หน้างาน",
+      "en": "On arrival"
+    },
+    "description": {
+      "th": "ไม่ต้องจอง จ้างไกด์หน้างาน",
+      "en": "No booking needed. Hire a guide on arrival."
+    },
+    "source": "k",
+    "rounds": [],
+    "rule": null,
+    "status": []
+  },
+  "steps": [
+    {
+      "at": "walk",
+      "title": {
+        "th": "ไปได้เลย",
+        "en": "Go directly to the trail"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "เปิด",
+            "en": "Hours"
+          },
+          "note": null,
+          "time": {
+            "th": "06:00–16:00",
+            "en": "06:00–16:00"
+          },
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ต้องมีไกด์",
+            "en": "Guide required"
+          },
+          "note": {
+            "th": "200 บาท",
+            "en": "200 baht"
+          },
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "ช่วงคนเยอะต้องต่อคิว",
+        "en": "There’s a line at busy times"
+      },
+      "source": "k"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": {
+        "th": "ต้องมีไกด์, 200 บาท",
+        "en": "Guide required, 200 baht"
+      },
+      "source": "k"
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": null
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": null
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "doi-inthanon",
+    "match": "กิ่วแม่ปาน"
+  },
+  "contacts": [
+    {
+      "number": "053-286-729",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/DoiInthanonNationalPark",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=915",
+  "requirements_year": 2026,
+  "route": "kew-mae-pan"
+}

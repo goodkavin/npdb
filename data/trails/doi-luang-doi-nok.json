@@ -1,0 +1,268 @@
+{
+  "id": "doi-luang-doi-nok",
+  "name": {
+    "th": "ดอยหลวง ดอยหนอก",
+    "en": "Doi Luang and Doi Nok"
+  },
+  "park_id": "doi-luang",
+  "province": {
+    "th": "พะเยา",
+    "en": "Phayao"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "m": {
+      "label": {
+        "th": "MGR Online 12 ก.ย. 69",
+        "en": "MGR Online, 12 Sep 2026"
+      },
+      "url": "https://mgronline.com/travel/detail/9690000089266",
+      "kind": "news",
+      "published": "2026-09-12",
+      "checked": "2026-12-31"
+    }
+  },
+  "season": {
+    "from": "10-01",
+    "to": "06-30",
+    "source": "dnp:closures"
+  },
+  "days": {
+    "allowed": [
+      5,
+      6,
+      0,
+      1
+    ],
+    "source": "m"
+  },
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "โทร",
+      "en": "Phone"
+    },
+    "description": {
+      "th": "โทรจอง แล้วส่งเอกสารทาง LINE",
+      "en": "Call to book, then send documents on LINE"
+    },
+    "source": "m",
+    "rounds": [],
+    "rule": null,
+    "status": [
+      {
+        "state": "open",
+        "from": "2026-10-01",
+        "to": "2027-06-30",
+        "source": "m"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "at": "prepare",
+      "title": {
+        "th": "เตรียมเอกสาร",
+        "en": "Documents"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "บัตรประชาชนของทุกคนในกลุ่ม",
+            "en": "ID cards for everyone in the group"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "หนังสือยินยอมการจอง",
+            "en": "Booking consent form"
+          },
+          "note": null,
+          "time": null,
+          "href": "https://drive.google.com/drive/folders/1YTZlMSHD4LLKP__duyXH3Ew_rZ4uE9ER?usp=sharing",
+          "link": {
+            "th": "โหลด",
+            "en": "Download"
+          }
+        },
+        {
+          "text": {
+            "th": "อายุ 18–60 ปี",
+            "en": "Ages 18–60"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": "open",
+      "title": {
+        "th": "โทรจอง",
+        "en": "Call to book"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "โทรได้ทุกวัน",
+            "en": "Call any day"
+          },
+          "note": null,
+          "time": {
+            "th": "09:00–16:00",
+            "en": "09:00–16:00"
+          },
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": true,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": "after",
+      "title": {
+        "th": "จ่ายและส่งเอกสาร",
+        "en": "Pay and send documents"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "มัดจำ",
+            "en": "Deposit"
+          },
+          "note": {
+            "th": "500 บาท/คน",
+            "en": "500 baht per person"
+          },
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ส่งทาง LINE วันที่โทร ก่อน",
+            "en": "Send on LINE the day you call, before"
+          },
+          "note": null,
+          "time": {
+            "th": "16:30",
+            "en": "16:30"
+          },
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ส่งช้า เสียสิทธิ์",
+            "en": "You lose your place if you submit late"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "m"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "สัปดาห์ละ 3 รอบ ศ.–ส. ส.–อา. อา.–จ.",
+            "en": "3 rounds a week, Fri–Sat, Sat–Sun and Sun–Mon"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "ยังไม่พบเวลาเช็กอิน",
+        "en": "Check-in time not found yet"
+      },
+      "source": "m"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": {
+        "th": "บัตรประชาชนของทุกคนในกลุ่ม. หนังสือยินยอมการจอง",
+        "en": "ID cards for everyone in the group. Booking consent form"
+      },
+      "source": "m"
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": null
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "doi-luang",
+    "match": "การท่องเที่ยวและพักแรมทั้งหมด"
+  },
+  "contacts": [
+    {
+      "number": "063-018-7000",
+      "label": null,
+      "source": "m"
+    }
+  ],
+  "facebook": "https://www.facebook.com/doiluang.dnp",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=904",
+  "requirements_year": 2026,
+  "route": null
+}

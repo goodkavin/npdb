@@ -1,0 +1,350 @@
+{
+  "id": "doi-luang-chiang-dao",
+  "name": {
+    "th": "ดอยหลวงเชียงดาว",
+    "en": "Doi Luang Chiang Dao"
+  },
+  "park_id": null,
+  "park_name": {
+    "th": "เขตรักษาพันธุ์สัตว์ป่าเชียงดาว",
+    "en": "Chiang Dao Wildlife Sanctuary"
+  },
+  "province": {
+    "th": "เชียงใหม่",
+    "en": "Chiang Mai"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "p": {
+      "label": {
+        "th": "โพสต์เขตฯ 14 ต.ค. 69",
+        "en": "Sanctuary post, 14 Oct 2026"
+      },
+      "url": "https://www.facebook.com/permalink.php?id=100064346786079&story_fbid=pfbid0ZHw4wTjtz5NFdc564WqDoJXfzPeDrqGauAmmpELHKiv8hSvQkSAcq2LY346qeFTQl",
+      "kind": "park",
+      "published": "2026-10-14",
+      "checked": "2026-12-30"
+    },
+    "g": {
+      "label": {
+        "th": "PaiMaYang",
+        "en": "PaiMaYang"
+      },
+      "url": "https://paimayang.com/%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B8%A2%E0%B8%A7/%E0%B8%94%E0%B8%AD%E0%B8%A2%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87%E0%B9%80%E0%B8%8A%E0%B8%B5%E0%B8%A2%E0%B8%87%E0%B8%94%E0%B8%B2%E0%B8%A7/",
+      "kind": "news",
+      "published": null,
+      "checked": "2026-12-30"
+    },
+    "web": {
+      "label": {
+        "th": "เว็บจอง",
+        "en": "Booking site"
+      },
+      "url": "https://wildlifesanctuaryfca16.com/chiangdao",
+      "kind": "park",
+      "published": null,
+      "checked": "2026-12-31"
+    }
+  },
+  "season": {
+    "from": "11-16",
+    "to": "02-12",
+    "source": "p"
+  },
+  "days": {
+    "allowed": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+    ],
+    "source": "g"
+  },
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "เว็บ",
+      "en": "Website"
+    },
+    "description": {
+      "th": "จองและจ่ายในเว็บ",
+      "en": "Book and pay online"
+    },
+    "source": "p",
+    "rounds": [],
+    "rule": null,
+    "status": [
+      {
+        "state": "over",
+        "from": "2026-11-16",
+        "to": "2027-02-12",
+        "source": "p"
+      }
+    ],
+    "url": "https://wildlifesanctuaryfca16.com/chiangdao",
+    "url_source": "web"
+  },
+  "steps": [
+    {
+      "at": {
+        "label": {
+          "th": "26–30 ต.ค. 69",
+          "en": "26–30 Oct 2026"
+        },
+        "from": "2026-10-26",
+        "to": "2026-10-30"
+      },
+      "title": {
+        "th": "เปิดเว็บจอง",
+        "en": "Online booking opens"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "คนละไม่เกิน 2 สิทธิ์ 1 คืน",
+            "en": "No more than 2 places per person, 1 night"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "เปลี่ยนวันหรือชื่อไม่ได้",
+            "en": "No date or name changes"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "100 คน/วัน",
+            "en": "100 people per day"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "p"
+    },
+    {
+      "at": "after",
+      "title": {
+        "th": "จ่ายเงิน",
+        "en": "Payment"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ภายใน 6 ชั่วโมง",
+            "en": "Within 6 hours"
+          },
+          "note": {
+            "th": "1,890 บาท/คน",
+            "en": "1,890 baht per person"
+          },
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "g"
+    },
+    {
+      "at": {
+        "label": {
+          "th": "ก่อนวันเดิน 1 วัน",
+          "en": "1 day before the hike"
+        },
+        "from": "2026-11-15",
+        "to": "2027-02-11"
+      },
+      "title": {
+        "th": "อบรม",
+        "en": "Training"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "เรียนออนไลน์ เอาใบรับรอง",
+            "en": "Complete the online course and get the certificate"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "อบรมที่เชียงดาว",
+            "en": "Training in Chiang Dao"
+          },
+          "note": null,
+          "time": {
+            "th": "09:00–12:00",
+            "en": "09:00–12:00"
+          },
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "p"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "เช็กอิน",
+            "en": "Check in"
+          },
+          "note": null,
+          "time": {
+            "th": "07:30–08:30",
+            "en": "07:30–08:30"
+          },
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "บัตรประชาชน",
+            "en": "ID card"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "หลักฐานจองและจ่ายเงิน",
+            "en": "Proof of booking and payment"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ใบรับรองแพทย์ไม่เกิน 7 วัน",
+            "en": "Medical certificate no more than 7 days old"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ปิดวันพุธ",
+            "en": "Closed Wednesdays"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "g"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": {
+        "th": "เรียนออนไลน์ เอาใบรับรอง",
+        "en": "Complete the online course and get the certificate"
+      },
+      "source": "p",
+      "note": {
+        "th": "บัตรประชาชน. หลักฐานจองและจ่ายเงิน. ใบรับรองแพทย์ไม่เกิน 7 วัน",
+        "en": "ID card. Proof of booking and payment. Medical certificate no more than 7 days old"
+      },
+      "note_source": "g"
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": {
+        "th": "100 คน/วัน",
+        "en": "100 people per day"
+      },
+      "source": "p"
+    }
+  ],
+  "advice": [],
+  "closure": null,
+  "contacts": [
+    {
+      "number": "064-946-6739",
+      "label": null,
+      "source": "web"
+    },
+    {
+      "number": "080-148-0426",
+      "label": null,
+      "source": "web"
+    },
+    {
+      "number": "053-456-623",
+      "label": null,
+      "source": "web"
+    }
+  ],
+  "facebook": "https://www.facebook.com/profile.php?id=100064346786079",
+  "official_url": "https://wildlifesanctuaryfca16.com/chiangdao",
+  "requirements_year": 2026,
+  "route": null
+}

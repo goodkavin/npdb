@@ -1,0 +1,23 @@
+Credit the Department of National Parks, Wildlife and Plant Conservation
+(DNP), Thailand. DNP data keeps DNP's licence. DNP lists the closure,
+telephone, park name and attraction datasets as “Open Data Common”. It does not name
+the exact variant. Check the terms on each dataset before reuse.
+
+Closure dates and attraction coordinates
+https://data.go.th/dataset/gdpublish-dataset-03-11-01
+The dates come from the portal resource listed in that dataset.
+https://portal.dnp.go.th/Content/nationalpark?contentId=33767
+
+Office phones and locations
+https://catalog.dnp.go.th/dataset/tel-park
+
+Park names, provinces and official links
+https://catalog.dnp.go.th/dataset/nationalparksname
+
+Attractions used to check office coordinates
+https://catalog.dnp.go.th/dataset/typesofattractionsinnp
+
+npdb normalises names, formats phone numbers, parses periods and flags
+disagreements. See corrections.json for office moves and reviews. Each
+distance is in kilometres to the nearest attraction of that park in the
+two datasets. English site name reviews are in ../parks.json.

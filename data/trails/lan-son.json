@@ -1,0 +1,625 @@
+{
+  "id": "lan-son",
+  "name": {
+    "th": "ลานสน",
+    "en": "Lan Son, Phu Soi Dao"
+  },
+  "park_id": "phu-soi-dao",
+  "province": {
+    "th": "อุตรดิตถ์",
+    "en": "Uttaradit"
+  },
+  "checked": "2026-12-31",
+  "sources": {
+    "k": {
+      "label": {
+        "th": "Kapook 7 ส.ค. 69",
+        "en": "Kapook, 7 Aug 2026"
+      },
+      "url": "https://travel.kapook.com/view/301575",
+      "kind": "news",
+      "published": "2026-08-07",
+      "checked": "2026-12-30"
+    },
+    "booking": {
+      "label": {
+        "th": "เว็บจองกรมอุทยานฯ",
+        "en": "DNP booking page"
+      },
+      "url": "https://npes.dnp.go.th/e-booking/parks",
+      "kind": "official",
+      "published": null,
+      "checked": "2026-12-31"
+    },
+    "t": {
+      "label": {
+        "th": "โพสต์อุทยาน",
+        "en": "Park post"
+      },
+      "url": "https://www.facebook.com/share/p/1H6N9S1u5H/",
+      "kind": "park",
+      "published": null,
+      "checked": "2026-12-30"
+    },
+    "calendar": {
+      "label": {
+        "th": "ปฏิทินจองกรมอุทยานฯ อ่าน 31 ธ.ค. 69",
+        "en": "DNP booking calendar, read 31 Dec 2026 (Thai)"
+      },
+      "url": "https://nps.dnp.go.th/hold.php",
+      "kind": "official",
+      "published": null,
+      "checked": "2026-12-31"
+    },
+    "kapook": {
+      "label": {
+        "th": "ข่าว Kapook 7 ส.ค. 69",
+        "en": "News: Kapook, 7 Aug 2026 (Thai)"
+      },
+      "url": "https://travel.kapook.com/view/301575",
+      "kind": "news",
+      "published": "2026-08-07",
+      "checked": "2026-12-31"
+    },
+    "pitch": {
+      "label": {
+        "th": "เว็บจองกรมอุทยานฯ อ่าน 31 ธ.ค. 69",
+        "en": "DNP booking site, read 31 Dec 2026 (Thai)"
+      },
+      "url": "https://nps.dnp.go.th/areatentdetail.php?id=72",
+      "kind": "official",
+      "published": null,
+      "checked": "2026-12-31"
+    },
+    "sun": {
+      "label": {
+        "th": "คำนวณจากพิกัดลานสน",
+        "en": "Calculated for Lan Son"
+      },
+      "url": "https://gml.noaa.gov/grad/solcalc/solareqns.PDF",
+      "kind": "calculated",
+      "published": null,
+      "checked": "2026-12-31"
+    },
+    "mgr": {
+      "label": {
+        "th": "ข่าว MGR 26 มิ.ย. 62",
+        "en": "News: MGR, 26 Jun 2019 (Thai)"
+      },
+      "url": "https://mgronline.com/travel/detail/9620000059737",
+      "kind": "news",
+      "published": "2019-06-26",
+      "checked": "2026-12-31"
+    },
+    "tent": {
+      "label": {
+        "th": "เว็บจองกรมอุทยานฯ อ่าน 31 ธ.ค. 69",
+        "en": "DNP booking site, read 31 Dec 2026 (Thai)"
+      },
+      "url": "https://nps.dnp.go.th/tentdetail.php?id=39",
+      "kind": "official",
+      "published": null,
+      "checked": "2026-12-31"
+    }
+  },
+  "season": {
+    "from": "07-01",
+    "to": "01-31",
+    "source": "dnp:closures"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "nps + ฟอร์ม",
+      "en": "DNP and form"
+    },
+    "description": {
+      "th": "จองที่กางเต็นท์ แล้วกรอกฟอร์ม",
+      "en": "Book a camping spot, then fill out the form"
+    },
+    "source": "k",
+    "rounds": [],
+    "rule": null,
+    "status": [
+      {
+        "state": "open",
+        "from": "2026-07-01",
+        "to": "2027-01-31",
+        "source": "k"
+      }
+    ],
+    "url": "https://npes.dnp.go.th/e-booking/parks",
+    "url_source": "booking"
+  },
+  "steps": [
+    {
+      "at": "open",
+      "title": {
+        "th": "จองที่กางเต็นท์",
+        "en": "Book a camping spot"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "จองในเว็บกรมอุทยานฯ",
+            "en": "Book on the DNP website"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "k"
+    },
+    {
+      "at": "after",
+      "title": {
+        "th": "กรอกฟอร์มอุทยาน",
+        "en": "Fill out the park’s form"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ลิงก์อยู่ที่ Facebook อุทยาน",
+            "en": "The link is on the park’s Facebook page"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "k"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "2 วัน 1 คืน",
+            "en": "2 days, 1 night"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ลูกหาบอาจเต็ม",
+            "en": "Porters may be fully booked"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "t"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสารที่ต้องพก",
+        "en": "Papers to carry"
+      },
+      "value": null
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "ที่กางเต็นท์",
+        "en": "Camping places"
+      },
+      "value": {
+        "th": "450 ที่ต่อคืน ใน ม.ค. 70",
+        "en": "450 a night in January 2027"
+      },
+      "source": "calendar",
+      "note": {
+        "th": "ข่าวเขียนว่ารับวันละ 80 คน",
+        "en": "News says 80 people a day"
+      },
+      "note_source": "kapook"
+    },
+    {
+      "id": "porter",
+      "label": {
+        "th": "ลูกหาบ",
+        "en": "Porter"
+      },
+      "value": {
+        "th": "ไม่บังคับ",
+        "en": "Optional"
+      },
+      "source": "kapook"
+    },
+    {
+      "id": "walk",
+      "label": {
+        "th": "ทางขึ้น",
+        "en": "Walk up"
+      },
+      "value": {
+        "th": "6.5 กม. 5–6 ชม.",
+        "en": "6.5 km, 5 to 6 hours"
+      },
+      "source": "kapook"
+    },
+    {
+      "id": "ground",
+      "label": {
+        "th": "สภาพทาง",
+        "en": "Ground"
+      },
+      "value": {
+        "th": "ชันและลื่นบางจุด เนินส่งญาติมีบันไดเหล็กและบันไดไม้",
+        "en": "Steep and slippery in places. Noen Song Yat has steel and wooden stairs"
+      },
+      "source": "kapook"
+    },
+    {
+      "id": "last_start",
+      "label": {
+        "th": "ลงทะเบียนขึ้น",
+        "en": "Registration"
+      },
+      "value": {
+        "th": "08:00–13:00 มาหลัง 13:00 ขึ้นไม่ได้",
+        "en": "08:00 to 13:00. No climbing if you arrive after 13:00"
+      },
+      "source": "pitch"
+    },
+    {
+      "id": "sunset",
+      "label": {
+        "th": "พระอาทิตย์ตก",
+        "en": "Sunset"
+      },
+      "value": {
+        "th": "เร็วสุดราว 17:40 ปลาย พ.ย. กลาง ม.ค. ราว 18:00",
+        "en": "About 17:40 at the earliest, in late November. About 18:00 in mid-January"
+      },
+      "source": "sun"
+    },
+    {
+      "id": "signal",
+      "label": {
+        "th": "สัญญาณมือถือ",
+        "en": "Phone signal"
+      },
+      "value": null
+    },
+    {
+      "id": "water_camp",
+      "label": {
+        "th": "น้ำบนลานสน",
+        "en": "Water at Lan Son"
+      },
+      "value": {
+        "th": "มีลำธารให้ตักน้ำใช้ และถังให้เช่า",
+        "en": "A stream for washing and camp use. Buckets for rent"
+      },
+      "source": "mgr",
+      "note": {
+        "th": "น้ำดื่มต้องเอาไปเอง",
+        "en": "Bring your own drinking water"
+      },
+      "note_source": "mgr"
+    },
+    {
+      "id": "carry",
+      "label": {
+        "th": "ต้องเอาไปเอง",
+        "en": "Bring"
+      },
+      "value": {
+        "th": "น้ำดื่ม อาหาร ไฟฉาย ของใช้",
+        "en": "Drinking water, food, a torch and personal gear"
+      },
+      "source": "mgr"
+    },
+    {
+      "id": "camp",
+      "label": {
+        "th": "บนลานสน",
+        "en": "At the campsite"
+      },
+      "value": {
+        "th": "มีห้องน้ำ เตาถ่านและเตาแก๊สให้เช่า ไม่มีไฟฟ้า ไม่มีร้านค้า",
+        "en": "Toilets, and charcoal and gas stoves for rent. No electricity and no shops"
+      },
+      "source": "mgr"
+    },
+    {
+      "id": "booking_steps",
+      "label": {
+        "th": "ก่อนขึ้น",
+        "en": "Before the climb"
+      },
+      "value": {
+        "th": "จองที่กางเต็นท์ แล้วกรอก Google Form ของอุทยาน",
+        "en": "Book a tent pitch, then fill in the park's Google Form"
+      },
+      "source": "kapook"
+    },
+    {
+      "id": "entry",
+      "label": {
+        "th": "ค่าเข้า",
+        "en": "Entry"
+      },
+      "value": {
+        "th": "คนไทย 40 บาท ต่างชาติ 200 บาท",
+        "en": "40 baht for Thais, 200 baht for foreigners"
+      },
+      "source": "kapook"
+    },
+    {
+      "id": "tent",
+      "label": {
+        "th": "กางเต็นท์ตัวเอง",
+        "en": "Pitching your own tent"
+      },
+      "value": {
+        "th": "30–50 บาทต่อคืน",
+        "en": "30 to 50 baht a night"
+      },
+      "source": "kapook"
+    },
+    {
+      "id": "porter_cost",
+      "label": {
+        "th": "ค่าลูกหาบ",
+        "en": "Porter fee"
+      },
+      "value": {
+        "th": "กิโลกรัมละ 30 บาท",
+        "en": "30 baht a kilogram"
+      },
+      "source": "tent",
+      "note": {
+        "th": "ข่าวเขียนราว 500–800 บาทต่อทริป",
+        "en": "News says about 500 to 800 baht a trip"
+      },
+      "note_source": "kapook"
+    },
+    {
+      "id": "closed",
+      "label": {
+        "th": "ช่วงปิด",
+        "en": "Closed"
+      },
+      "value": {
+        "th": "1 ก.พ.–30 มิ.ย.",
+        "en": "1 Feb–30 Jun"
+      },
+      "source": "dnp:closures",
+      "note": {
+        "th": "หน้าเว็บจองยังเขียนว่าปิดตั้งแต่ 10 ม.ค. แต่ปฏิทินรับจองถึงคืนวันที่ 30 ม.ค. 70",
+        "en": "The booking page still says closed from 10 Jan, but the calendar takes bookings through the night of 30 Jan 2027"
+      },
+      "note_source": "calendar"
+    },
+    {
+      "id": "rubbish",
+      "label": {
+        "th": "กฎเรื่องขยะ",
+        "en": "Trash rules"
+      },
+      "value": null
+    }
+  ],
+  "advice": [
+    {
+      "id": "tell",
+      "section": "alone",
+      "label": {
+        "th": "ก่อนขึ้น",
+        "en": "Before you start"
+      },
+      "value": {
+        "th": "บอกคนที่บ้านว่าจะลงวันไหน",
+        "en": "Tell someone at home which day you will be down"
+      },
+      "links": []
+    },
+    {
+      "id": "ask",
+      "section": "check",
+      "label": {
+        "th": "โทรถามอุทยาน",
+        "en": "Ask the park"
+      },
+      "value": {
+        "th": "ต้องมีไกด์ไหม มีน้ำระหว่างทางไหม ต้องพกเอกสารอะไร",
+        "en": "Is a guide required? Is there water on the way up? Which papers do we carry?"
+      },
+      "links": [
+        {
+          "label": {
+            "th": "055-436-793",
+            "en": "055-436-793"
+          },
+          "url": "tel:055436793"
+        }
+      ]
+    },
+    {
+      "id": "news",
+      "section": "check",
+      "label": {
+        "th": "ประกาศล่าสุด",
+        "en": "Latest notices"
+      },
+      "value": {
+        "th": "ดูว่ามีปิดกะทันหันไหม",
+        "en": "Look for sudden closures"
+      },
+      "links": [
+        {
+          "label": {
+            "th": "Facebook อุทยาน",
+            "en": "Park Facebook (Thai)"
+          },
+          "url": "https://www.facebook.com/phusoidao07"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "section": "check",
+      "label": {
+        "th": "อากาศ",
+        "en": "Weather"
+      },
+      "value": {
+        "th": "ดูพยากรณ์ของอุตรดิตถ์",
+        "en": "Read the Uttaradit forecast"
+      },
+      "links": [
+        {
+          "label": {
+            "th": "กรมอุตุนิยมวิทยา",
+            "en": "Thai Meteorological Department"
+          },
+          "url": "https://www.tmd.go.th/weather/province/uttaradit"
+        }
+      ]
+    },
+    {
+      "id": "map",
+      "section": "check",
+      "label": {
+        "th": "แผนที่",
+        "en": "Map"
+      },
+      "value": {
+        "th": "ดูเส้นชั้นความสูงของทั้งดอย",
+        "en": "Read the contour lines"
+      },
+      "links": [
+        {
+          "label": {
+            "th": "OpenTopoMap",
+            "en": "OpenTopoMap"
+          },
+          "url": "https://opentopomap.org/#map=14/17.722/100.975"
+        }
+      ]
+    },
+    {
+      "id": "trash",
+      "section": "care",
+      "label": {
+        "th": "ขยะ",
+        "en": "Trash"
+      },
+      "value": {
+        "th": "เอากลับบ้านให้หมด รวมเศษอาหาร",
+        "en": "Take all of it home, food scraps included"
+      },
+      "links": []
+    },
+    {
+      "id": "pack",
+      "section": "care",
+      "label": {
+        "th": "ของที่แบก",
+        "en": "Your pack"
+      },
+      "value": {
+        "th": "เอาไปเท่าที่แบกเองไหว ถ้าจ้างลูกหาบ จัดให้เบา",
+        "en": "Pack what you can carry yourself. If you hire a porter, keep the load light"
+      },
+      "links": []
+    },
+    {
+      "id": "flowers",
+      "section": "care",
+      "label": {
+        "th": "ทุ่งดอกไม้",
+        "en": "Flowers"
+      },
+      "value": {
+        "th": "เดินบนทาง ไม่เหยียบ ไม่เด็ด",
+        "en": "Stay on the path and leave them where they grow"
+      },
+      "links": []
+    },
+    {
+      "id": "local",
+      "section": "care",
+      "label": {
+        "th": "ของกินของใช้",
+        "en": "Supplies"
+      },
+      "value": {
+        "th": "ซื้อจากร้านแถวอุทยาน",
+        "en": "Buy from the shops near the park"
+      },
+      "links": []
+    }
+  ],
+  "closure": {
+    "park_id": "phu-soi-dao",
+    "match": "ลานสนภูสอยดาว"
+  },
+  "contacts": [
+    {
+      "number": "055-436-793",
+      "label": null,
+      "source": "dnp:phones"
+    },
+    {
+      "number": "095-629-9528",
+      "label": null,
+      "source": "dnp:phones"
+    },
+    {
+      "number": "091-024-7633",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/phusoidao07",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=991",
+  "requirements_year": 2026,
+  "route": "lan-son"
+}

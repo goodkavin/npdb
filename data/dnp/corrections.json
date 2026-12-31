@@ -1,0 +1,197 @@
+{
+  "sources": {
+    "phones": "https://catalog.dnp.go.th/dataset/tel-park",
+    "attractions": "https://catalog.dnp.go.th/dataset/typesofattractionsinnp",
+    "closures": "https://data.go.th/dataset/gdpublish-dataset-03-11-01"
+  },
+  "checked": "2026-12-31",
+  "corrections": [
+    {
+      "park_id": "ao-phang-nga",
+      "from_row": "hat-khanom-mu-ko-thale-tai",
+      "raw": {
+        "lat": 8.0472,
+        "long": 98.7991,
+        "of": "office"
+      },
+      "location": {
+        "lat": 8.4052,
+        "long": 98.5081,
+        "of": "office"
+      },
+      "reason": "Office points shifted between rows. The other point matches this park's attractions.",
+      "before_km": 24.0,
+      "after_km": 0.016
+    },
+    {
+      "park_id": "bang-lang",
+      "from_row": "budo-su-ngai-padi",
+      "raw": {
+        "lat": 6.6573,
+        "long": 101.0955,
+        "of": "office"
+      },
+      "location": {
+        "lat": 6.1994,
+        "long": 101.172,
+        "of": "office"
+      },
+      "reason": "Office points shifted between rows. The other point matches this park's attractions.",
+      "before_km": 51.596,
+      "after_km": 0.007
+    },
+    {
+      "park_id": "budo-su-ngai-padi",
+      "from_row": "namtok-sipo",
+      "raw": {
+        "lat": 6.1994,
+        "long": 101.172,
+        "of": "office"
+      },
+      "location": {
+        "lat": 6.5,
+        "long": 101.6362,
+        "of": "office"
+      },
+      "reason": "Office points shifted between rows. The other point matches this park's attractions.",
+      "before_km": 55.505,
+      "after_km": 0.072
+    },
+    {
+      "park_id": "hat-chao-mai",
+      "from_row": "hat-noppharat-thara-mu-ko-phi-phi",
+      "raw": {
+        "lat": 9.1081,
+        "long": 99.9025,
+        "of": "office"
+      },
+      "location": {
+        "lat": 7.4128,
+        "long": 99.345,
+        "of": "office"
+      },
+      "reason": "Office points shifted between rows. The other point matches this park's attractions.",
+      "before_km": 190.181,
+      "after_km": 0.065
+    },
+    {
+      "park_id": "hat-khanom-mu-ko-thale-tai",
+      "from_row": "hat-chao-mai",
+      "raw": {
+        "lat": 8.4052,
+        "long": 98.5081,
+        "of": "office"
+      },
+      "location": {
+        "lat": 9.1081,
+        "long": 99.9025,
+        "of": "office"
+      },
+      "reason": "Office points shifted between rows. The other point matches this park's attractions.",
+      "before_km": 157.357,
+      "after_km": 0.005
+    },
+    {
+      "park_id": "hat-noppharat-thara-mu-ko-phi-phi",
+      "from_row": "ao-phang-nga",
+      "raw": {
+        "lat": 7.4128,
+        "long": 99.345,
+        "of": "office"
+      },
+      "location": {
+        "lat": 8.0472,
+        "long": 98.7991,
+        "of": "office"
+      },
+      "reason": "Office points shifted between rows. The other point matches this park's attractions.",
+      "before_km": 69.834,
+      "after_km": 0.003
+    },
+    {
+      "park_id": "mu-ko-ang-thong",
+      "from_row": "mu-ko-ang-thong",
+      "raw": {
+        "lat": 9.1503,
+        "long": 99.3266,
+        "of": "office"
+      },
+      "location": {
+        "lat": 9.1503,
+        "long": 99.3266,
+        "of": "office"
+      },
+      "reason": "Kept the mainland office in Surat Thani town.",
+      "before_km": 59.87,
+      "after_km": 59.87
+    },
+    {
+      "park_id": "mu-ko-similan",
+      "from_row": "mu-ko-similan",
+      "raw": {
+        "lat": 8.5716,
+        "long": 98.2297,
+        "of": "office"
+      },
+      "location": {
+        "lat": 8.5716,
+        "long": 98.2297,
+        "of": "office"
+      },
+      "reason": "Kept the mainland office in Thai Mueang.",
+      "before_km": 55.228,
+      "after_km": 55.228
+    },
+    {
+      "park_id": "namtok-sai-khao",
+      "from_row": "bang-lang",
+      "raw": {
+        "lat": 6.2717,
+        "long": 101.6409,
+        "of": "office"
+      },
+      "location": {
+        "lat": 6.6573,
+        "long": 101.0955,
+        "of": "office"
+      },
+      "reason": "Office points shifted between rows. The other point matches this park's attractions.",
+      "before_km": 66.045,
+      "after_km": 0.071
+    },
+    {
+      "park_id": "namtok-sipo",
+      "from_row": "namtok-sai-khao",
+      "raw": {
+        "lat": 6.5,
+        "long": 101.6362,
+        "of": "office"
+      },
+      "location": {
+        "lat": 6.2717,
+        "long": 101.6409,
+        "of": "office"
+      },
+      "reason": "Office points shifted between rows. The other point matches this park's attractions.",
+      "before_km": 25.741,
+      "after_km": 0.404
+    },
+    {
+      "park_id": "tarutao",
+      "from_row": "tarutao",
+      "raw": {
+        "lat": 6.8606,
+        "long": 99.7222,
+        "of": "office"
+      },
+      "location": {
+        "lat": 6.8606,
+        "long": 99.7222,
+        "of": "office"
+      },
+      "reason": "Kept the mainland office in La-ngu.",
+      "before_km": 18.436,
+      "after_km": 18.436
+    }
+  ]
+}

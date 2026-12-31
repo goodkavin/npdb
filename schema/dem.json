@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "tile": {
+      "type": "string",
+      "minLength": 1
+    },
+    "west": {
+      "type": "number"
+    },
+    "north": {
+      "type": "number"
+    },
+    "dx": {
+      "type": "number"
+    },
+    "dy": {
+      "type": "number"
+    },
+    "credit": {
+      "type": "string",
+      "minLength": 1
+    },
+    "rows": {
+      "type": "array",
+      "items": {
+        "type": "array",
+        "items": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "minItems": 1
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "tile",
+    "west",
+    "north",
+    "dx",
+    "dy",
+    "credit",
+    "rows"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,244 @@
+{
+  "id": "phu-kradueng",
+  "name": {
+    "th": "ภูกระดึง",
+    "en": "Phu Kradueng"
+  },
+  "park_id": "phu-kradueng",
+  "province": {
+    "th": "เลย",
+    "en": "Loei"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "l": {
+      "label": {
+        "th": "ประชาสัมพันธ์จังหวัดเลย",
+        "en": "Loei Public Relations Office"
+      },
+      "url": "https://loei.prd.go.th/th/content/category/detail/id/9/iid/547074",
+      "kind": "dnp",
+      "published": null,
+      "checked": "2026-12-30"
+    },
+    "app": {
+      "label": {
+        "th": "QueQ",
+        "en": "QueQ"
+      },
+      "url": "https://www.queq.me/",
+      "kind": "official",
+      "published": null,
+      "checked": "2026-12-31"
+    },
+    "b": {
+      "label": {
+        "th": "โพสต์อุทยาน 7 ต.ค. 69",
+        "en": "Park post, 7 Oct 2026"
+      },
+      "url": "https://www.facebook.com/PKDnationalpark/posts/pfbid02RWzvxJnPkyhHDXZ9ejyR2X2FVFkYrtpjPVSf2N4TwPhgQ3uJgnBjXhPiUf5TsjTjl",
+      "kind": "park",
+      "published": "2026-10-07",
+      "checked": "2026-12-30"
+    },
+    "m": {
+      "label": {
+        "th": "MGR Online ปี 69",
+        "en": "MGR Online, 2026"
+      },
+      "url": "https://mgronline.com/local/detail/9690000095785",
+      "kind": "news",
+      "published": null,
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "10-01",
+    "to": "05-31",
+    "source": "dnp:closures"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "QueQ",
+      "en": "QueQ"
+    },
+    "description": {
+      "th": "จองคิวขึ้นเขา แยกกับที่พัก",
+      "en": "Book the hike and the stay separately"
+    },
+    "source": "l",
+    "rounds": [],
+    "rule": null,
+    "status": [
+      {
+        "state": "open",
+        "from": "2026-10-01",
+        "to": "2027-05-31",
+        "source": "l"
+      }
+    ],
+    "url": "https://www.queq.me/",
+    "url_source": "app"
+  },
+  "steps": [
+    {
+      "at": "prepare",
+      "title": {
+        "th": "จองที่พัก",
+        "en": "Book a stay"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "จองในเว็บกรมอุทยานฯ",
+            "en": "Book on the DNP website"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "เต็มแล้ว เช่าเต็นท์ที่อุทยานได้ ไม่ต้องจอง",
+            "en": "If lodging is full, rent a tent at the park without booking."
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "b"
+    },
+    {
+      "at": "open",
+      "title": {
+        "th": "จองคิวขึ้นเขา",
+        "en": "Reserve a place to hike up"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "แอป QueQ หรือไปรับคิวเอง",
+            "en": "Use QueQ or join the line in person"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "l"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดิน",
+        "en": "Hike day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "เริ่มเดินได้",
+            "en": "Start hiking"
+          },
+          "note": null,
+          "time": {
+            "th": "06:00–12:00",
+            "en": "06:00–12:00"
+          },
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "3,500 คน/วัน",
+            "en": "3,500 people per day"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "วันหยุดยาวลูกหาบเต็ม",
+        "en": "Porters are fully booked on long weekends"
+      },
+      "source": "m"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": null
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": {
+        "th": "3,500 คน/วัน",
+        "en": "3,500 people per day"
+      },
+      "source": "m"
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "phu-kradueng",
+    "match": "ยอดภูกระดึง"
+  },
+  "contacts": [
+    {
+      "number": "042-810-833",
+      "label": null,
+      "source": "dnp:phones"
+    },
+    {
+      "number": "042-810-834",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/PKDnationalpark",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=945",
+  "requirements_year": 2026,
+  "route": null
+}

@@ -1,0 +1,86 @@
+{
+  "id": "lan-son",
+  "status": "unverified",
+  "reason": "no_source",
+  "label": {
+    "source": null,
+    "date": "2026-12-31",
+    "tracks": 0,
+    "method": "1.0",
+    "credit": "© OpenStreetMap contributors, https://opendatacommons.org/licenses/odbl/1-0/. Heights: clipped and smoothed by npdb, produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30."
+  },
+  "length_m": null,
+  "up_m": null,
+  "down_m": null,
+  "high_m": null,
+  "low_m": null,
+  "walk_min": null,
+  "walk_source": "https://www.swisstopo.admin.ch/en/time-management",
+  "official": {
+    "length_m": 6500,
+    "source": {
+      "label": "Kapook",
+      "url": "https://travel.kapook.com/view/301575"
+    },
+    "kind": "news"
+  },
+  "outside_note": null,
+  "checks": [],
+  "points": [
+    {
+      "node": 13645251754,
+      "name": "เนินส่งญาติ",
+      "name_en": "Noen Song Yat",
+      "lat": 17.7054326,
+      "lon": 100.9618194,
+      "ele": 754.4,
+      "dist_m": null
+    },
+    {
+      "node": 13645251753,
+      "name": "เนินปราบเซียน",
+      "name_en": "Noen Prap Sian",
+      "lat": 17.7061644,
+      "lon": 100.9678533,
+      "ele": 889.5,
+      "dist_m": null
+    },
+    {
+      "node": 13645251755,
+      "name": "เนินป่าก่อ",
+      "name_en": "Noen Pa Ko",
+      "lat": 17.7201696,
+      "lon": 100.9790392,
+      "ele": 1219.1,
+      "dist_m": null
+    },
+    {
+      "node": 13645251756,
+      "name": "เนินเสือโคร่ง",
+      "name_en": "Noen Suea Khrong",
+      "lat": 17.725888,
+      "lon": 100.9819257,
+      "ele": 1292.4,
+      "dist_m": null
+    },
+    {
+      "node": null,
+      "name": "เนินมรณะ",
+      "name_en": "Noen Morana",
+      "lat": null,
+      "lon": null,
+      "ele": null,
+      "dist_m": null
+    },
+    {
+      "node": 13645251758,
+      "name": "ลานสน",
+      "name_en": "Lan Son",
+      "lat": 17.7376864,
+      "lon": 100.9870881,
+      "ele": 1603.4,
+      "dist_m": null
+    }
+  ],
+  "profile": []
+}

@@ -1,0 +1,867 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "name": {
+      "$ref": "#/$defs/Text"
+    },
+    "park_id": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "park_name": {
+      "$ref": "#/$defs/Text"
+    },
+    "province": {
+      "$ref": "#/$defs/Text"
+    },
+    "checked": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date"
+    },
+    "sources": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[a-z0-9_-]+$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "$ref": "#/$defs/Text"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "published": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "checked": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "required": [
+          "label",
+          "url",
+          "kind",
+          "published",
+          "checked"
+        ],
+        "additionalProperties": false
+      },
+      "minProperties": 1
+    },
+    "season": {
+      "type": "object",
+      "properties": {
+        "from": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+        },
+        "to": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[a-z0-9_-]+$"
+            },
+            {
+              "enum": [
+                "dnp:closures"
+              ]
+            }
+          ]
+        }
+      },
+      "required": [
+        "from",
+        "to",
+        "source"
+      ],
+      "additionalProperties": false
+    },
+    "days": {
+      "description": "Weekdays when visitors may be on the trail (0 is Sunday).",
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "allowed": {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[a-z0-9_-]+$"
+            }
+          },
+          "required": [
+            "allowed",
+            "source"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "booking": {
+      "type": "object",
+      "properties": {
+        "needed": {
+          "type": "boolean"
+        },
+        "method": {
+          "$ref": "#/$defs/Text"
+        },
+        "description": {
+          "$ref": "#/$defs/Text"
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9_-]+$"
+        },
+        "rounds": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "walk_from": {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              "walk_to": {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              "opens": {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              "time": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d(?:–(?:[01]\\d|2[0-3]):[0-5]\\d)?$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "closes": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "format": "date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "moved_from": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "format": "date"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9_-]+$"
+              }
+            },
+            "required": [
+              "walk_from",
+              "walk_to",
+              "opens",
+              "time",
+              "closes",
+              "moved_from",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "rule": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "open_day": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 31
+                },
+                "close_day": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 1,
+                      "maximum": 31
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "time": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^(?:[01]\\d|2[0-3]):[0-5]\\d(?:–(?:[01]\\d|2[0-3]):[0-5]\\d)?$"
+                },
+                "walk": {
+                  "enum": [
+                    "next_month"
+                  ]
+                },
+                "from": {
+                  "type": "string",
+                  "minLength": 1,
+                  "format": "date"
+                },
+                "to": {
+                  "type": "string",
+                  "minLength": 1,
+                  "format": "date"
+                },
+                "source": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^[a-z0-9_-]+$"
+                }
+              },
+              "required": [
+                "open_day",
+                "close_day",
+                "time",
+                "walk",
+                "from",
+                "to",
+                "source"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "status": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "from": {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              "to": {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              "state": {
+                "enum": [
+                  "open",
+                  "over",
+                  "closed",
+                  "unknown"
+                ]
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9_-]+$"
+              }
+            },
+            "required": [
+              "from",
+              "to",
+              "state",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "url_source": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9_-]+$"
+        }
+      },
+      "required": [
+        "needed",
+        "method",
+        "description",
+        "source",
+        "rounds",
+        "rule",
+        "status"
+      ],
+      "additionalProperties": false,
+      "dependentRequired": {
+        "url": [
+          "url_source"
+        ],
+        "url_source": [
+          "url"
+        ]
+      }
+    },
+    "steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "at": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "$ref": "#/$defs/Text"
+                  },
+                  "from": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "to": {
+                    "type": "string",
+                    "format": "date"
+                  }
+                },
+                "required": [
+                  "label",
+                  "from",
+                  "to"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "title": {
+            "$ref": "#/$defs/Text"
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/Row"
+            }
+          },
+          "calls": {
+            "type": "boolean"
+          },
+          "fees": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "$ref": "#/$defs/Text"
+                },
+                "price": {
+                  "$ref": "#/$defs/Text"
+                },
+                "source": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^[a-z0-9_-]+$"
+                }
+              },
+              "required": [
+                "name",
+                "price",
+                "source"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "fees_note": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "note": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9_-]+$"
+          }
+        },
+        "required": [
+          "at",
+          "title",
+          "rows",
+          "calls",
+          "fees",
+          "fees_note",
+          "note",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9_-]+$"
+          },
+          "label": {
+            "$ref": "#/$defs/Text"
+          },
+          "value": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9_-]+$"
+              },
+              {
+                "enum": [
+                  "dnp:closures"
+                ]
+              }
+            ]
+          },
+          "note": {
+            "$ref": "#/$defs/Text"
+          },
+          "note_source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9_-]+$"
+              },
+              {
+                "enum": [
+                  "dnp:closures"
+                ]
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "value"
+        ],
+        "additionalProperties": false,
+        "if": {
+          "properties": {
+            "value": {
+              "enum": [
+                null
+              ]
+            }
+          }
+        },
+        "then": {
+          "not": {
+            "required": [
+              "source"
+            ]
+          }
+        },
+        "else": {
+          "required": [
+            "source"
+          ]
+        },
+        "dependentRequired": {
+          "note": [
+            "note_source"
+          ],
+          "note_source": [
+            "note"
+          ]
+        }
+      },
+      "minItems": 1
+    },
+    "advice": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "label": {
+            "$ref": "#/$defs/Text"
+          },
+          "value": {
+            "$ref": "#/$defs/Text"
+          },
+          "links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "$ref": "#/$defs/Text"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "required": [
+                "label",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "section",
+          "label",
+          "value",
+          "links"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "closure": {
+      "anyOf": [
+        {
+          "type": "object",
+          "properties": {
+            "park_id": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+            },
+            "match": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "park_id",
+            "match"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "contacts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "number": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^0[0-9-]+$"
+          },
+          "label": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z0-9_-]+$"
+              },
+              {
+                "enum": [
+                  "dnp:phones"
+                ]
+              }
+            ]
+          }
+        },
+        "required": [
+          "number",
+          "label",
+          "source"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "facebook": {
+      "type": "string",
+      "minLength": 1,
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "official_url": {
+      "type": "string",
+      "minLength": 1,
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "requirements_year": {
+      "type": "integer",
+      "minimum": 1900,
+      "maximum": 2200
+    },
+    "route": {
+      "anyOf": [
+        {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "park_id",
+    "province",
+    "checked",
+    "sources",
+    "season",
+    "days",
+    "booking",
+    "steps",
+    "facts",
+    "advice",
+    "closure",
+    "contacts",
+    "facebook",
+    "official_url",
+    "requirements_year",
+    "route"
+  ],
+  "additionalProperties": false,
+  "if": {
+    "properties": {
+      "park_id": {
+        "enum": [
+          null
+        ]
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "park_name"
+    ]
+  },
+  "else": {
+    "not": {
+      "required": [
+        "park_name"
+      ]
+    }
+  },
+  "$defs": {
+    "Text": {
+      "type": "object",
+      "properties": {
+        "th": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[^\\u0e00-\\u0e7f]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "th",
+        "en"
+      ],
+      "additionalProperties": false
+    },
+    "Row": {
+      "type": "object",
+      "properties": {
+        "text": {
+          "$ref": "#/$defs/Text"
+        },
+        "note": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "time": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "href": {
+          "anyOf": [
+            {
+              "type": "string",
+              "format": "uri",
+              "pattern": "^https://"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "link": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Text"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z0-9_-]+$"
+        }
+      },
+      "required": [
+        "text",
+        "note",
+        "time",
+        "href",
+        "link"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

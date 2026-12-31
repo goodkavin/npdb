@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "sources": {
+      "type": "object",
+      "properties": {
+        "phones": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "names": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "closures": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      },
+      "required": [
+        "phones",
+        "names",
+        "closures"
+      ],
+      "additionalProperties": false
+    },
+    "checked": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date"
+    },
+    "parks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "name": {
+            "$ref": "#/$defs/Text"
+          },
+          "region": {
+            "enum": [
+              "north",
+              "northeast",
+              "central",
+              "east",
+              "west",
+              "south"
+            ]
+          },
+          "provinces": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/Text"
+            },
+            "minItems": 1
+          },
+          "preparing": {
+            "type": "boolean"
+          },
+          "location": {
+            "type": "object",
+            "properties": {
+              "lat": {
+                "type": "number",
+                "minimum": -90,
+                "maximum": 90
+              },
+              "long": {
+                "type": "number",
+                "minimum": -180,
+                "maximum": 180
+              },
+              "of": {
+                "enum": [
+                  "office"
+                ]
+              }
+            },
+            "required": [
+              "lat",
+              "long",
+              "of"
+            ],
+            "additionalProperties": false
+          },
+          "phones": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "number": {
+                  "type": "string",
+                  "minLength": 1,
+                  "pattern": "^0[0-9-]+$"
+                },
+                "label": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/$defs/Text"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "number",
+                "label"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "official_url": {
+            "type": "string",
+            "minLength": 1,
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "region",
+          "provinces",
+          "preparing",
+          "location",
+          "phones",
+          "official_url"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "sources",
+    "checked",
+    "parks"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "Text": {
+      "type": "object",
+      "properties": {
+        "th": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "^[^\\u0e00-\\u0e7f]*$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "th",
+        "en"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

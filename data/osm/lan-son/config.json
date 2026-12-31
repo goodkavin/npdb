@@ -1,0 +1,40 @@
+{
+  "id": "lan-son",
+  "source": null,
+  "osm": {
+    "relation": null,
+    "ways": [],
+    "points": [
+      13645251754,
+      13645251753,
+      13645251755,
+      13645251756,
+      {
+        "name": "เนินมรณะ",
+        "name_en": "Noen Morana",
+        "node": null
+      },
+      13645251758
+    ],
+    "start": null,
+    "park": 6009658
+  },
+  "dem": {
+    "tile": "N17_00_E100",
+    "bbox": [
+      100.944861111111,
+      17.695138888889,
+      100.999583333333,
+      17.745138888889
+    ]
+  },
+  "official": {
+    "length_m": 6500,
+    "source": {
+      "label": "Kapook",
+      "url": "https://travel.kapook.com/view/301575"
+    },
+    "kind": "news"
+  },
+  "loop": false
+}

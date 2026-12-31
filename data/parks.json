@@ -1,0 +1,1524 @@
+{
+  "ao-manao-khao-tanyong": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%A1%E0%B8%B0%E0%B8%99%E0%B8%B2%E0%B8%A7-%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%95%E0%B8%B1%E0%B8%99%E0%B8%AB%E0%B8%A2%E0%B8%87-Aomanao-Khaotanyong-National-Park/100083145500399",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=980",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ชายหาดอ่าวมะนาว น้ำตกธาราสวรรค์ จุดชมทิวทัศน์",
+        "en": "Ao Manao Beach, Thara Sawan Waterfall and the viewpoint",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "ao-phang-nga": {},
+  "ao-siam": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%A7%E0%B8%AA%E0%B8%A2%E0%B8%B2%E0%B8%A1-Ao-Siam-National-Park/100068903619705",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=2603",
+      "checked": "2026-12-31"
+    }
+  },
+  "bang-lang": {
+    "facebook": {
+      "url": "https://www.facebook.com/BangLangNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=999",
+      "checked": "2026-12-31"
+    }
+  },
+  "budo-su-ngai-padi": {
+    "facebook": {
+      "url": "https://www.facebook.com/BudoSungaiPadiNationalPark.Official",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=978",
+      "checked": "2026-12-31"
+    }
+  },
+  "chae-son": {
+    "facebook": {
+      "url": "https://www.facebook.com/ChaesonNationalParkNew",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=974",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "เส้นทางศึกษาธรรมชาติน้ำตกแม่เปียก เส้นทางศึกษาธรรมชาติดอยจิกจ้อง จุดชมทิวทัศน์ดอยล้าน จุดชมทิวทัศน์กิ่วฝิ่น ลานกางเต็นท์หน่วยพิทักษ์ฯที่ จซ.7 (ดอยล้าน)",
+        "en": "Mae Piak Waterfall Nature Trail, Doi Chik Chong Nature Trail, Doi Lan Viewpoint, Kio Fin Viewpoint and Doi Lan Campsite (ranger station 7)",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "chaloem-phrakiat-thai-prachan": {
+    "facebook": {
+      "url": "https://www.facebook.com/chaloemprakiatthaiprachannationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1021",
+      "checked": "2026-12-31"
+    }
+  },
+  "chaloem-rattanakosin": {
+    "facebook": {
+      "url": "https://www.facebook.com/ChaloemrattanakosinNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1006",
+      "checked": "2026-12-31"
+    }
+  },
+  "chet-kot-pong-kon-sao": {
+    "facebook": {
+      "url": "https://www.facebook.com/ChetkotPongkonsaoNP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=32645",
+      "checked": "2026-12-31"
+    }
+  },
+  "doi-chong": {
+    "facebook": {
+      "url": "https://www.facebook.com/DOICHONGNATIONALPARK",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=976",
+      "checked": "2026-12-31"
+    }
+  },
+  "doi-inthanon": {
+    "facebook": {
+      "url": "https://www.facebook.com/DoiInthanonNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=915",
+      "checked": "2026-12-31"
+    }
+  },
+  "doi-khun-tan": {
+    "facebook": {
+      "url": "https://www.facebook.com/DoiKhunTanNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=981",
+      "checked": "2026-12-31"
+    }
+  },
+  "doi-luang": {
+    "facebook": {
+      "url": "https://www.facebook.com/doiluang.dnp",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=904",
+      "checked": "2026-12-31"
+    }
+  },
+  "doi-pha-hom-pok": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=61555498397502",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=908",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ถ้ำห้วยบอน ดอยผ้าห่มปก ลานกางเต็นท์โครงการบ้านเล็กในป่าใหญ่ ลานกางเต็นท์ดอยกิ่วลม ลานกางเต็นท์ซุยถัง",
+        "en": "Huai Bon Cave, Doi Pha Hom Pok, Ban Lek Nai Pa Yai Campsite, Doi Kio Lom Campsite and Sui Thang Campsite",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "doi-pha-klong": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100057518977204",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=964",
+      "checked": "2026-12-31"
+    }
+  },
+  "doi-phu-kha": {
+    "closure_names": [
+      {
+        "th": "ล่องแก่งน้ำว้าตอนกลาง",
+        "en": "Whitewater rafting on the middle stretch of the Nam Wa River",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      },
+      {
+        "th": "น้ำตกตาดหลวง เส้นทางศึกษาธรรมชาติภู 1700 เส้นทางศึกษาธรรมชาติดอกชมพูภูคา",
+        "en": "Tat Luang Waterfall, Phu 1700 Nature Trail and Dok Chomphu Phu Kha Nature Trail",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "doi-phu-nang": {
+    "facebook": {
+      "url": "https://www.facebook.com/DoiPhuNangNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=947",
+      "checked": "2026-12-31"
+    }
+  },
+  "doi-soi-malai-mai-klai-pen-hin": {
+    "facebook": {
+      "url": "https://www.facebook.com/DoiSoiMaLaiTak",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=2521",
+      "checked": "2026-12-31"
+    }
+  },
+  "doi-suthep-pui": {
+    "facebook": {
+      "url": "https://www.facebook.com/Doisutheppui",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=914",
+      "checked": "2026-12-31"
+    }
+  },
+  "doi-wiang-pha": {
+    "facebook": {
+      "url": "https://www.facebook.com/chaiprakan2532",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=912",
+      "checked": "2026-12-31"
+    }
+  },
+  "erawan": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100066897145164",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=643",
+      "checked": "2026-12-31"
+    }
+  },
+  "hat-chao-mai": {
+    "facebook": {
+      "url": "https://www.facebook.com/hatchaomainationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=678",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ปิดกิจกรรมดำน้ำตื้น (",
+        "en": "Snorkeling and water activities at the coral reef off Ko Kradan",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "hat-khanom-mu-ko-thale-tai": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100069021187716",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=970",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "น้ำตกกลางทอง เขาดาดฟ้า เส้นทางศึกษาธรรมชาติท้องหยี",
+        "en": "Klang Thong Waterfall, Khao Dat Fa and Thong Yi Nature Trail",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "hat-noppharat-thara-mu-ko-phi-phi": {
+    "facebook": {
+      "url": "https://www.facebook.com/Hatnoppharatthara.Nationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=930",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "การดำน้ำบริเวณเกาะไก่ด้านทิศตะวันตก (อ่าวค้างคาว)",
+        "en": "Diving west of Ko Kai (Ao Khang Khao)",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "hat-wanakon": {
+    "facebook": {
+      "url": "https://www.facebook.com/hatwanakorn",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1020",
+      "checked": "2026-12-31"
+    }
+  },
+  "huai-nam-dang": {
+    "facebook": {
+      "url": "https://www.facebook.com/huainamdang.np",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=922",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "น้ำตกแม่หาด ลานกางเต็นท์โป่งเดือด ลานกางเต็นท์โป่งน้ำร้อนท่าปาย ลานกางเต็นท์เอื้องเงิน บ้านโซน 3 หน่วยพิทักษ์ฯ (โป่งเดือด)",
+        "en": "Mae Hat Waterfall, Pong Duet Campsite, Pong Nam Ron Tha Pai Campsite, Ueang Ngoen Campsite and zone 3 lodging (Pong Duet ranger station)",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "kaeng-krachan": {
+    "facebook": {
+      "url": "https://www.facebook.com/Kaengkrachannationalparkofficial",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=642",
+      "checked": "2026-12-31"
+    }
+  },
+  "kaeng-krung": {
+    "facebook": {
+      "url": "https://www.facebook.com/Kaengkrung",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1017",
+      "checked": "2026-12-31"
+    }
+  },
+  "kaeng-tana": {
+    "facebook": {
+      "url": "https://www.facebook.com/KaengTanaNP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=956",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-chamao-khao-wong": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100069387811884",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=988",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-khitchakut": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%84%E0%B8%B4%E0%B8%8A%E0%B8%8C%E0%B8%81%E0%B8%B9%E0%B8%8F-%E0%B8%88%E0%B8%88%E0%B8%B1%E0%B8%99%E0%B8%97%E0%B8%9A%E0%B8%B8%E0%B8%A3%E0%B8%B5-KhaoKhitchakut-National-Park/100068914401619",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=961",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-kho": {
+    "facebook": {
+      "url": "https://www.facebook.com/KHAOKHONATIONALPARK",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=794",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-laem": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhaolaemNationalparkKanchanaburi",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1002",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-laem-ya-mu-ko-samet": {
+    "facebook": {
+      "url": "https://www.facebook.com/sametnationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=990",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-lak-lam-ru": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%AB%E0%B8%A5%E0%B8%B1%E0%B8%81-%E0%B8%A5%E0%B8%B3%E0%B8%A3%E0%B8%B9%E0%B9%88-Khaolak-Lamru-National-Park/100064835372960",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=992",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-lampi-hat-thai-mueang": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhaoLampiHatThaiMueangNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=989",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "บ้านพักและพื้นที่ลานกางเต็นท์หาดท้ายเหมือง",
+        "en": "Lodging and campsite at Hat Thai Mueang",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "khao-luang": {
+    "facebook": {
+      "url": "https://www.facebook.com/KLNP009",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=938",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-nam-khang": {
+    "closure_names": [
+      {
+        "th": "น้ำตกโตนดาดฟ้า น้ำตกโตนสูง น้ำตกโตนไม้ปัก",
+        "en": "Ton Dat Fa, Ton Sung and Ton Mai Pak waterfalls",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "khao-nan": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhaonanNationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=936",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-phanom-bencha": {
+    "facebook": {
+      "url": "https://www.facebook.com/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%9E%E0%B8%99%E0%B8%A1%E0%B9%80%E0%B8%9A%E0%B8%8D%E0%B8%88%E0%B8%B2-%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%81%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B5%E0%B9%88-2345483535734280",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=924",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-phra-wihan": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhaoPhrawihan.Nationapark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=950",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-pu-khao-ya": {
+    "facebook": {
+      "url": "https://www.facebook.com/khaopukhaoya.NationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=998",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-sam-roi-yot": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhaosamroiyotNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1016",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-sip-ha-chan": {
+    "facebook": {
+      "url": "https://www.facebook.com/khao.sibhachan",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=962",
+      "checked": "2026-12-31"
+    }
+  },
+  "khao-sok": {
+    "facebook": {
+      "url": "https://www.facebook.com/Khaosok.NP.Surat",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1019",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "บัวผุด หน่วยพิทักษ์ ฯ (บางหมาน) Bua Phut (ฺBang Man)",
+        "en": "Bua Phut at Bang Man ranger station",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "khao-yai": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhaoYaiNationalPark1962",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=640",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "น้ำตกสาริกา น้ำตกโกรกอีดก",
+        "en": "Sarika and Krok E-Dok waterfalls",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "khelang-banphot": {
+    "facebook": {
+      "url": "https://www.facebook.com/Khelang.Banphot.National.Park",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=7347",
+      "checked": "2026-12-31"
+    },
+    "phone": {
+      "number": "095-451-7597",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=7347",
+      "checked": "2026-12-30"
+    }
+  },
+  "khlong-lan": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhlongLanNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=900",
+      "checked": "2026-12-31"
+    }
+  },
+  "khlong-phanom": {
+    "facebook": {
+      "url": "https://www.facebook.com/NatureKlongPhanom",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1022",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ภาพเขียนสี (เพิงเขานกยาง) ถ้ำพระ เส้นทางชมบัวผุดบ้านถ้ำผึ้ง",
+        "en": "Rock paintings at Khao Nok Yang rock shelter, Phra Cave and the Bua Phut trail at Ban Tham Phueng",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "khlong-wang-chao": {
+    "facebook": {
+      "url": "https://www.facebook.com/Khlongwangchao",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=902",
+      "checked": "2026-12-31"
+    }
+  },
+  "khuean-srinagarindra": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhueanSrinagarindraNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1004",
+      "checked": "2026-12-31"
+    }
+  },
+  "khun-chae": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhunchaeNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=903",
+      "checked": "2026-12-31"
+    }
+  },
+  "khun-khan": {},
+  "khun-nan": {
+    "facebook": {
+      "url": "https://www.facebook.com/Khunnan.National.Park",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=934",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ล่องแก่งน้ำว้าตอนบน",
+        "en": "Whitewater rafting on the upper stretch of the Nam Wa River",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "khun-phra-wo": {
+    "facebook": {
+      "url": "https://www.facebook.com/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B8%9E%E0%B8%B0%E0%B8%A7%E0%B8%AD-%E0%B8%88%E0%B8%B1%E0%B8%87%E0%B8%AB%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%95%E0%B8%B2%E0%B8%81-1515162902057304",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=928",
+      "checked": "2026-12-31"
+    }
+  },
+  "khun-sathan": {
+    "facebook": {
+      "url": "https://www.facebook.com/KhunSathanNationalParkThailand",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=935",
+      "checked": "2026-12-31"
+    }
+  },
+  "khwae-noi": {
+    "facebook": {
+      "url": "https://www.facebook.com/khaewnoi.np",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=792",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "น้ำตกสันตะเคียน อ่างเก็บน้ำเหนือเขื่อนแควน้อยฯ (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์ชมดาว",
+        "en": "San Takhian Waterfall, the reservoir above Khwae Noi Dam (park headquarters) and Chom Dao Campsite",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "kui-buri": {
+    "facebook": {
+      "url": "https://www.facebook.com/kuiburinp.thailand",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1015",
+      "checked": "2026-12-31"
+    }
+  },
+  "laem-son": {
+    "facebook": {
+      "url": "https://www.facebook.com/laemson.nationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1005",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "เกาะกำตก เกาะญี่ปุ่น เกาะค้างคาว",
+        "en": "Ko Kam Tok, Ko Yipun and Ko Khang Khao",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "lam-khlong-ngu": {
+    "facebook": {
+      "url": "https://www.facebook.com/Lamkhlongngu.np",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1013",
+      "checked": "2026-12-31"
+    }
+  },
+  "lam-nam-kok": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%A5%E0%B8%B3%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%81%E0%B8%81-Lam-nam-kok-National-Park/100064606032856",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=905",
+      "checked": "2026-12-31"
+    }
+  },
+  "lam-nam-kraburi": {
+    "facebook": {
+      "url": "https://www.facebook.com/lumnamkraburipage",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1001",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ)",
+        "en": "Zone 1 lodging (National Park headquarters)",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "lam-nam-nan": {
+    "facebook": {
+      "url": "https://www.facebook.com/Lamnamnan2541",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=994",
+      "checked": "2026-12-31"
+    }
+  },
+  "lan-sang": {
+    "facebook": {
+      "url": "https://www.facebook.com/LansangNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=933",
+      "checked": "2026-12-31"
+    }
+  },
+  "mae-charim": {
+    "facebook": {
+      "url": "https://www.facebook.com/MaeCharimNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=943",
+      "checked": "2026-12-31"
+    }
+  },
+  "mae-moei": {
+    "facebook": {
+      "url": "https://www.facebook.com/MaeMoeiNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=932",
+      "checked": "2026-12-31"
+    }
+  },
+  "mae-ngao": {
+    "closure_names": [
+      {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "mae-ping": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100064459249367",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=982",
+      "checked": "2026-12-31"
+    }
+  },
+  "mae-puem": {
+    "facebook": {
+      "url": "https://www.facebook.com/MaepuemNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=952",
+      "checked": "2026-12-31"
+    }
+  },
+  "mae-sariang": {
+    "facebook": {
+      "url": "https://www.facebook.com/MaesariangDNP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=7349",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "mae-takhrai": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100068071938224",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=917",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "เส้นทางศึกษาธรรมชาติดอยลังกาหลวง-ดอยลังกาน้อย",
+        "en": "Doi Langka Luang–Doi Langka Noi Nature Trail",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      },
+      {
+        "th": "อ่างเก็บน้ำแม่ตะไคร้ ดอยนางเมาะ ผาแดง-ผาม่าน ดอยงุ้ม บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) บ้านโซน 2 หน่วยพิทักษ์ฯ (แม่กวง) ลานกางเต็นท์จามจุรี",
+        "en": "Mae Takhrai Reservoir, Doi Nang Mo, Pha Daeng–Pha Man, Doi Ngum, zone 1 lodging (park headquarters), zone 2 lodging (Mae Kuang ranger station) and Chamchuri Campsite",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "mae-tho": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100012987180038",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=918",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "mae-wa": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=61563479302869",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=979",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ถ้ำพระเจดีย์ ถ้ำช้าง ถ้ำน้ำผ่าผางาม ถ้ำน้ำบ่อแก้ว",
+        "en": "Phra Chedi, Chang, Nam Pha Pha Ngam and Nam Bo Kaeo caves",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "mae-wang": {
+    "facebook": {
+      "url": "https://www.facebook.com/maewang.nationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=920",
+      "checked": "2026-12-31"
+    }
+  },
+  "mae-wong": {
+    "facebook": {
+      "url": "https://www.facebook.com/maewong.np",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=894",
+      "checked": "2026-12-31"
+    }
+  },
+  "mae-yom": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100068965602131",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=965",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "หล่มด้ง เส้นทางศึกษาธรรมชาติหล่มด้ง - ดงตะแบก",
+        "en": "Lom Dong and the Lom Dong–Dong Tabaek Nature Trail",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "mu-ko-ang-thong": {
+    "facebook": {
+      "url": "https://www.facebook.com/MuKoAngthong.NationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1025",
+      "checked": "2026-12-31"
+    }
+  },
+  "mu-ko-chang": {
+    "facebook": {
+      "url": "https://www.facebook.com/KoChang.DNP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=971",
+      "checked": "2026-12-31"
+    }
+  },
+  "mu-ko-chumphon": {
+    "facebook": {
+      "url": "https://www.facebook.com/Mukochumphonnationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=677",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "บริเวณแหล่งท่องเที่ยวทางทะเล เกาะทุกเกาะ",
+        "en": "Marine sites and all islands",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "mu-ko-lanta": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100064986304705",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=927",
+      "checked": "2026-12-31"
+    }
+  },
+  "mu-ko-phetra": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%AB%E0%B8%A1%E0%B8%B9%E0%B9%88%E0%B9%80%E0%B8%81%E0%B8%B2%E0%B8%B0%E0%B9%80%E0%B8%A0%E0%B8%95%E0%B8%A3%E0%B8%B2-Mu-ko-phetra-national-park/100069336664370",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1014",
+      "checked": "2026-12-31"
+    }
+  },
+  "mu-ko-ranong": {
+    "facebook": {
+      "url": "https://www.facebook.com/mukoranong",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1003",
+      "checked": "2026-12-31"
+    }
+  },
+  "mu-ko-similan": {
+    "facebook": {
+      "url": "https://www.facebook.com/MuKoSimilanNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=865",
+      "checked": "2026-12-31"
+    }
+  },
+  "mu-ko-surin": {
+    "facebook": {
+      "url": "https://www.facebook.com/MukosurinNP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=996",
+      "checked": "2026-12-31"
+    }
+  },
+  "na-yung-nam-som": {
+    "facebook": {
+      "url": "https://www.facebook.com/Nayungnamsom",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=955",
+      "checked": "2026-12-31"
+    }
+  },
+  "nam-nao": {
+    "facebook": {
+      "url": "https://www.facebook.com/NamnaoNP5",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=960",
+      "checked": "2026-12-31"
+    }
+  },
+  "nam-phong": {
+    "facebook": {
+      "url": "https://www.facebook.com/namphong.np",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=890",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-buatong-namphu-chet-si": {
+    "facebook": {
+      "url": "https://www.facebook.com/pages/category/National-Park/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%9A%E0%B8%B1%E0%B8%A7%E0%B8%95%E0%B8%AD%E0%B8%87-%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%9E%E0%B8%B8%E0%B9%80%E0%B8%88%E0%B9%87%E0%B8%94%E0%B8%AA%E0%B8%B5-2109220932496281",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=7346",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-chat-trakan": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100067984508006",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=791",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-chet-sao-noi": {
+    "facebook": {
+      "url": "https://www.facebook.com/chetsaonoi.np",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=891",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-huai-yang": {
+    "facebook": {
+      "url": "https://www.facebook.com/Huaiyang70",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1018",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-khlong-kaeo": {
+    "facebook": {
+      "url": "https://www.facebook.com/Klongkaeonationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=966",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-mae-surin": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100064778436938",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=969",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-ngao": {
+    "facebook": {
+      "url": "https://www.facebook.com/ngaowaterfallnationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1000",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "บ่อน้ำแร่ร้อนพรรั้ง น้ำตกหงาว น้ำตกคลองเพรา",
+        "en": "Phon Rang Hot Springs, Ngao Waterfall and Khlong Phrao Waterfall",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      },
+      {
+        "th": "บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์อุทยานแห่งชาติน้ำตกหงาว",
+        "en": "Zone 1 lodging (National Park headquarters) and the camping area at Namtok Ngao National Park",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "namtok-pha-charoen": {
+    "facebook": {
+      "url": "https://www.facebook.com/pacharoenwaterfall",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=931",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-phlio": {
+    "facebook": {
+      "url": "https://www.facebook.com/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%9E%E0%B8%A5%E0%B8%B4%E0%B9%89%E0%B8%A7-Namtok-Phlio-National-Park-221503121589633",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=963",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-sai-khao": {
+    "facebook": {
+      "url": "https://www.facebook.com/NomtokSaiKhao",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=984",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-sam-lan": {
+    "facebook": {
+      "url": "https://www.facebook.com/NamtokSamlanNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=893",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-si-khit": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%AA%E0%B8%B5%E0%B9%88%E0%B8%82%E0%B8%B5%E0%B8%94-%E0%B8%AA%E0%B8%B4%E0%B8%8A%E0%B8%A5/100053508789464",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=941",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-sipo": {
+    "facebook": {
+      "url": "https://www.facebook.com/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%95%E0%B8%81%E0%B8%8B%E0%B8%B5%E0%B9%82%E0%B8%9B-%E0%B8%AA%E0%B8%9A%E0%B8%AD6-%E0%B8%AA%E0%B8%B2%E0%B8%82%E0%B8%B2%E0%B8%9B%E0%B8%B1%E0%B8%95%E0%B8%95%E0%B8%B2%E0%B8%99%E0%B8%B5-%E0%B8%81%E0%B8%A3%E0%B8%A1-%E0%B8%AD%E0%B8%AA-249473555220903",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=975",
+      "checked": "2026-12-31"
+    }
+  },
+  "namtok-yong": {
+    "facebook": {
+      "url": "https://www.facebook.com/namtokyong.tungsong",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=939",
+      "checked": "2026-12-31"
+    }
+  },
+  "nunthaburi": {
+    "facebook": {
+      "url": "https://www.facebook.com/NanthaburiNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=942",
+      "checked": "2026-12-31"
+    }
+  },
+  "op-khan": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100095082577237",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=923",
+      "checked": "2026-12-31"
+    }
+  },
+  "op-luang": {
+    "facebook": {
+      "url": "https://www.facebook.com/opluangnationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=925",
+      "checked": "2026-12-31"
+    }
+  },
+  "pa-hin-ngam": {
+    "facebook": {
+      "url": "https://www.facebook.com/PaHinNgamnationnalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=899",
+      "checked": "2026-12-31"
+    }
+  },
+  "pang-sida": {
+    "facebook": {
+      "url": "https://www.facebook.com/Pangsida.NationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=993",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "น้ำตกผาตะเคียน น้ำตกแควมะค่า น้ำตกถ้ำค้างคาว น้ำตกทับเทวา น้ำตกทับซุง",
+        "en": "Pha Takhian, Khwae Makha, Tham Khang Khao, Thap Thewa and Thap Sung waterfalls",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "pha-daeng": {
+    "facebook": {
+      "url": "https://www.facebook.com/PhadangNationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=916",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "เส้นทางศึกษาธรรมชาติน้ำตกศรีสังวาลย์ เส้นที่ 2 (ไปโป่งอาง)",
+        "en": "Si Sangwan Waterfall Nature Trail 2 (to Pong Ang)",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "pha-taem": {
+    "facebook": {
+      "url": "https://www.facebook.com/pt074",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=957",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ผาชะนะได น้ำตกห้วยพอก ป่าดงนาทาม น้ำตกชะปัน น้ำตกกีต น้ำตกกวางโตน น้ำตกสร้อยสวรรค์",
+        "en": "Pha Cha Na Dai, Huai Phok Waterfall, Dong Na Tham Forest, Chapan Waterfall, Kit Waterfall, Kwang Ton Waterfall and Soi Sawan Waterfall",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "phu-chi-fa-forest": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%A0%E0%B8%B9%E0%B8%8A%E0%B8%B5%E0%B9%89%E0%B8%9F%E0%B9%89%E0%B8%B2-Phu-Chi-Fa-National-Park/100069372229150",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=7348",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "phu-chong-na-yoi": {
+    "facebook": {
+      "url": "https://www.facebook.com/Phuchong.DNP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=958",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-hin-chom-that-phu-phra-bat": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%A0%E0%B8%B9%E0%B8%AB%E0%B8%B4%E0%B8%99%E0%B8%88%E0%B8%AD%E0%B8%A1%E0%B8%98%E0%B8%B2%E0%B8%95%E0%B8%B8-%E0%B8%A0%E0%B8%B9%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%9A%E0%B8%B2%E0%B8%97/100079626784910",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=2608",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ถ้ำเอราวัณ ถ้ำผาเวียง รอยพระพุทธบาทผาแดง ภูแปลก จุดชมทิวทัศน์หินจอมธาตุ จุดชมทิวทัศน์ผาแดง จุดชมทิวทัศน์ผาจันได",
+        "en": "Erawan Cave, Pha Wiang Cave, Pha Daeng Buddha Footprint, Phu Plaek, Hin Chom That Viewpoint, Pha Daeng Viewpoint and Pha Chan Dai Viewpoint",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "phu-hin-rong-kla": {
+    "facebook": {
+      "url": "https://www.facebook.com/PhuhinrongklaNP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=39568",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-kao-phu-phan-kham": {
+    "facebook": {
+      "url": "https://www.facebook.com/phukao.np",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=892",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-kradueng": {
+    "facebook": {
+      "url": "https://www.facebook.com/PKDnationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=945",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "แหล่งท่องเที่ยวบนยอดภูกระดึง (ปิดน้ำตกเพ็ญพบ น้ำตกเพ็ญพบใหม่ น้ำตกโผนพบ น้ำตกถ้ำใหญ่) บ้านพักโซน 1 (ยอดภูกระดึง) ลานกางเต็นท์วังกวาง",
+        "en": "Visitor sites on the Phu Kradueng summit (Phen Phop, Phen Phop Mai, Phon Phop and Tham Yai waterfalls closed), zone 1 summit lodging and Wang Kwang Campsite",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "phu-laen-kha": {
+    "facebook": {
+      "url": "https://www.facebook.com/PhulaenkhaNationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=901",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-langka": {
+    "facebook": {
+      "url": "https://www.facebook.com/PhulangkaTH",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=906",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-pha-lek": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100067771720391",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=953",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ภาพเขียนก่อนประวัติศาสตร์ผาผักหวาน ดานหินลานมันปลา",
+        "en": "Pha Phak Wan prehistoric rock paintings and Dan Hin Lan Man Pla",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "phu-pha-man": {
+    "facebook": {
+      "url": "https://www.facebook.com/phuphaman72",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=895",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-pha-thoep": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100064311837164",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=911",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-pha-yon": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100064392803798",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=951",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "น้ำตกแก่งโพธิ์ อ่างเก็บน้ำห้วยหวด น้ำตกคำน้ำสร้าง น้ำตกรากไทรย้อย น้ำตกผาผึ้ง ภูผายล บ้านโซน 1 (ที่ทำการอุทยานแห่งชาติ) ลานกางเต็นท์ภูผายล",
+        "en": "Kaeng Pho Waterfall, Huai Huat Reservoir, Kham Nam Sang, Rak Sai Yoi and Pha Phueng waterfalls, Phu Pha Yon, zone 1 lodging (National Park headquarters) and the Phu Pha Yon camping area",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "phu-phan": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=61565879812764",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=954",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ถ้ำเสรีไทย สะพานผีผ่าน",
+        "en": "Seri Thai Cave and Phi Phan Bridge",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      },
+      {
+        "th": "น้ำตกคำหอม น้ำตกปรีชาสุขสันต์",
+        "en": "Kham Hom and Preecha Suk San waterfalls",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "phu-ruea": {
+    "facebook": {
+      "url": "https://www.facebook.com/PhuRueaNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=946",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-sa-dok-bua": {
+    "facebook": {
+      "url": "https://www.facebook.com/PhuSaDokBuaNP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=913",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-sang": {
+    "facebook": {
+      "url": "https://www.facebook.com/PhusangNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=949",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "เส้นทางเดินป่าระยะไกลดอยสามเหลี่ยม เส้นทางศึกษาธรรมชาติน้ำตกภูซาง แหล่งเรียนรู้เต่าปูลู บ้านฮวก",
+        "en": "Doi Sam Liam long-distance hiking trail, Phu Sang Waterfall Nature Trail, the Ban Huak big-headed turtle learning site",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "phu-soi-dao": {
+    "facebook": {
+      "url": "https://www.facebook.com/phusoidao07",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=991",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ลานสนภูสอยดาว ลานกางเต็นท์ลานสน",
+        "en": "Lan Son at Phu Soi Dao and Lan Son Campsite",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "phu-suan-sai": {
+    "facebook": {
+      "url": "https://www.facebook.com/PhusuansaiNationlPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=948",
+      "checked": "2026-12-31"
+    }
+  },
+  "phu-toei": {
+    "closure_names": [
+      {
+        "th": "ถ้ำตะเพินเงิน ถ้ำตะเพินเพชร",
+        "en": "Taphoen Ngoen and Taphoen Phet caves",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "phu-wiang": {
+    "facebook": {
+      "url": "https://www.facebook.com/Phuwiangnp71",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=896",
+      "checked": "2026-12-31"
+    }
+  },
+  "ramkhamhaeng": {
+    "facebook": {
+      "url": "https://www.facebook.com/RamkhamhaengNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=983",
+      "checked": "2026-12-31"
+    }
+  },
+  "sai-thong": {
+    "facebook": {
+      "url": "https://www.facebook.com/SaithongOfficial",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=898",
+      "checked": "2026-12-31"
+    }
+  },
+  "sai-yok": {
+    "facebook": {
+      "url": "https://www.facebook.com/SaiYokNationalPark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1011",
+      "checked": "2026-12-31"
+    }
+  },
+  "salawin": {
+    "facebook": {
+      "url": "https://www.facebook.com/Salawinnationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=973",
+      "checked": "2026-12-31"
+    }
+  },
+  "san-kala-khiri": {},
+  "si-lanna": {
+    "facebook": {
+      "url": "https://www.facebook.com/Srilanna888",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=921",
+      "checked": "2026-12-31"
+    }
+  },
+  "si-nan": {
+    "facebook": {
+      "url": "https://www.facebook.com/Srinannationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=944",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ผาชู้ ดอยเสมอดาวและผาหัวสิงห์ บ้านโซน 1 (บริเวณลานผาชู้) บ้านโซน 2 (บริเวณด่านเก็บเงินค่าธรรมเนียม) บ้านโซน 3 (ข้างศูนย์บริการนักท่องเที่ยว) ลานกางเต็นท์ผาชู้ ลานกางเต็นท์ดอยเสมอดาว",
+        "en": "Pha Chu, Doi Samoe Dao, Pha Hua Sing, lodging in zones 1 (Pha Chu), 2 (fee station) and 3 (beside the visitor center), and camping areas at Pha Chu and Doi Samoe Dao",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "si-phang-nga": {
+    "facebook": {
+      "url": "https://www.facebook.com/SiPhangNga",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=995",
+      "checked": "2026-12-31"
+    }
+  },
+  "si-satchanalai": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100070061311859",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=985",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ถ้ำธาราวสันต์ จุดชมทิวทัศน์ผาแร่แลตะวัน เส้นทางศึกษาธรรมชาติวิหคเวหาธารารินรำพัน น้ำตกห้วยทรายขาว น้ำตกตาดฤาษี น้ำตกตาดดาว",
+        "en": "Thara Wasan Cave, Pha Rae Lae Tawan Viewpoint, Wihok Weha Thara Rin Ramphan Nature Trail, Huai Sai Khao, Tat Ruesi and Tat Dao waterfalls",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "sirinat": {
+    "facebook": {
+      "url": "https://www.facebook.com/sirinat2019",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=889",
+      "checked": "2026-12-31"
+    }
+  },
+  "ta-phraya": {
+    "facebook": {
+      "url": "https://www.facebook.com/Taphraya.NP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=910",
+      "checked": "2026-12-31"
+    }
+  },
+  "tai-rom-yen": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B9%80%E0%B8%9E%E0%B8%88%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B9%83%E0%B8%95%E0%B9%89%E0%B8%A3%E0%B9%88%E0%B8%A1%E0%B9%80%E0%B8%A2%E0%B9%87%E0%B8%99/100068937438560",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1023",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "น้ำตกตาดฟ้า น้ำตกเหมืองทวด น้ำตก 357 สันเย็น น้ำตกเพชรพนมวัฒน์ เขาหนอง ลานกางเต็นท์น้ำตกดาดฟ้า",
+        "en": "Tat Fa Waterfall, Mueang Thuat Waterfall, 357 Waterfall, San Yen Nature Trail, Phet Phanomwat Waterfall, Khao Nong and Dat Fa Waterfall Campsite",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "taksin-maharat": {
+    "facebook": {
+      "url": "https://www.facebook.com/kabakyai",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=929",
+      "checked": "2026-12-31"
+    }
+  },
+  "tarutao": {
+    "facebook": {
+      "url": "https://www.facebook.com/TarutaoNationalParkSatun",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1010",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "เกาะอาดัง (ทิศเหนือ) เกาะอาดัง (ทิศตะวันออก) เกาะตาลัง (สโตนเฮนท์) เกาะตาลัง (สเต็ป) เกาะตาลัง (วอล) เกาะหินรู (ตะวันออก) เกาะหินรู (ตะวันตก)",
+        "en": "Ko Adang (north and east), Ko Talang (Stonehenge, Step and Wall) and Ko Hin Ru (east and west)",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      },
+      {
+        "th": "เกาะอาดัง จาบัง เกาะยาง เกาะราวี (หาดทรายขาว) เกาะหินงาม (ทิศใต้)เกาะผึ้งน้อย เกาะดง (อ่าวลิง) เกาะดง (อ่าวปาหนัน) เกาะไผ่ เกาะอาดัง (อ่าวเรือใบ) เกาะผึ้งใหญ่ เกาะสาวัง เกาะปาลัย เกาะรอกลอย หินซ้อน ที่พักและลานกางเต็นท์แหลมสน-เกาะอาดัง",
+        "en": "Ko Adang, Jabang, Ko Yang, Ko Rawi (Hat Sai Khao), Ko Hin Ngam (south), Ko Phueng Noi, Ko Dong (Ao Ling and Ao Panan), Ko Phai, Ko Adang (Ao Ruea Bai), Ko Phueng Yai, Ko Sawang, Ko Palai, Ko Rok Loi, Hin Son, lodging and camping at Laem Son on Ko Adang",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "tat-mok": {},
+  "tat-ton": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100067676580294",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=897",
+      "checked": "2026-12-31"
+    }
+  },
+  "thale-ban": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%9A%E0%B8%B1%E0%B8%99-Thaleban-National-Park/100064713638116",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1012",
+      "checked": "2026-12-31"
+    }
+  },
+  "tham-luang-khun-nam-nang-non": {
+    "facebook": {
+      "url": "https://www.facebook.com/people/%E0%B8%AD%E0%B8%B8%E0%B8%97%E0%B8%A2%E0%B8%B2%E0%B8%99%E0%B9%81%E0%B8%AB%E0%B9%88%E0%B8%87%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%96%E0%B9%89%E0%B8%B3%E0%B8%AB%E0%B8%A5%E0%B8%A7%E0%B8%87-%E0%B8%82%E0%B8%B8%E0%B8%99%E0%B8%99%E0%B9%89%E0%B8%B3%E0%B8%99%E0%B8%B2%E0%B8%87%E0%B8%99%E0%B8%AD%E0%B8%99-%E0%B9%80%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%81%E0%B8%B2%E0%B8%A3/100069519786810",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=11653",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "การท่องเที่ยวทั้งหมด",
+        "en": "All tourism",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "tham-pha-thai": {
+    "facebook": {
+      "url": "https://www.facebook.com/Thamphathainationalpark",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=977",
+      "checked": "2026-12-31"
+    }
+  },
+  "tham-pla-namtok-pha-suea": {
+    "closure_names": [
+      {
+        "th": "ถ้ำผาแดง ลานกางเต็นท์ถ้ำปลา",
+        "en": "Pha Daeng Cave and Tham Pla Campsite",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "tham-sakoen": {
+    "facebook": {
+      "url": "https://www.facebook.com/thamsakoen",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=940",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ถ้ำหลวงสะเกิน น้ำตกผาธาร ดอยภูลังกา น้ำตกคะแนง น้ำตกห้วยหาด ยอดภูอานม้า เส้นทางศึกษาธรรมชาติต้นพระเจ้าห้าพระองค์",
+        "en": "Tham Luang Sakoen, Pha Than Waterfall, Doi Phu Langka, Khanaeng and Huai Hat waterfalls, Phu An Ma summit and Ton Phra Chao Ha Phra Ong Nature Trail",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "than-bok-khorani": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100064738237160",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=926",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ปิดเส้นทางศึกษาธรรมชาติเฉลิมพระเกียรติ ป่าชายเลน เขาช้างหมอบ",
+        "en": "Chaloem Phra Kiat mangrove nature trail at Khao Chang Mop closed",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "than-sadet-ko-pha-ngan": {
+    "facebook": {
+      "url": "https://www.facebook.com/ThanSadetKophaNgan.np",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1024",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "เส้นทางเดินป่าเขาหรา",
+        "en": "Khao Ra hiking trail",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "thap-lan": {
+    "facebook": {
+      "url": "https://www.facebook.com/ThapLan.NP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=986",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ผาเก็บตะวัน น้ำตกสวนห้อม น้ำตกม่านฟ้า บ้านโซน 2 (สวนห้อม) ลานกางเต็นท์สวนห้อม ลานกางเต็นท์ผาเก็บตะวัน",
+        "en": "Pha Kep Tawan, Suan Hom Waterfall, Man Fa Waterfall, zone 2 lodging (Suan Hom), Suan Hom Campsite and Pha Kep Tawan Campsite",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      },
+      {
+        "th": "หาดชมตะวัน (ลำปลายมาศ) ลานกางเต็นท์ลำปลายมาศ",
+        "en": "Hat Chom Tawan (Lam Plai Mat) and Lam Plai Mat camping area",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb translation of DNP site name"
+      }
+    ]
+  },
+  "thong-pha-phum": {
+    "facebook": {
+      "url": "https://www.facebook.com/profile.php?id=100064572434813",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=1008",
+      "checked": "2026-12-31"
+    }
+  },
+  "thung-salaeng-luang": {
+    "facebook": {
+      "url": "https://www.facebook.com/Thungsalaengluang",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=737",
+      "checked": "2026-12-31"
+    },
+    "closure_names": [
+      {
+        "th": "ถ้ำเดือน - ถ้ำดาว เขาล่องเรือตาหมื่น ถ้ำพระวังแดง",
+        "en": "Duan–Dao Caves, Khao Long Ruea Ta Muen and Phra Wang Daeng Cave",
+        "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=33767",
+        "checked": "2026-12-30",
+        "review": "npdb reviewed English site name"
+      }
+    ]
+  },
+  "ton-sak-yai": {
+    "facebook": {
+      "url": "https://www.facebook.com/TonSakYai.NP",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=987",
+      "checked": "2026-12-31"
+    }
+  },
+  "wiang-kosai": {
+    "facebook": {
+      "url": "https://www.facebook.com/wiangkosai.np",
+      "source": "https://portal.dnp.go.th/Content/nationalpark?contentId=967",
+      "checked": "2026-12-31"
+    }
+  }
+}

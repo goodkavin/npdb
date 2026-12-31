@@ -1,0 +1,1841 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "npdb",
+    "version": "1",
+    "description": "npdb facts are CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit npdb by Outsiders (https://github.com/goodkavin/npdb) and state any changes. Department of National Parks, Wildlife and Plant Conservation (DNP) data keeps DNP's licence. Routes use OpenStreetMap data under ODbL.",
+    "contact": {
+      "url": "https://github.com/goodkavin/npdb/issues"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://outsidersthailand.com/npdb/api/v1"
+    }
+  ],
+  "paths": {
+    "/parks.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "ParkList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ParkList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/trails.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "TrailList",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TrailList"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/openings.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Openings",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Openings"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/parks/{id}.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Park",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Park"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No such file"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/trails/{id}.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "Trail",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Trail"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No such file"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    },
+    "/openapi.json": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "OpenAPI document",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/trails/{id}.gpx": {
+      "get": {
+        "responses": {
+          "200": {
+            "description": "GPX",
+            "content": {
+              "application/gpx+xml": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Closed today",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Closed"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "No such file"
+          }
+        },
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Text": {
+        "type": "object",
+        "properties": {
+          "th": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "anyOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[^\\u0e00-\\u0e7f]*$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "th",
+          "en"
+        ],
+        "additionalProperties": false
+      },
+      "Pages": {
+        "type": "object",
+        "properties": {
+          "th": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "en": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        },
+        "required": [
+          "th",
+          "en"
+        ],
+        "additionalProperties": false
+      },
+      "Summary": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "url": {
+            "$ref": "#/components/schemas/Pages"
+          },
+          "api": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "url",
+          "api"
+        ],
+        "additionalProperties": false
+      },
+      "Source": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "kind": {
+            "type": "string"
+          },
+          "published": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "checked": {
+            "type": "string",
+            "format": "date"
+          }
+        },
+        "required": [
+          "label",
+          "url",
+          "kind",
+          "published",
+          "checked"
+        ],
+        "additionalProperties": false
+      },
+      "Phone": {
+        "type": "object",
+        "properties": {
+          "number": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^0[0-9-]+$"
+          },
+          "label": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          }
+        },
+        "required": [
+          "number",
+          "label",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "Fact": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "label": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "status": {
+            "enum": [
+              "known",
+              "unknown"
+            ]
+          },
+          "value": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "note": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Source"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "note_source": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Source"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "label",
+          "status",
+          "value",
+          "note",
+          "source",
+          "note_source"
+        ],
+        "additionalProperties": false,
+        "oneOf": [
+          {
+            "properties": {
+              "status": {
+                "enum": [
+                  "known"
+                ]
+              },
+              "value": {
+                "$ref": "#/components/schemas/Text"
+              },
+              "source": {
+                "$ref": "#/components/schemas/Source"
+              }
+            }
+          },
+          {
+            "properties": {
+              "status": {
+                "enum": [
+                  "unknown"
+                ]
+              },
+              "value": {
+                "enum": [
+                  null
+                ]
+              },
+              "source": {
+                "enum": [
+                  null
+                ]
+              }
+            }
+          }
+        ],
+        "if": {
+          "properties": {
+            "note": {
+              "$ref": "#/components/schemas/Text"
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "note_source": {
+              "$ref": "#/components/schemas/Source"
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "note_source": {
+              "enum": [
+                null
+              ]
+            }
+          }
+        }
+      },
+      "Advice": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "section": {
+            "type": "string"
+          },
+          "label": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "value": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "links": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "$ref": "#/components/schemas/Text"
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri"
+                }
+              },
+              "required": [
+                "label",
+                "url"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "id",
+          "section",
+          "label",
+          "value",
+          "links"
+        ],
+        "additionalProperties": false
+      },
+      "Period": {
+        "oneOf": [
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "annual"
+                ]
+              },
+              "from": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+              },
+              "to": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+              }
+            },
+            "required": [
+              "kind",
+              "from",
+              "to"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "dated"
+                ]
+              },
+              "from": {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              },
+              "to": {
+                "type": "string",
+                "minLength": 1,
+                "format": "date"
+              }
+            },
+            "required": [
+              "kind",
+              "from",
+              "to"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "since"
+                ]
+              },
+              "from": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "format": "date"
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "kind",
+              "from"
+            ],
+            "additionalProperties": false
+          },
+          {
+            "type": "object",
+            "properties": {
+              "kind": {
+                "enum": [
+                  "indefinite",
+                  "unreadable"
+                ]
+              }
+            },
+            "required": [
+              "kind"
+            ],
+            "additionalProperties": false
+          }
+        ]
+      },
+      "Closure": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "scope": {
+            "enum": [
+              "park",
+              "spot"
+            ]
+          },
+          "periods": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Period"
+            }
+          },
+          "mismatch": {
+            "type": "boolean"
+          },
+          "colour_mismatch": {
+            "type": "boolean"
+          },
+          "matched": {
+            "type": "boolean"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "english_periods": {
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/Period"
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "name",
+          "reason",
+          "scope",
+          "periods",
+          "mismatch",
+          "colour_mismatch",
+          "matched",
+          "source",
+          "english_periods"
+        ],
+        "additionalProperties": false
+      },
+      "ParkList": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "const": "1"
+          },
+          "licence": {
+            "const": "npdb facts are CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit npdb by Outsiders (https://github.com/goodkavin/npdb) and state any changes. Department of National Parks, Wildlife and Plant Conservation (DNP) data keeps DNP's licence. Routes use OpenStreetMap data under ODbL."
+          },
+          "corrections": {
+            "const": "https://github.com/goodkavin/npdb/issues"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "parks": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Summary"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "licence",
+          "corrections",
+          "source",
+          "parks"
+        ],
+        "additionalProperties": false
+      },
+      "TrailList": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "const": "1"
+          },
+          "licence": {
+            "const": "npdb facts are CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit npdb by Outsiders (https://github.com/goodkavin/npdb) and state any changes. Department of National Parks, Wildlife and Plant Conservation (DNP) data keeps DNP's licence. Routes use OpenStreetMap data under ODbL."
+          },
+          "corrections": {
+            "const": "https://github.com/goodkavin/npdb/issues"
+          },
+          "trails": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Summary"
+            }
+          }
+        },
+        "required": [
+          "version",
+          "licence",
+          "corrections",
+          "trails"
+        ],
+        "additionalProperties": false
+      },
+      "Park": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "const": "1"
+          },
+          "licence": {
+            "const": "npdb facts are CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit npdb by Outsiders (https://github.com/goodkavin/npdb) and state any changes. Department of National Parks, Wildlife and Plant Conservation (DNP) data keeps DNP's licence. Routes use OpenStreetMap data under ODbL."
+          },
+          "corrections": {
+            "const": "https://github.com/goodkavin/npdb/issues"
+          },
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "url": {
+            "$ref": "#/components/schemas/Pages"
+          },
+          "api": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "region": {
+            "enum": [
+              "north",
+              "northeast",
+              "central",
+              "east",
+              "west",
+              "south"
+            ]
+          },
+          "provinces": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Text"
+            }
+          },
+          "preparing": {
+            "type": "boolean"
+          },
+          "location": {
+            "type": "object",
+            "properties": {
+              "lat": {
+                "type": "number",
+                "minimum": -90,
+                "maximum": 90
+              },
+              "long": {
+                "type": "number",
+                "minimum": -180,
+                "maximum": 180
+              },
+              "of": {
+                "enum": [
+                  "office"
+                ]
+              }
+            },
+            "required": [
+              "lat",
+              "long",
+              "of"
+            ],
+            "additionalProperties": false
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "phones": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Phone"
+            }
+          },
+          "official_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "facebook": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "trails": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Summary"
+            }
+          },
+          "closure_source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "closures": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Closure"
+            }
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "scope": {
+                  "enum": [
+                    "park",
+                    "spot"
+                  ]
+                },
+                "text": {
+                  "$ref": "#/components/schemas/Text"
+                },
+                "source": {
+                  "$ref": "#/components/schemas/Source"
+                }
+              },
+              "required": [
+                "scope",
+                "text",
+                "source"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "location_source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "facebook_source": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Source"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "version",
+          "licence",
+          "corrections",
+          "id",
+          "name",
+          "url",
+          "api",
+          "region",
+          "provinces",
+          "preparing",
+          "location",
+          "source",
+          "phones",
+          "official_url",
+          "facebook",
+          "trails",
+          "closure_source",
+          "closures",
+          "notes",
+          "location_source",
+          "facebook_source"
+        ],
+        "additionalProperties": false
+      },
+      "Round": {
+        "type": "object",
+        "properties": {
+          "walk_from": {
+            "type": "string",
+            "format": "date"
+          },
+          "walk_to": {
+            "type": "string",
+            "format": "date"
+          },
+          "opens": {
+            "type": "string",
+            "format": "date"
+          },
+          "time": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "closes": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "moved_from": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "rule": {
+            "type": "boolean"
+          },
+          "may_move": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "walk_from",
+          "walk_to",
+          "opens",
+          "time",
+          "closes",
+          "moved_from",
+          "source",
+          "may_move"
+        ],
+        "additionalProperties": false
+      },
+      "Openings": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "const": "1"
+          },
+          "licence": {
+            "const": "npdb facts are CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit npdb by Outsiders (https://github.com/goodkavin/npdb) and state any changes. Department of National Parks, Wildlife and Plant Conservation (DNP) data keeps DNP's licence. Routes use OpenStreetMap data under ODbL."
+          },
+          "corrections": {
+            "const": "https://github.com/goodkavin/npdb/issues"
+          },
+          "openings": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "walk_from": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "walk_to": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "opens": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "time": {
+                  "anyOf": [
+                    {
+                      "type": "string"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "closes": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "moved_from": {
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "format": "date"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "source": {
+                  "$ref": "#/components/schemas/Source"
+                },
+                "rule": {
+                  "type": "boolean"
+                },
+                "may_move": {
+                  "type": "boolean"
+                },
+                "trail": {
+                  "$ref": "#/components/schemas/Summary"
+                }
+              },
+              "required": [
+                "walk_from",
+                "walk_to",
+                "opens",
+                "time",
+                "closes",
+                "moved_from",
+                "source",
+                "may_move",
+                "trail"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": [
+          "version",
+          "licence",
+          "corrections",
+          "openings"
+        ],
+        "additionalProperties": false
+      },
+      "Status": {
+        "type": "object",
+        "properties": {
+          "from": {
+            "type": "string",
+            "format": "date"
+          },
+          "to": {
+            "type": "string",
+            "format": "date"
+          },
+          "state": {
+            "enum": [
+              "open",
+              "closed",
+              "unknown",
+              "over"
+            ]
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          }
+        },
+        "required": [
+          "from",
+          "to",
+          "state",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "Site": {
+        "type": "object",
+        "properties": {
+          "site": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          }
+        },
+        "required": [
+          "site",
+          "url",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "Booking": {
+        "type": "object",
+        "properties": {
+          "needed": {
+            "type": "boolean"
+          },
+          "method": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "description": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "sites": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Site"
+            }
+          },
+          "rounds": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Round"
+            }
+          },
+          "status": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Status"
+            }
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          }
+        },
+        "required": [
+          "needed",
+          "method",
+          "description",
+          "sites",
+          "rounds",
+          "status",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "Row": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "note": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "time": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "href": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "pattern": "^https://"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "link": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          }
+        },
+        "required": [
+          "text",
+          "note",
+          "time",
+          "href",
+          "link",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "Step": {
+        "type": "object",
+        "properties": {
+          "at": {
+            "oneOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "$ref": "#/components/schemas/Text"
+                  },
+                  "from": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "to": {
+                    "type": "string",
+                    "format": "date"
+                  }
+                },
+                "required": [
+                  "label",
+                  "from",
+                  "to"
+                ],
+                "additionalProperties": false
+              }
+            ]
+          },
+          "title": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "rows": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Row"
+            }
+          },
+          "calls": {
+            "type": "boolean"
+          },
+          "fees": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "$ref": "#/components/schemas/Text"
+                },
+                "price": {
+                  "$ref": "#/components/schemas/Text"
+                },
+                "source": {
+                  "$ref": "#/components/schemas/Source"
+                }
+              },
+              "required": [
+                "name",
+                "price",
+                "source"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "fees_note": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "note": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Text"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          }
+        },
+        "required": [
+          "at",
+          "title",
+          "rows",
+          "calls",
+          "fees",
+          "fees_note",
+          "note",
+          "source"
+        ],
+        "additionalProperties": false
+      },
+      "GPX": {
+        "type": "object",
+        "properties": {
+          "url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "licence": {
+            "enum": [
+              "ODbL"
+            ]
+          },
+          "not_during": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Period"
+            }
+          }
+        },
+        "required": [
+          "url",
+          "licence",
+          "not_during"
+        ],
+        "additionalProperties": false
+      },
+      "Route": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "enum": [
+              "verified",
+              "unverified",
+              "none"
+            ]
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "length_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "up_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "down_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "high_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "low_m": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "walk_min": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "label": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "source": {
+                    "anyOf": [
+                      {
+                        "type": "string"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "tracks": {
+                    "type": "integer"
+                  },
+                  "method": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "source",
+                  "date",
+                  "tracks",
+                  "method"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "credit": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "published_length": {
+            "anyOf": [
+              {
+                "type": "object",
+                "properties": {
+                  "length_m": {
+                    "type": "number"
+                  },
+                  "source": {
+                    "$ref": "#/components/schemas/Source"
+                  }
+                },
+                "required": [
+                  "length_m",
+                  "source"
+                ],
+                "additionalProperties": false
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "points": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {
+                  "$ref": "#/components/schemas/Text"
+                },
+                "height_m": {
+                  "anyOf": [
+                    {
+                      "type": "number"
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "name",
+                "height_m"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "gpx": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/GPX"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "status",
+          "reason",
+          "length_m",
+          "up_m",
+          "down_m",
+          "high_m",
+          "low_m",
+          "walk_min",
+          "label",
+          "credit",
+          "published_length",
+          "points",
+          "gpx"
+        ],
+        "additionalProperties": false,
+        "if": {
+          "properties": {
+            "status": {
+              "enum": [
+                "verified"
+              ]
+            }
+          }
+        },
+        "then": {
+          "properties": {
+            "gpx": {
+              "$ref": "#/components/schemas/GPX"
+            }
+          }
+        },
+        "else": {
+          "properties": {
+            "gpx": {
+              "enum": [
+                null
+              ]
+            }
+          }
+        }
+      },
+      "Trail": {
+        "type": "object",
+        "properties": {
+          "version": {
+            "const": "1"
+          },
+          "licence": {
+            "const": "npdb facts are CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Credit npdb by Outsiders (https://github.com/goodkavin/npdb) and state any changes. Department of National Parks, Wildlife and Plant Conservation (DNP) data keeps DNP's licence. Routes use OpenStreetMap data under ODbL."
+          },
+          "corrections": {
+            "const": "https://github.com/goodkavin/npdb/issues"
+          },
+          "id": {
+            "type": "string"
+          },
+          "name": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "url": {
+            "$ref": "#/components/schemas/Pages"
+          },
+          "api": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "park": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "anyOf": [
+                  {
+                    "type": "string"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "name": {
+                "$ref": "#/components/schemas/Text"
+              },
+              "url": {
+                "anyOf": [
+                  {
+                    "$ref": "#/components/schemas/Pages"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "id",
+              "name",
+              "url"
+            ],
+            "additionalProperties": false
+          },
+          "province": {
+            "$ref": "#/components/schemas/Text"
+          },
+          "season": {
+            "type": "object",
+            "properties": {
+              "from": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+              },
+              "to": {
+                "anyOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "pattern": "^(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$"
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "source": {
+                "$ref": "#/components/schemas/Source"
+              }
+            },
+            "required": [
+              "from",
+              "to",
+              "source"
+            ],
+            "additionalProperties": false
+          },
+          "days": {
+            "description": "Weekdays when visitors may be on the trail (0 is Sunday).",
+            "anyOf": [
+              {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 6
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "source": {
+            "$ref": "#/components/schemas/Source"
+          },
+          "booking": {
+            "$ref": "#/components/schemas/Booking"
+          },
+          "steps": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Step"
+            }
+          },
+          "requirements_year": {
+            "type": "integer"
+          },
+          "closures": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Closure"
+            }
+          },
+          "notes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "scope": {
+                  "enum": [
+                    "park",
+                    "spot"
+                  ]
+                },
+                "text": {
+                  "$ref": "#/components/schemas/Text"
+                },
+                "source": {
+                  "$ref": "#/components/schemas/Source"
+                }
+              },
+              "required": [
+                "scope",
+                "text",
+                "source"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "contacts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Phone"
+            }
+          },
+          "facebook": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "official_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://"
+          },
+          "facts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Fact"
+            }
+          },
+          "advice": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Advice"
+            }
+          },
+          "route": {
+            "$ref": "#/components/schemas/Route"
+          },
+          "days_source": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Source"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "version",
+          "licence",
+          "corrections",
+          "id",
+          "name",
+          "url",
+          "api",
+          "park",
+          "province",
+          "season",
+          "days",
+          "source",
+          "booking",
+          "steps",
+          "requirements_year",
+          "closures",
+          "notes",
+          "contacts",
+          "facebook",
+          "official_url",
+          "facts",
+          "advice",
+          "route",
+          "days_source"
+        ],
+        "additionalProperties": false
+      },
+      "Closed": {
+        "type": "object",
+        "properties": {
+          "answer": {
+            "enum": [
+              "closed"
+            ]
+          },
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "reason": {
+            "type": "string"
+          },
+          "closures": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Closure"
+            }
+          }
+        },
+        "required": [
+          "answer",
+          "date",
+          "reason",
+          "closures"
+        ],
+        "additionalProperties": false
+      }
+    }
+  }
+}

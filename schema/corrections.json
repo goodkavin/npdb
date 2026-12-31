@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "sources": {
+      "type": "object",
+      "properties": {
+        "phones": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "attractions": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https://"
+        },
+        "closures": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https://"
+        }
+      },
+      "required": [
+        "phones",
+        "attractions",
+        "closures"
+      ],
+      "additionalProperties": false
+    },
+    "checked": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date"
+    },
+    "corrections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "park_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "from_row": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "raw": {
+            "type": "object",
+            "properties": {
+              "lat": {
+                "type": "number",
+                "minimum": -90,
+                "maximum": 90
+              },
+              "long": {
+                "type": "number",
+                "minimum": -180,
+                "maximum": 180
+              },
+              "of": {
+                "enum": [
+                  "office"
+                ]
+              }
+            },
+            "required": [
+              "lat",
+              "long",
+              "of"
+            ],
+            "additionalProperties": false
+          },
+          "location": {
+            "type": "object",
+            "properties": {
+              "lat": {
+                "type": "number",
+                "minimum": -90,
+                "maximum": 90
+              },
+              "long": {
+                "type": "number",
+                "minimum": -180,
+                "maximum": 180
+              },
+              "of": {
+                "enum": [
+                  "office"
+                ]
+              }
+            },
+            "required": [
+              "lat",
+              "long",
+              "of"
+            ],
+            "additionalProperties": false
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "before_km": {
+            "type": "number"
+          },
+          "after_km": {
+            "type": "number"
+          }
+        },
+        "required": [
+          "park_id",
+          "from_row",
+          "raw",
+          "location",
+          "reason",
+          "before_km",
+          "after_km"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "sources",
+    "checked",
+    "corrections"
+  ],
+  "additionalProperties": false
+}

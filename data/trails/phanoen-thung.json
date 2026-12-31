@@ -1,0 +1,218 @@
+{
+  "id": "phanoen-thung",
+  "name": {
+    "th": "พะเนินทุ่ง",
+    "en": "Phanoen Thung"
+  },
+  "park_id": "kaeng-krachan",
+  "province": {
+    "th": "เพชรบุรี",
+    "en": "Phetchaburi"
+  },
+  "checked": "2026-12-30",
+  "sources": {
+    "d": {
+      "label": {
+        "th": "เดลินิวส์",
+        "en": "Daily News"
+      },
+      "url": "https://www.dailynews.co.th/news/6324336/",
+      "kind": "news",
+      "published": null,
+      "checked": "2026-12-30"
+    },
+    "t": {
+      "label": {
+        "th": "ททบ.5",
+        "en": "TV5"
+      },
+      "url": "https://thaitv5hd.com/content/203198/%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%9E%E0%B8%B0%E0%B9%80%E0%B8%99%E0%B8%B4%E0%B8%99%E0%B8%97%E0%B8%B8%E0%B9%88%E0%B8%87%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7-%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%A5%E0%B8%A1%E0%B8%AB%E0%B8%99%E0%B8%B2%E0%B8%A7-%E0%B8%8A%E0%B8%A1%E0%B8%97%E0%B8%B0%E0%B9%80%E0%B8%A5%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%81",
+      "kind": "news",
+      "published": null,
+      "checked": "2026-12-30"
+    }
+  },
+  "season": {
+    "from": "11-01",
+    "to": "07-31",
+    "source": "dnp:closures"
+  },
+  "days": null,
+  "booking": {
+    "needed": true,
+    "method": {
+      "th": "โทร",
+      "en": "Phone"
+    },
+    "description": {
+      "th": "โทรจองที่กางเต็นท์",
+      "en": "Call to book a camping spot"
+    },
+    "source": "d",
+    "rounds": [],
+    "rule": null,
+    "status": [
+      {
+        "state": "open",
+        "from": "2026-11-01",
+        "to": "2027-07-31",
+        "source": "d"
+      }
+    ]
+  },
+  "steps": [
+    {
+      "at": "open",
+      "title": {
+        "th": "โทรจอง",
+        "en": "Call to book"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "ที่กางเต็นท์และเวลาขึ้นลง",
+            "en": "Camping spots and times for driving up and down"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": true,
+      "fees": [],
+      "fees_note": null,
+      "note": null,
+      "source": "d"
+    },
+    {
+      "at": "walk",
+      "title": {
+        "th": "วันเดินทาง",
+        "en": "Travel day"
+      },
+      "rows": [
+        {
+          "text": {
+            "th": "รถขับเคลื่อน 4 ล้อเท่านั้น",
+            "en": "4-wheel drive only"
+          },
+          "note": null,
+          "time": null,
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ขึ้น",
+            "en": "Uphill"
+          },
+          "note": null,
+          "time": {
+            "th": "05:30–07:30",
+            "en": "05:30–07:30"
+          },
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ขึ้น",
+            "en": "Uphill"
+          },
+          "note": null,
+          "time": {
+            "th": "13:00–15:00",
+            "en": "13:00–15:00"
+          },
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ลง",
+            "en": "Downhill"
+          },
+          "note": null,
+          "time": {
+            "th": "09:00–10:00",
+            "en": "09:00–10:00"
+          },
+          "href": null,
+          "link": null
+        },
+        {
+          "text": {
+            "th": "ลง",
+            "en": "Downhill"
+          },
+          "note": null,
+          "time": {
+            "th": "16:00–17:00",
+            "en": "16:00–17:00"
+          },
+          "href": null,
+          "link": null
+        }
+      ],
+      "calls": false,
+      "fees": [],
+      "fees_note": null,
+      "note": {
+        "th": "จำกัดคนต่อวัน ยังไม่พบจำนวน",
+        "en": "Daily limit applies. Number not found yet."
+      },
+      "source": "t"
+    }
+  ],
+  "facts": [
+    {
+      "id": "guide",
+      "label": {
+        "th": "ไกด์หรือเจ้าหน้าที่นำทาง",
+        "en": "Guide or ranger"
+      },
+      "value": null
+    },
+    {
+      "id": "water_climb",
+      "label": {
+        "th": "น้ำระหว่างทางขึ้น",
+        "en": "Water on the climb"
+      },
+      "value": null
+    },
+    {
+      "id": "papers",
+      "label": {
+        "th": "เอกสาร",
+        "en": "Papers"
+      },
+      "value": null
+    },
+    {
+      "id": "quota",
+      "label": {
+        "th": "จำนวนที่รับ",
+        "en": "Quota"
+      },
+      "value": null
+    }
+  ],
+  "advice": [],
+  "closure": {
+    "park_id": "kaeng-krachan",
+    "match": "พะเนินทุ่ง"
+  },
+  "contacts": [
+    {
+      "number": "032-772-312",
+      "label": null,
+      "source": "dnp:phones"
+    }
+  ],
+  "facebook": "https://www.facebook.com/Kaengkrachannationalparkofficial",
+  "official_url": "https://portal.dnp.go.th/Content/nationalpark?contentId=642",
+  "requirements_year": 2026,
+  "route": null
+}
